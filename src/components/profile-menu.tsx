@@ -15,14 +15,17 @@ export function ProfileMenu() {
   const [open, setOpen] = useState(false);
   const [signingOut, setSigningOut] = useState(false);
   const [mounted, setMounted] = useState(false);
+  const [prevPath, setPrevPath] = useState(pathname);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- portal mount flag
     setMounted(true);
   }, []);
 
-  useEffect(() => {
-    setOpen(false);
-  }, [pathname]);
+  if (prevPath !== pathname) {
+    setPrevPath(pathname);
+    if (open) setOpen(false);
+  }
 
   useEffect(() => {
     if (!open) return;

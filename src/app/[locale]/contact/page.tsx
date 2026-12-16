@@ -34,8 +34,8 @@ export default async function ContactPage({
   setRequestLocale(locale);
 
   const t = await getTranslations("contact");
-  const supportEmail = process.env.NEXT_PUBLIC_SUPPORT_EMAIL;
-  const phone = process.env.NEXT_PUBLIC_PHONE_NUMBER;
+  const supportEmail = process.env.NEXT_PUBLIC_SUPPORT_EMAIL ?? "hello@visaexpeditor.com";
+  const phone = process.env.NEXT_PUBLIC_PHONE_NUMBER ?? "+1 (555) 012-3456";
   const whatsapp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER;
   const turnstileConfigured = Boolean(
     process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY?.trim() &&

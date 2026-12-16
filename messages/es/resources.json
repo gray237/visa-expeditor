@@ -93,5 +93,238 @@
       "body": "Envíenos sus datos y le responderemos con una respuesta clara.",
       "button": "Contáctenos"
     }
+  },
+  "guidesPage": {
+    "meta": {
+      "title": "Guías de viaje — Visa Expeditor",
+      "description": "Guías prácticas para pasaportes, visas, documentos y requisitos de entrada."
+    },
+    "hero": {
+      "eyebrow": "Guías",
+      "heading": "Guías prácticas de documentos de viaje",
+      "subhead": "Ayuda paso a paso para trámites comunes de pasaporte y visa, para verificar con fuentes oficiales."
+    },
+    "label": "Guía",
+    "readMore": "Leer guía",
+    "stepsHeading": "Pasos",
+    "tipsHeading": "Consejos",
+    "disclaimerLabel": "Nota:",
+    "disclaimer": "Los requisitos varían por país y pueden cambiar. Confirma siempre con la autoridad gubernamental oficial antes de solicitar o viajar.",
+    "cta": {
+      "title": "¿Necesitas ayuda con tu solicitud?",
+      "body": "Nuestro equipo puede revisar tus documentos y ayudarte a preparar el siguiente paso.",
+      "button": "Contáctanos"
+    },
+    "items": {
+      "passport-renewal": {
+        "title": "Cómo renovar un pasaporte",
+        "description": "Una lista práctica para renovar un pasaporte adulto antes de que venza.",
+        "metaTitle": "Guía de renovación de pasaporte — Visa Expeditor",
+        "metaDescription": "Lista paso a paso para renovar el pasaporte: qué reunir, qué revisar y cómo evitar retrasos comunes.",
+        "intro": "Renovar con anticipación reduce el estrés de viajar. Muchos destinos exigen que el pasaporte sea válido mucho después de la fecha de regreso, así que revisa la vigencia antes de reservar.",
+        "steps": [
+          "Confirma que tu pasaporte sea elegible para renovación (sin daños, emitido a tu nombre y dentro del plazo permitido).",
+          "Revisa la regla de vigencia del pasaporte de tu destino (muchos exigen 3–6 meses después del viaje).",
+          "Reúne tu pasaporte actual, una foto válida y documentos de cambio de nombre si aplica.",
+          "Completa el formulario oficial de renovación de tu país emisor.",
+          "Paga la tasa gubernamental por el canal oficial y guarda el recibo.",
+          "Envía por el método aprobado y haz seguimiento con herramientas oficiales."
+        ],
+        "tips": [
+          "Renueva 9–12 meses antes del vencimiento si viajas con frecuencia.",
+          "Asegúrate de que la foto cumpla tamaño y fondo oficiales.",
+          "Si cambiaste de nombre, incluye el documento legal de respaldo."
+        ]
+      },
+      "first-passport": {
+        "title": "Cómo obtener tu primer pasaporte",
+        "description": "Qué suelen necesitar los solicitantes por primera vez y cómo prepararse.",
+        "metaTitle": "Guía para primer pasaporte — Visa Expeditor",
+        "metaDescription": "Guía para solicitar el primer pasaporte: documentos, fotos, prueba de identidad y consejos de presentación.",
+        "intro": "Las solicitudes de primer pasaporte suelen requerir verificación de identidad presencial y documentos originales de respaldo.",
+        "steps": [
+          "Confirma los requisitos de ciudadanía/elegibilidad del país emisor.",
+          "Reúne prueba de identidad y prueba de ciudadanía (originales según se exija).",
+          "Obtén una foto de pasaporte válida con un proveedor confiable.",
+          "Completa el formulario oficial sin firmar hasta que se indique (si aplica).",
+          "Reserva una cita o acude a una oficina autorizada.",
+          "Paga las tasas oficiales y guarda el recibo/datos de seguimiento."
+        ],
+        "tips": [
+          "Lleva originales, no solo copias, cuando se exijan.",
+          "Verifica que nombres y fechas coincidan en todos los documentos.",
+          "Solicítalo con mucha anticipación; el primer pasaporte puede tardar más."
+        ]
+      },
+      "lost-passport": {
+        "title": "Reemplazar un pasaporte perdido o robado",
+        "description": "Pasos inmediatos para protegerte y reemplazar tu pasaporte.",
+        "metaTitle": "Guía de pasaporte perdido o robado — Visa Expeditor",
+        "metaDescription": "Qué hacer si pierdes o te roban el pasaporte: repórtalo, protege tu identidad y solicita reemplazo.",
+        "intro": "Si tu pasaporte se pierde o es robado, actúa rápido para reducir el riesgo de identidad y evitar problemas de viaje.",
+        "steps": [
+          "Reporta la pérdida/robo a las autoridades locales cuando sea requerido y guarda el reporte.",
+          "Reporta el pasaporte como perdido/robado ante la autoridad oficial de pasaportes de tu país.",
+          "Reúne documentos de identidad y cualquier copia/foto disponible del pasaporte perdido.",
+          "Completa el formulario oficial de reemplazo/pérdida.",
+          "Presenta la solicitud de reemplazo y paga las tasas oficiales.",
+          "Si estás en el extranjero, contacta a tu embajada o consulado para opciones de viaje de emergencia."
+        ],
+        "tips": [
+          "Guarda una copia digital de tu pasaporte en un lugar seguro.",
+          "No viajes con un pasaporte reportado como perdido/robado.",
+          "Consulta a la embajada sobre documentos de emergencia si debes viajar urgente."
+        ]
+      },
+      "visa-documents": {
+        "title": "Lista común de documentos para visa",
+        "description": "Documentos que la mayoría de solicitudes de visa piden y cómo prepararlos.",
+        "metaTitle": "Guía de documentos para visa — Visa Expeditor",
+        "metaDescription": "Documentos comunes para visas: pasaporte, fotos, finanzas, itinerario y evidencia de respaldo.",
+        "intro": "Los requisitos exactos dependen del destino y tipo de visa, pero muchas solicitudes piden los mismos documentos básicos.",
+        "steps": [
+          "Revisa la lista oficial del destino para tu nacionalidad y tipo de visa.",
+          "Confirma la vigencia del pasaporte y los requisitos de páginas en blanco.",
+          "Prepara fotos válidas y el formulario completo.",
+          "Reúne prueba de viaje (itinerario/reservas) y alojamiento cuando se requiera.",
+          "Prepara prueba financiera y evidencia laboral/de estudio según corresponda.",
+          "Agrega documentos de respaldo (invitación, seguro, registros civiles) si se requieren."
+        ],
+        "tips": [
+          "Usa la lista oficial como fuente de verdad.",
+          "No envíes fechas inconsistentes entre documentos.",
+          "Guarda copias digitales de todo lo que envíes."
+        ]
+      },
+      "entry-requirements": {
+        "title": "Cómo verificar requisitos de entrada",
+        "description": "Una forma segura de verificar reglas de visa, pasaporte y entrada antes de viajar.",
+        "metaTitle": "Guía de requisitos de entrada — Visa Expeditor",
+        "metaDescription": "Cómo verificar requisitos de visa y entrada con fuentes oficiales antes de viajar.",
+        "intro": "Las reglas de entrada dependen de tu pasaporte, destino, propósito y duración de la estadía. Verifica siempre con fuentes oficiales cerca de la salida.",
+        "steps": [
+          "Confirma la nacionalidad de tu pasaporte y el destino.",
+          "Identifica el propósito del viaje (turismo, negocios, estudio, trabajo, tránsito).",
+          "Consulta el sitio oficial de inmigración del destino para tu nacionalidad.",
+          "Verifica vigencia del pasaporte, páginas en blanco y reglas de boleto de regreso/continuación.",
+          "Revisa requisitos de salud, seguro y declaración aduanera si aplican.",
+          "Vuelve a revisar poco antes de viajar porque las políticas pueden cambiar."
+        ],
+        "tips": [
+          "Usa fuentes oficiales del gobierno como autoridad final.",
+          "Guarda una copia o enlace de la regla que consultaste.",
+          "También revisa las reglas de cada país de tránsito."
+        ]
+      },
+      "photo-requirements": {
+        "title": "Bases de foto para pasaporte y visa",
+        "description": "Cómo evitar rechazos de foto con revisiones simples.",
+        "metaTitle": "Guía de requisitos de foto — Visa Expeditor",
+        "metaDescription": "Bases de foto para pasaporte y visa: tamaño, fondo, iluminación y errores comunes a evitar.",
+        "intro": "Los rechazos por foto son comunes y evitables. Sigue siempre la especificación oficial de la solicitud exacta.",
+        "steps": [
+          "Usa el tamaño y formato oficial para la solicitud específica.",
+          "Toma la foto con fondo liso y claro, con iluminación uniforme.",
+          "Mantén expresión neutral, mira a la cámara y evita sombreros/brillos (salvo excepción).",
+          "Asegura que la imagen sea nítida, sin filtros y reciente.",
+          "Revisa reglas del archivo digital (tamaño, dimensiones, formato) si vas a subirla.",
+          "Imprime en papel fotográfico de calidad cuando se requieran copias físicas."
+        ],
+        "tips": [
+          "No uses filtros ni edición excesiva.",
+          "El brillo en lentes y las sombras son causas frecuentes de rechazo.",
+          "Ante dudas, usa un servicio profesional de fotos de pasaporte."
+        ]
+      }
+    }
+  },
+  "processingPage": {
+    "meta": {
+      "title": "Tiempos de procesamiento — Visa Expeditor",
+      "description": "Qué afecta los tiempos de procesamiento de pasaportes y visas, con enlaces oficiales por destino."
+    },
+    "hero": {
+      "eyebrow": "Planificación",
+      "heading": "Tiempos de procesamiento",
+      "subhead": "Los tiempos cambian según el país, la temporada y el tipo de solicitud. Usa fuentes oficiales para tiempos actuales."
+    },
+    "whatAffects": {
+      "heading": "Qué afecta el tiempo de procesamiento",
+      "items": [
+        "Tipo de solicitud (nueva, renovación, reemplazo, categoría de visa).",
+        "Demanda estacional y atrasos locales.",
+        "Documentos completos y foto que cumpla requisitos.",
+        "Verificaciones de seguridad o solicitudes de evidencia adicional.",
+        "Tiempo de correo/mensajería y disponibilidad de citas.",
+        "Dónde solicitas (nacional, embajada, consulado o en línea)."
+      ]
+    },
+    "note": "No publicamos promesas fijas de días de procesamiento porque los tiempos oficiales cambian. Consulta siempre el enlace oficial para la estimación más reciente antes de pagar o reservar viaje.",
+    "official": {
+      "heading": "Fuentes oficiales por destino",
+      "subhead": "Usa estos enlaces oficiales de gobierno/portales para tiempos y requisitos actuales.",
+      "checkEmbassy": "Consulta el sitio oficial de la embajada o inmigración para orientación actual de procesamiento."
+    },
+    "cta": {
+      "title": "¿Necesitas ayuda para planear tiempos?",
+      "body": "Podemos ayudarte a preparar una solicitud completa para reducir retrasos evitables.",
+      "button": "Contáctanos"
+    }
+  },
+  "insightsPage": {
+    "meta": {
+      "title": "Ideas de viaje — Visa Expeditor",
+      "description": "Explicaciones claras sobre reglas de viaje, vigencia de pasaporte y requisitos de entrada."
+    },
+    "hero": {
+      "eyebrow": "Ideas",
+      "heading": "Reglas de viaje, explicadas",
+      "subhead": "Explicaciones prácticas para entender requisitos de entrada antes de reservar o solicitar."
+    },
+    "readMore": "Leer artículo",
+    "items": {
+      "entry-rules-change": {
+        "date": "2026-05-01",
+        "title": "Por qué cambian las reglas de entrada y cómo verificar con seguridad",
+        "description": "Las políticas de visa y entrada pueden cambiar rápido. Aquí un hábito seguro de verificación.",
+        "metaTitle": "Por qué cambian las reglas de entrada — Visa Expeditor",
+        "metaDescription": "Por qué cambian las reglas de visa y cómo verificar requisitos con fuentes oficiales.",
+        "intro": "Las reglas de entrada son decisiones de política, no hechos estáticos. Verifica siempre.",
+        "body": [
+          "Los gobiernos actualizan reglas por seguridad, reciprocidad, salud pública y política migratoria. Lo que aplicaba el año pasado puede no aplicar hoy.",
+          "Las aerolíneas pueden aplicar reglas en el check-in, pero la autoridad fronteriza toma la decisión final. Por eso importan más las fuentes oficiales.",
+          "Usa dos pasos: confirma el resumen en nuestro conjunto de datos y luego abre la fuente oficial y revísala cerca del viaje.",
+          "Si hay conflicto entre fuentes, sigue a la autoridad oficial de inmigración del destino y contacta a la embajada/consulado."
+        ]
+      },
+      "passport-validity-mistakes": {
+        "date": "2026-05-01",
+        "title": "Errores de vigencia de pasaporte que arruinan viajes",
+        "description": "Los malentendidos más comunes sobre vigencia y cómo evitarlos.",
+        "metaTitle": "Errores de vigencia de pasaporte — Visa Expeditor",
+        "metaDescription": "Errores comunes de vigencia de pasaporte y cómo evitar problemas al viajar.",
+        "intro": "Un pasaporte no vencido no siempre es suficiente. Muchos países exigen meses extra de vigencia.",
+        "body": [
+          "Algunos destinos exigen 3 o 6 meses de vigencia más allá de la llegada o salida. Otros exigen vigencia durante toda la estadía.",
+          "Los requisitos de páginas en blanco también pueden bloquear el viaje. Algunos países piden una o dos páginas libres.",
+          "Las diferencias de nombre entre boleto y pasaporte pueden causar problemas en el check-in. Renueva si está dañado o por vencer.",
+          "Usa nuestra herramienta de vigencia como revisión rápida y luego confirma la regla exacta en la fuente oficial."
+        ]
+      },
+      "evisa-vs-eta": {
+        "date": "2026-05-01",
+        "title": "eVisa vs ETA vs visa a la llegada",
+        "description": "Se parecen, pero funcionan distinto. Aprende cuál solicitar antes de viajar.",
+        "metaTitle": "eVisa vs ETA vs visa a la llegada — Visa Expeditor",
+        "metaDescription": "Entiende la diferencia entre eVisa, ETA y visa a la llegada antes de viajar.",
+        "intro": "Los permisos electrónicos no son iguales. El correcto depende de las reglas del destino para tu pasaporte.",
+        "body": [
+          "Una eVisa suele ser una solicitud en línea que debe aprobarse antes de viajar. Puede requerir documentos, tasas y tiempo de procesamiento.",
+          "Una ETA suele ser una autorización previa más ligera vinculada al pasaporte, pero también debe aprobarse antes de abordar cuando se exige.",
+          "Una visa a la llegada se emite en frontera/aeropuerto en algunos países, pero aún puedes necesitar fotos, tasas, boleto de salida o cumplir requisitos.",
+          "Nunca asumas que “electrónico” significa instantáneo. Revisa tiempos, sitio oficial y documentos antes de reservar."
+        ]
+      }
+    }
   }
 }

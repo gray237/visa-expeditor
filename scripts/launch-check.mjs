@@ -194,6 +194,7 @@ function checkImages() {
     !slot.startsWith("team.") &&
     !slot.startsWith("article.") &&
     !slot.startsWith("destination.") &&
+    slot !== "destination-country" &&
     slot !== "hero.background" &&
     slot !== "og.default";
 

@@ -38,7 +38,7 @@ export const toolsHubConfig: HubRouteConfig = {
     { key: "visaChecker", href: "/tools/visa-checker" },
     { key: "passportValidity", href: "/tools/passport-validity" },
     { key: "checklist", href: "/tools/checklist" },
-    { key: "passportPower", href: "/tools/passport-power", soon: true },
+    { key: "passportPower", href: "/tools/passport-power" },
     { key: "idp", href: "/tools/idp" },
   ],
 };
@@ -51,9 +51,9 @@ export const resourcesHubConfig: HubRouteConfig = {
   ctaHref: "/contact",
   items: [
     { key: "faqs", href: "/resources/faqs" },
-    { key: "guides", href: "/resources/guides", soon: true },
-    { key: "processingTimes", href: "/resources/processing-times", soon: true },
-    { key: "insights", href: "/insights", soon: true },
+    { key: "guides", href: "/resources/guides" },
+    { key: "processingTimes", href: "/resources/processing-times" },
+    { key: "insights", href: "/insights" },
   ],
 };
 
@@ -83,6 +83,15 @@ export const IMMIGRATION_DETAILS: ServiceDetailConfig[] = [
   { path: "/immigration/citizenship", namespace: "immigration", key: "citizenship", slot: "page.immigration.hero", parentHref: "/immigration", parentKey: "immigration" },
   { path: "/immigration/family", namespace: "immigration", key: "family", slot: "page.immigration.hero", parentHref: "/immigration", parentKey: "immigration" },
   { path: "/immigration/investor-visas", namespace: "immigration", key: "investorVisas", slot: "page.immigration.hero", parentHref: "/immigration", parentKey: "immigration" },
+  { path: "/immigration/united-states", namespace: "immigration", key: "unitedStates", slot: "page.immigration.hero", parentHref: "/immigration", parentKey: "immigration" },
+  { path: "/immigration/canada", namespace: "immigration", key: "canada", slot: "page.immigration.hero", parentHref: "/immigration", parentKey: "immigration" },
+  { path: "/immigration/united-kingdom", namespace: "immigration", key: "unitedKingdom", slot: "page.immigration.hero", parentHref: "/immigration", parentKey: "immigration" },
+  { path: "/immigration/australia", namespace: "immigration", key: "australia", slot: "page.immigration.hero", parentHref: "/immigration", parentKey: "immigration" },
+  { path: "/immigration/portugal", namespace: "immigration", key: "portugal", slot: "page.immigration.hero", parentHref: "/immigration", parentKey: "immigration" },
+  { path: "/immigration/new-zealand", namespace: "immigration", key: "newZealand", slot: "page.immigration.hero", parentHref: "/immigration", parentKey: "immigration" },
+  { path: "/immigration/united-states/green-card-lottery", namespace: "immigration", key: "greenCardLottery", slot: "page.immigration.hero", parentHref: "/immigration", parentKey: "immigration" },
+  { path: "/immigration/skilled-worker", namespace: "immigration", key: "skilledWorker", slot: "page.immigration.hero", parentHref: "/immigration", parentKey: "immigration" },
+  { path: "/immigration/digital-nomad", namespace: "immigration", key: "digitalNomad", slot: "page.immigration.hero", parentHref: "/immigration", parentKey: "immigration" },
 ];
 
 export const TOOL_DETAILS: ServiceDetailConfig[] = [

@@ -4,6 +4,8 @@ import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { buildMetadata } from "@/lib/seo";
+import { cloudinaryDestinationUrl } from "@/lib/cloudinary-images";
+import Image from "next/image";
 import * as Flags from "country-flag-icons/react/3x2";
 import aggregate from "@/data/visa/destinations.aggregate.json";
 
@@ -59,31 +61,43 @@ export default async function DestinationsPage({
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
           {entries.map(([code, destination]) => {
             const Flag = Flags[code as keyof typeof Flags];
+            const remoteSrc = cloudinaryDestinationUrl(code);
+            const imgSrc = remoteSrc ?? "/images/placeholders/destination-country.svg";
             return (
               <div
                 key={code}
-                className="rounded-xl border border-[#0F2444]/10 bg-white p-4 shadow-sm transition-colors hover:border-[#0F2444]/25 hover:shadow-[0_10px_30px_-10px_rgba(15,36,68,0.12)]"
+                className="overflow-hidden rounded-xl border border-[#0F2444]/10 bg-white shadow-sm transition-colors hover:border-[#0F2444]/25 hover:shadow-[0_10px_30px_-10px_rgba(15,36,68,0.12)]"
               >
-                <div className="flex items-center gap-3 mb-3">
-                  <span className="shrink-0">
-                    {Flag ? <Flag title={code} aria-hidden /> : null}
-                  </span>
-                  <h3 className="font-body text-sm font-semibold text-[#161B22]">
-                    {destination.name}
-                  </h3>
+                <div className="relative aspect-[4/3] bg-[#0F2444]/5">
+                  <Image
+                    src={imgSrc}
+                    alt={`${destination.name} top location`}
+                    fill
+                    sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 20vw"
+                    unoptimized={!remoteSrc}
+                    className="object-cover"
+                  />
                 </div>
-                <p className="font-body text-xs text-[#161B22]/55">
-                  {destination.region}
-                </p>
-                <div className="mt-3 flex items-center gap-1.5 text-xs text-[#161B22]/50">
-                  <span
-                    className="flex h-5 w-5 shrink-0 items-center justify-center rounded border border-[#0F2444]/15 bg-[#0F2444]/5"
-                  >
-                    {destination.visaFree}
-                  </span>
-                  <span className="font-body">
-                    {t("visaFreeShort", { fallback: "visa-free" })}
-                  </span>
+                <div className="p-4">
+                  <div className="flex items-center gap-3 mb-2">
+                    <span className="h-4 w-6 shrink-0 overflow-hidden rounded-[2px]">
+                      {Flag ? <Flag title={code} aria-hidden /> : null}
+                    </span>
+                    <h3 className="font-body text-sm font-semibold text-[#161B22] line-clamp-2">
+                      {destination.name}
+                    </h3>
+                  </div>
+                  <p className="font-body text-xs text-[#161B22]/55">
+                    {destination.region}
+                  </p>
+                  <div className="mt-3 flex items-center gap-1.5 text-xs text-[#161B22]/50">
+                    <span className="flex h-5 min-w-5 shrink-0 items-center justify-center rounded border border-[#0F2444]/15 bg-[#0F2444]/5 px-1">
+                      {destination.visaFree}
+                    </span>
+                    <span className="font-body">
+                      {t("visaFreeShort", { fallback: "visa-free" })}
+                    </span>
+                  </div>
                 </div>
               </div>
             );

@@ -30,8 +30,8 @@
       "description": "Cree una lista de los documentos que su tipo de entrada suele necesitar."
     },
     "passportPower": {
-      "label": "Poder del Pasaporte",
-      "description": "Vea adónde puede llevarlo su pasaporte, calculado a partir de nuestro propio conjunto de datos."
+      "label": "Poder del pasaporte",
+      "description": "Descubre a dónde puede llevarte tu pasaporte, calculado con nuestro conjunto de datos."
     },
     "idp": {
       "label": "Permiso Internacional de Conducir",
@@ -205,5 +205,37 @@
         "button": "Contáctenos"
       }
     }
+  },
+  "passportPowerPage": {
+    "meta": {
+      "title": "Poder del pasaporte — Visa Expeditor",
+      "description": "Consulta a cuántos destinos puede acceder tu pasaporte según nuestro conjunto de datos de requisitos de entrada."
+    },
+    "hero": {
+      "eyebrow": "Acceso de viaje",
+      "heading": "Poder del pasaporte",
+      "subhead": "Descubre a dónde puede llevarte tu pasaporte, según nuestro conjunto de datos de requisitos de entrada."
+    },
+    "form": {
+      "heading": "Elige un pasaporte",
+      "description": "Selecciona un pasaporte para ver el acceso en los destinos de nuestro conjunto de datos."
+    },
+    "score": {
+      "label": "Puntuación de acceso",
+      "outOf": "de {total} destinos con entrada sin visa o electrónica",
+      "note": "La puntuación cuenta destinos sin visa/libre circulación más eVisa/ETA/visa a la llegada en nuestro conjunto de datos."
+    },
+    "groups": {
+      "visaFree": "Sin visa",
+      "electronic": "eVisa / ETA / VOA",
+      "visaRequired": "Visa requerida",
+      "unknown": "Sin datos"
+    },
+    "result": {
+      "heading": "Destinos",
+      "description": "Agrupados por tipo de entrada del conjunto de datos. Confirma siempre con la fuente oficial antes de viajar.",
+      "empty": "No hay destinos en este grupo."
+    },
+    "disclaimer": "Este es un resumen informativo basado en registros importados, no una decisión oficial. Las normas cambian y las autoridades fronterizas deciden la admisión."
   }
 }

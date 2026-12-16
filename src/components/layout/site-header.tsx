@@ -16,12 +16,14 @@ export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [expandedMobile, setExpandedMobile] = useState<string | null>(null);
   const pathname = usePathname();
+  const [prevPath, setPrevPath] = useState(pathname);
   const t = useTranslations();
   const tc = useTranslations("common");
 
-  useEffect(() => {
-    setMenuOpen(false);
-  }, [pathname]);
+  if (prevPath !== pathname) {
+    setPrevPath(pathname);
+    if (menuOpen) setMenuOpen(false);
+  }
 
   useEffect(() => {
     if (!menuOpen) return;

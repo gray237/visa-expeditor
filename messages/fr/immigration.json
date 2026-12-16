@@ -364,6 +364,708 @@
         "body": "Parlez-nous des documents nécessaires ; les décisions d'investissement vous appartiennent.",
         "button": "Nous Contacter"
       }
+    },
+    "unitedStates": {
+      "meta": {
+        "title": "Immigration aux États-Unis — Visa Expeditor",
+        "description": "Conseils sur les voies courantes d'immigration aux États-Unis et les documents requis."
+      },
+      "hero": {
+        "eyebrow": "Voies américaines",
+        "heading": "Voies d'immigration aux États-Unis",
+        "subhead": "Comprenez les voies courantes pour vivre, travailler ou étudier aux États-Unis."
+      },
+      "overview": {
+        "heading": "Ce que couvre ce service",
+        "p1": "L'immigration américaine comprend des voies familiales, professionnelles, humanitaires et de diversité. Chaque voie a ses règles, formulaires et preuves.",
+        "p2": "Nous aidons à identifier une voie plausible, organiser les justificatifs et préparer un dossier complet. Nous ne fournissons pas de conseil juridique et ne garantissons pas les résultats."
+      },
+      "whoFor": {
+        "heading": "Pour qui",
+        "i1": "Personnes explorant des options familiales ou professionnelles.",
+        "i2": "Demandeurs ayant besoin d'aide pour les formulaires et preuves.",
+        "i3": "Toute personne voulant une checklist claire avant dépôt officiel."
+      },
+      "steps": {
+        "heading": "Comment ça marche",
+        "s1": {
+          "title": "Confirmer votre objectif et l'éligibilité de base.",
+          "description": "Nous confirmons que la voie correspond à votre objectif et à l'éligibilité de base."
+        },
+        "s2": {
+          "title": "Rassembler documents civils, financiers et d'identité.",
+          "description": "Nous fournissons une checklist et aidons à réunir les bons documents."
+        },
+        "s3": {
+          "title": "Préparer et vérifier les formulaires.",
+          "description": "Nous vérifions formulaires et justificatifs pour cohérence et complétude."
+        },
+        "s4": {
+          "title": "Déposer via les canaux officiels et suivre les étapes.",
+          "description": "Vous déposez via le canal officiel ; nous vous aidons à comprendre la suite."
+        }
+      },
+      "requirements": {
+        "heading": "Ce qu'il faut généralement",
+        "r1": {
+          "label": "Passeport valide",
+          "value": "Passeport valide et historique de voyage si pertinent."
+        },
+        "r2": {
+          "label": "Actes civils",
+          "value": "Actes de naissance/mariage et traductions si requis."
+        },
+        "r3": {
+          "label": "Justificatifs",
+          "value": "Preuve d'éligibilité pour la voie choisie."
+        },
+        "r4": {
+          "label": "Formulaires",
+          "value": "Formulaires officiels complétés et reçus de frais."
+        }
+      },
+      "faqs": {
+        "heading": "Questions fréquentes",
+        "q1": "Garantissez-vous l'approbation ?",
+        "a1": "Non. Les décisions sont prises par les autorités officielles. Nous aidons à préparer un dossier complet.",
+        "q2": "Fournissez-vous des conseils juridiques ?",
+        "a2": "Non. Nous offrons une aide documentaire et procédurale, pas un conseil juridique.",
+        "q3": "Où trouver les règles officielles ?",
+        "a3": "Utilisez toujours le site officiel d'immigration du gouvernement du pays de destination.",
+        "q4": "Pouvez-vous aider avec les documents ?",
+        "a4": "Oui. Nous pouvons aider à organiser et vérifier les documents requis pour votre voie.",
+        "q5": "Combien de temps cela prend-il ?",
+        "a5": "Les délais varient selon la voie et l'autorité. Vérifiez les délais officiels avant de postuler."
+      },
+      "cta": {
+        "title": "Prêt à commencer ?",
+        "body": "Contactez-nous avec votre objectif et nous indiquerons les prochaines étapes.",
+        "button": "Nous contacter"
+      }
+    },
+    "canada": {
+      "meta": {
+        "title": "Immigration au Canada — Visa Expeditor",
+        "description": "Conseils sur les voies courantes d'immigration au Canada et documents requis."
+      },
+      "hero": {
+        "eyebrow": "Voies canadiennes",
+        "heading": "Voies d'immigration au Canada",
+        "subhead": "Explorez les voies courantes pour visiter, travailler, étudier ou s'installer au Canada."
+      },
+      "overview": {
+        "heading": "Ce que couvre ce service",
+        "p1": "Le Canada propose des voies via Entrée Express, parrainage familial, études, permis de travail et programmes provinciaux. Les exigences dépendent du programme et du profil.",
+        "p2": "Nous aidons à comprendre la voie, préparer les documents et éviter les erreurs courantes. Les décisions relèvent des autorités canadiennes."
+      },
+      "whoFor": {
+        "heading": "Pour qui",
+        "i1": "Travailleurs qualifiés visant la résidence permanente.",
+        "i2": "Familles planifiant un parrainage ou une réunification.",
+        "i3": "Étudiants et travailleurs préparant un permis."
+      },
+      "steps": {
+        "heading": "Comment ça marche",
+        "s1": {
+          "title": "Identifier le programme adapté.",
+          "description": "Nous confirmons que la voie correspond à votre objectif et à l'éligibilité de base."
+        },
+        "s2": {
+          "title": "Vérifier l'éligibilité et les preuves requises.",
+          "description": "Nous fournissons une checklist et aidons à réunir les bons documents."
+        },
+        "s3": {
+          "title": "Préparer formulaires et justificatifs.",
+          "description": "Nous vérifions formulaires et justificatifs pour cohérence et complétude."
+        },
+        "s4": {
+          "title": "Déposer via les canaux officiels d'IRCC.",
+          "description": "Vous déposez via le canal officiel ; nous vous aidons à comprendre la suite."
+        }
+      },
+      "requirements": {
+        "heading": "Ce qu'il faut généralement",
+        "r1": {
+          "label": "Passeport",
+          "value": "Passeport valide et pièces d'identité."
+        },
+        "r2": {
+          "label": "Preuve d'éligibilité",
+          "value": "Études, travail, langue ou lien familial selon le cas."
+        },
+        "r3": {
+          "label": "Documents financiers",
+          "value": "Preuve de fonds ou parrainage si requis."
+        },
+        "r4": {
+          "label": "Formulaires et frais",
+          "value": "Demandes complètes et reçus officiels."
+        }
+      },
+      "faqs": {
+        "heading": "Questions fréquentes",
+        "q1": "Garantissez-vous l'approbation ?",
+        "a1": "Non. Les décisions sont prises par les autorités officielles. Nous aidons à préparer un dossier complet.",
+        "q2": "Fournissez-vous des conseils juridiques ?",
+        "a2": "Non. Nous offrons une aide documentaire et procédurale, pas un conseil juridique.",
+        "q3": "Où trouver les règles officielles ?",
+        "a3": "Utilisez toujours le site officiel d'immigration du gouvernement du pays de destination.",
+        "q4": "Pouvez-vous aider avec les documents ?",
+        "a4": "Oui. Nous pouvons aider à organiser et vérifier les documents requis pour votre voie.",
+        "q5": "Combien de temps cela prend-il ?",
+        "a5": "Les délais varient selon la voie et l'autorité. Vérifiez les délais officiels avant de postuler."
+      },
+      "cta": {
+        "title": "Prêt à commencer ?",
+        "body": "Contactez-nous avec votre objectif et nous indiquerons les prochaines étapes.",
+        "button": "Nous contacter"
+      }
+    },
+    "unitedKingdom": {
+      "meta": {
+        "title": "Immigration au Royaume-Uni — Visa Expeditor",
+        "description": "Conseils sur les voies d'immigration au Royaume-Uni et préparation des documents."
+      },
+      "hero": {
+        "eyebrow": "Immigration au Royaume-Uni",
+        "heading": "Immigration au Royaume-Uni",
+        "subhead": "Conseils sur les voies d'immigration au Royaume-Uni et préparation des documents."
+      },
+      "overview": {
+        "heading": "Ce que couvre ce service",
+        "p1": "Les voies britanniques incluent travail, famille, études et établissement avec des règles spécifiques.",
+        "p2": "Nous aidons à préparer les documents et comprendre les étapes officielles. Pas de conseil juridique ni garantie de résultat."
+      },
+      "whoFor": {
+        "heading": "Pour qui",
+        "i1": "Demandeurs explorant cette voie.",
+        "i2": "Personnes ayant besoin d'aide documentaire.",
+        "i3": "Toute personne needing une checklist avant demande."
+      },
+      "steps": {
+        "heading": "Comment ça marche",
+        "s1": {
+          "title": "Confirmer l'éligibilité et l'objectif.",
+          "description": "Nous confirmons que la voie correspond à votre objectif et à l'éligibilité de base."
+        },
+        "s2": {
+          "title": "Rassembler les documents requis.",
+          "description": "Nous fournissons une checklist et aidons à réunir les bons documents."
+        },
+        "s3": {
+          "title": "Préparer et vérifier la demande.",
+          "description": "Nous vérifions formulaires et justificatifs pour cohérence et complétude."
+        },
+        "s4": {
+          "title": "Déposer via les canaux officiels.",
+          "description": "Vous déposez via le canal officiel ; nous vous aidons à comprendre la suite."
+        }
+      },
+      "requirements": {
+        "heading": "Ce qu'il faut généralement",
+        "r1": {
+          "label": "Passeport",
+          "value": "Passeport valide et pièces d'identité."
+        },
+        "r2": {
+          "label": "Justificatifs",
+          "value": "Documents prouvant l'éligibilité pour cette voie."
+        },
+        "r3": {
+          "label": "Formulaires",
+          "value": "Formulaires officiels complétés et reçus."
+        },
+        "r4": {
+          "label": "Documents supplémentaires",
+          "value": "Toute preuve spécifique demandée par les autorités."
+        }
+      },
+      "faqs": {
+        "heading": "Questions fréquentes",
+        "q1": "Garantissez-vous l'approbation ?",
+        "a1": "Non. Les décisions sont prises par les autorités officielles. Nous aidons à préparer un dossier complet.",
+        "q2": "Fournissez-vous des conseils juridiques ?",
+        "a2": "Non. Nous offrons une aide documentaire et procédurale, pas un conseil juridique.",
+        "q3": "Où trouver les règles officielles ?",
+        "a3": "Utilisez toujours le site officiel d'immigration du gouvernement du pays de destination.",
+        "q4": "Pouvez-vous aider avec les documents ?",
+        "a4": "Oui. Nous pouvons aider à organiser et vérifier les documents requis pour votre voie.",
+        "q5": "Combien de temps cela prend-il ?",
+        "a5": "Les délais varient selon la voie et l'autorité. Vérifiez les délais officiels avant de postuler."
+      },
+      "cta": {
+        "title": "Prêt à commencer ?",
+        "body": "Contactez-nous avec votre objectif et nous indiquerons les prochaines étapes.",
+        "button": "Nous contacter"
+      }
+    },
+    "australia": {
+      "meta": {
+        "title": "Immigration en Australie — Visa Expeditor",
+        "description": "Conseils sur les voies d'immigration en Australie et préparation des documents."
+      },
+      "hero": {
+        "eyebrow": "Immigration en Australie",
+        "heading": "Immigration en Australie",
+        "subhead": "Conseils sur les voies d'immigration en Australie et préparation des documents."
+      },
+      "overview": {
+        "heading": "Ce que couvre ce service",
+        "p1": "L'Australie propose des voies qualifiées, familiales, étudiantes et sponsorisées par employeur gérées par le Home Affairs.",
+        "p2": "Nous aidons à préparer les documents et comprendre les étapes officielles. Pas de conseil juridique ni garantie de résultat."
+      },
+      "whoFor": {
+        "heading": "Pour qui",
+        "i1": "Demandeurs explorant cette voie.",
+        "i2": "Personnes ayant besoin d'aide documentaire.",
+        "i3": "Toute personne needing une checklist avant demande."
+      },
+      "steps": {
+        "heading": "Comment ça marche",
+        "s1": {
+          "title": "Confirmer l'éligibilité et l'objectif.",
+          "description": "Nous confirmons que la voie correspond à votre objectif et à l'éligibilité de base."
+        },
+        "s2": {
+          "title": "Rassembler les documents requis.",
+          "description": "Nous fournissons une checklist et aidons à réunir les bons documents."
+        },
+        "s3": {
+          "title": "Préparer et vérifier la demande.",
+          "description": "Nous vérifions formulaires et justificatifs pour cohérence et complétude."
+        },
+        "s4": {
+          "title": "Déposer via les canaux officiels.",
+          "description": "Vous déposez via le canal officiel ; nous vous aidons à comprendre la suite."
+        }
+      },
+      "requirements": {
+        "heading": "Ce qu'il faut généralement",
+        "r1": {
+          "label": "Passeport",
+          "value": "Passeport valide et pièces d'identité."
+        },
+        "r2": {
+          "label": "Justificatifs",
+          "value": "Documents prouvant l'éligibilité pour cette voie."
+        },
+        "r3": {
+          "label": "Formulaires",
+          "value": "Formulaires officiels complétés et reçus."
+        },
+        "r4": {
+          "label": "Documents supplémentaires",
+          "value": "Toute preuve spécifique demandée par les autorités."
+        }
+      },
+      "faqs": {
+        "heading": "Questions fréquentes",
+        "q1": "Garantissez-vous l'approbation ?",
+        "a1": "Non. Les décisions sont prises par les autorités officielles. Nous aidons à préparer un dossier complet.",
+        "q2": "Fournissez-vous des conseils juridiques ?",
+        "a2": "Non. Nous offrons une aide documentaire et procédurale, pas un conseil juridique.",
+        "q3": "Où trouver les règles officielles ?",
+        "a3": "Utilisez toujours le site officiel d'immigration du gouvernement du pays de destination.",
+        "q4": "Pouvez-vous aider avec les documents ?",
+        "a4": "Oui. Nous pouvons aider à organiser et vérifier les documents requis pour votre voie.",
+        "q5": "Combien de temps cela prend-il ?",
+        "a5": "Les délais varient selon la voie et l'autorité. Vérifiez les délais officiels avant de postuler."
+      },
+      "cta": {
+        "title": "Prêt à commencer ?",
+        "body": "Contactez-nous avec votre objectif et nous indiquerons les prochaines étapes.",
+        "button": "Nous contacter"
+      }
+    },
+    "portugal": {
+      "meta": {
+        "title": "Immigration au Portugal — Visa Expeditor",
+        "description": "Conseils sur les voies de résidence au Portugal et préparation des documents."
+      },
+      "hero": {
+        "eyebrow": "Immigration au Portugal",
+        "heading": "Immigration au Portugal",
+        "subhead": "Conseils sur les voies de résidence au Portugal et préparation des documents."
+      },
+      "overview": {
+        "heading": "Ce que couvre ce service",
+        "p1": "Le Portugal propose des voies de résidence incluant travail, regroupement familial, études et autres voies légales soumises aux exigences officielles.",
+        "p2": "Nous aidons à préparer les documents et comprendre les étapes officielles. Pas de conseil juridique ni garantie de résultat."
+      },
+      "whoFor": {
+        "heading": "Pour qui",
+        "i1": "Demandeurs explorant cette voie.",
+        "i2": "Personnes ayant besoin d'aide documentaire.",
+        "i3": "Toute personne needing une checklist avant demande."
+      },
+      "steps": {
+        "heading": "Comment ça marche",
+        "s1": {
+          "title": "Confirmer l'éligibilité et l'objectif.",
+          "description": "Nous confirmons que la voie correspond à votre objectif et à l'éligibilité de base."
+        },
+        "s2": {
+          "title": "Rassembler les documents requis.",
+          "description": "Nous fournissons une checklist et aidons à réunir les bons documents."
+        },
+        "s3": {
+          "title": "Préparer et vérifier la demande.",
+          "description": "Nous vérifions formulaires et justificatifs pour cohérence et complétude."
+        },
+        "s4": {
+          "title": "Déposer via les canaux officiels.",
+          "description": "Vous déposez via le canal officiel ; nous vous aidons à comprendre la suite."
+        }
+      },
+      "requirements": {
+        "heading": "Ce qu'il faut généralement",
+        "r1": {
+          "label": "Passeport",
+          "value": "Passeport valide et pièces d'identité."
+        },
+        "r2": {
+          "label": "Justificatifs",
+          "value": "Documents prouvant l'éligibilité pour cette voie."
+        },
+        "r3": {
+          "label": "Formulaires",
+          "value": "Formulaires officiels complétés et reçus."
+        },
+        "r4": {
+          "label": "Documents supplémentaires",
+          "value": "Toute preuve spécifique demandée par les autorités."
+        }
+      },
+      "faqs": {
+        "heading": "Questions fréquentes",
+        "q1": "Garantissez-vous l'approbation ?",
+        "a1": "Non. Les décisions sont prises par les autorités officielles. Nous aidons à préparer un dossier complet.",
+        "q2": "Fournissez-vous des conseils juridiques ?",
+        "a2": "Non. Nous offrons une aide documentaire et procédurale, pas un conseil juridique.",
+        "q3": "Où trouver les règles officielles ?",
+        "a3": "Utilisez toujours le site officiel d'immigration du gouvernement du pays de destination.",
+        "q4": "Pouvez-vous aider avec les documents ?",
+        "a4": "Oui. Nous pouvons aider à organiser et vérifier les documents requis pour votre voie.",
+        "q5": "Combien de temps cela prend-il ?",
+        "a5": "Les délais varient selon la voie et l'autorité. Vérifiez les délais officiels avant de postuler."
+      },
+      "cta": {
+        "title": "Prêt à commencer ?",
+        "body": "Contactez-nous avec votre objectif et nous indiquerons les prochaines étapes.",
+        "button": "Nous contacter"
+      }
+    },
+    "newZealand": {
+      "meta": {
+        "title": "Immigration en Nouvelle-Zélande — Visa Expeditor",
+        "description": "Conseils sur les voies d'immigration en Nouvelle-Zélande et préparation des documents."
+      },
+      "hero": {
+        "eyebrow": "Immigration en Nouvelle-Zélande",
+        "heading": "Immigration en Nouvelle-Zélande",
+        "subhead": "Conseils sur les voies d'immigration en Nouvelle-Zélande et préparation des documents."
+      },
+      "overview": {
+        "heading": "Ce que couvre ce service",
+        "p1": "Les voies néo-zélandaises incluent résidence qualifiée, travail, famille et études administrées par Immigration New Zealand.",
+        "p2": "Nous aidons à préparer les documents et comprendre les étapes officielles. Pas de conseil juridique ni garantie de résultat."
+      },
+      "whoFor": {
+        "heading": "Pour qui",
+        "i1": "Demandeurs explorant cette voie.",
+        "i2": "Personnes ayant besoin d'aide documentaire.",
+        "i3": "Toute personne needing une checklist avant demande."
+      },
+      "steps": {
+        "heading": "Comment ça marche",
+        "s1": {
+          "title": "Confirmer l'éligibilité et l'objectif.",
+          "description": "Nous confirmons que la voie correspond à votre objectif et à l'éligibilité de base."
+        },
+        "s2": {
+          "title": "Rassembler les documents requis.",
+          "description": "Nous fournissons une checklist et aidons à réunir les bons documents."
+        },
+        "s3": {
+          "title": "Préparer et vérifier la demande.",
+          "description": "Nous vérifions formulaires et justificatifs pour cohérence et complétude."
+        },
+        "s4": {
+          "title": "Déposer via les canaux officiels.",
+          "description": "Vous déposez via le canal officiel ; nous vous aidons à comprendre la suite."
+        }
+      },
+      "requirements": {
+        "heading": "Ce qu'il faut généralement",
+        "r1": {
+          "label": "Passeport",
+          "value": "Passeport valide et pièces d'identité."
+        },
+        "r2": {
+          "label": "Justificatifs",
+          "value": "Documents prouvant l'éligibilité pour cette voie."
+        },
+        "r3": {
+          "label": "Formulaires",
+          "value": "Formulaires officiels complétés et reçus."
+        },
+        "r4": {
+          "label": "Documents supplémentaires",
+          "value": "Toute preuve spécifique demandée par les autorités."
+        }
+      },
+      "faqs": {
+        "heading": "Questions fréquentes",
+        "q1": "Garantissez-vous l'approbation ?",
+        "a1": "Non. Les décisions sont prises par les autorités officielles. Nous aidons à préparer un dossier complet.",
+        "q2": "Fournissez-vous des conseils juridiques ?",
+        "a2": "Non. Nous offrons une aide documentaire et procédurale, pas un conseil juridique.",
+        "q3": "Où trouver les règles officielles ?",
+        "a3": "Utilisez toujours le site officiel d'immigration du gouvernement du pays de destination.",
+        "q4": "Pouvez-vous aider avec les documents ?",
+        "a4": "Oui. Nous pouvons aider à organiser et vérifier les documents requis pour votre voie.",
+        "q5": "Combien de temps cela prend-il ?",
+        "a5": "Les délais varient selon la voie et l'autorité. Vérifiez les délais officiels avant de postuler."
+      },
+      "cta": {
+        "title": "Prêt à commencer ?",
+        "body": "Contactez-nous avec votre objectif et nous indiquerons les prochaines étapes.",
+        "button": "Nous contacter"
+      }
+    },
+    "greenCardLottery": {
+      "meta": {
+        "title": "Loterie Green Card (Visa Diversité) — Visa Expeditor",
+        "description": "Conseils sur le processus officiel de la loterie américaine de visa diversité."
+      },
+      "hero": {
+        "eyebrow": "Loterie Green Card (Visa Diversité)",
+        "heading": "Loterie Green Card (Visa Diversité)",
+        "subhead": "Conseils sur le processus officiel de la loterie américaine de visa diversité."
+      },
+      "overview": {
+        "heading": "Ce que couvre ce service",
+        "p1": "Le programme de visa diversité est géré par le gouvernement américain. Éligibilité, périodes et sélection sont contrôlées par les règles officielles.",
+        "p2": "Nous aidons à préparer les documents et comprendre les étapes officielles. Pas de conseil juridique ni garantie de résultat."
+      },
+      "whoFor": {
+        "heading": "Pour qui",
+        "i1": "Demandeurs explorant cette voie.",
+        "i2": "Personnes ayant besoin d'aide documentaire.",
+        "i3": "Toute personne needing une checklist avant demande."
+      },
+      "steps": {
+        "heading": "Comment ça marche",
+        "s1": {
+          "title": "Confirmer l'éligibilité et l'objectif.",
+          "description": "Nous confirmons que la voie correspond à votre objectif et à l'éligibilité de base."
+        },
+        "s2": {
+          "title": "Rassembler les documents requis.",
+          "description": "Nous fournissons une checklist et aidons à réunir les bons documents."
+        },
+        "s3": {
+          "title": "Préparer et vérifier la demande.",
+          "description": "Nous vérifions formulaires et justificatifs pour cohérence et complétude."
+        },
+        "s4": {
+          "title": "Déposer via les canaux officiels.",
+          "description": "Vous déposez via le canal officiel ; nous vous aidons à comprendre la suite."
+        }
+      },
+      "requirements": {
+        "heading": "Ce qu'il faut généralement",
+        "r1": {
+          "label": "Passeport",
+          "value": "Passeport valide et pièces d'identité."
+        },
+        "r2": {
+          "label": "Justificatifs",
+          "value": "Documents prouvant l'éligibilité pour cette voie."
+        },
+        "r3": {
+          "label": "Formulaires",
+          "value": "Formulaires officiels complétés et reçus."
+        },
+        "r4": {
+          "label": "Documents supplémentaires",
+          "value": "Toute preuve spécifique demandée par les autorités."
+        }
+      },
+      "faqs": {
+        "heading": "Questions fréquentes",
+        "q1": "Garantissez-vous l'approbation ?",
+        "a1": "Non. Les décisions sont prises par les autorités officielles. Nous aidons à préparer un dossier complet.",
+        "q2": "Fournissez-vous des conseils juridiques ?",
+        "a2": "Non. Nous offrons une aide documentaire et procédurale, pas un conseil juridique.",
+        "q3": "Où trouver les règles officielles ?",
+        "a3": "Utilisez toujours le site officiel d'immigration du gouvernement du pays de destination.",
+        "q4": "Pouvez-vous aider avec les documents ?",
+        "a4": "Oui. Nous pouvons aider à organiser et vérifier les documents requis pour votre voie.",
+        "q5": "Combien de temps cela prend-il ?",
+        "a5": "Les délais varient selon la voie et l'autorité. Vérifiez les délais officiels avant de postuler."
+      },
+      "cta": {
+        "title": "Prêt à commencer ?",
+        "body": "Contactez-nous avec votre objectif et nous indiquerons les prochaines étapes.",
+        "button": "Nous contacter"
+      }
+    },
+    "skilledWorker": {
+      "meta": {
+        "title": "Visas de travailleur qualifié — Visa Expeditor",
+        "description": "Conseils sur les voies de visa travailleur qualifié et preuves requises."
+      },
+      "hero": {
+        "eyebrow": "Visas de travailleur qualifié",
+        "heading": "Visas de travailleur qualifié",
+        "subhead": "Conseils sur les voies de visa travailleur qualifié et preuves requises."
+      },
+      "overview": {
+        "heading": "Ce que couvre ce service",
+        "p1": "Les voies pour travailleurs qualifiés exigent généralement une offre d'emploi éligible, un parrainage employeur et des preuves de compétences, langue ou salaire.",
+        "p2": "Nous aidons à préparer les documents et comprendre les étapes officielles. Pas de conseil juridique ni garantie de résultat."
+      },
+      "whoFor": {
+        "heading": "Pour qui",
+        "i1": "Demandeurs explorant cette voie.",
+        "i2": "Personnes ayant besoin d'aide documentaire.",
+        "i3": "Toute personne needing une checklist avant demande."
+      },
+      "steps": {
+        "heading": "Comment ça marche",
+        "s1": {
+          "title": "Confirmer l'éligibilité et l'objectif.",
+          "description": "Nous confirmons que la voie correspond à votre objectif et à l'éligibilité de base."
+        },
+        "s2": {
+          "title": "Rassembler les documents requis.",
+          "description": "Nous fournissons une checklist et aidons à réunir les bons documents."
+        },
+        "s3": {
+          "title": "Préparer et vérifier la demande.",
+          "description": "Nous vérifions formulaires et justificatifs pour cohérence et complétude."
+        },
+        "s4": {
+          "title": "Déposer via les canaux officiels.",
+          "description": "Vous déposez via le canal officiel ; nous vous aidons à comprendre la suite."
+        }
+      },
+      "requirements": {
+        "heading": "Ce qu'il faut généralement",
+        "r1": {
+          "label": "Passeport",
+          "value": "Passeport valide et pièces d'identité."
+        },
+        "r2": {
+          "label": "Justificatifs",
+          "value": "Documents prouvant l'éligibilité pour cette voie."
+        },
+        "r3": {
+          "label": "Formulaires",
+          "value": "Formulaires officiels complétés et reçus."
+        },
+        "r4": {
+          "label": "Documents supplémentaires",
+          "value": "Toute preuve spécifique demandée par les autorités."
+        }
+      },
+      "faqs": {
+        "heading": "Questions fréquentes",
+        "q1": "Garantissez-vous l'approbation ?",
+        "a1": "Non. Les décisions sont prises par les autorités officielles. Nous aidons à préparer un dossier complet.",
+        "q2": "Fournissez-vous des conseils juridiques ?",
+        "a2": "Non. Nous offrons une aide documentaire et procédurale, pas un conseil juridique.",
+        "q3": "Où trouver les règles officielles ?",
+        "a3": "Utilisez toujours le site officiel d'immigration du gouvernement du pays de destination.",
+        "q4": "Pouvez-vous aider avec les documents ?",
+        "a4": "Oui. Nous pouvons aider à organiser et vérifier les documents requis pour votre voie.",
+        "q5": "Combien de temps cela prend-il ?",
+        "a5": "Les délais varient selon la voie et l'autorité. Vérifiez les délais officiels avant de postuler."
+      },
+      "cta": {
+        "title": "Prêt à commencer ?",
+        "body": "Contactez-nous avec votre objectif et nous indiquerons les prochaines étapes.",
+        "button": "Nous contacter"
+      }
+    },
+    "digitalNomad": {
+      "meta": {
+        "title": "Visas nomade numérique — Visa Expeditor",
+        "description": "Conseils sur les options de visa nomade numérique/télétravail et documents."
+      },
+      "hero": {
+        "eyebrow": "Visas nomade numérique",
+        "heading": "Visas nomade numérique",
+        "subhead": "Conseils sur les options de visa nomade numérique/télétravail et documents."
+      },
+      "overview": {
+        "heading": "Ce que couvre ce service",
+        "p1": "Les visas nomades numériques permettent aux télétravailleurs éligibles de vivre à l'étranger tout en travaillant pour des clients ou employeurs étrangers, selon des règles de revenus et d'assurance.",
+        "p2": "Nous aidons à préparer les documents et comprendre les étapes officielles. Pas de conseil juridique ni garantie de résultat."
+      },
+      "whoFor": {
+        "heading": "Pour qui",
+        "i1": "Demandeurs explorant cette voie.",
+        "i2": "Personnes ayant besoin d'aide documentaire.",
+        "i3": "Toute personne needing une checklist avant demande."
+      },
+      "steps": {
+        "heading": "Comment ça marche",
+        "s1": {
+          "title": "Confirmer l'éligibilité et l'objectif.",
+          "description": "Nous confirmons que la voie correspond à votre objectif et à l'éligibilité de base."
+        },
+        "s2": {
+          "title": "Rassembler les documents requis.",
+          "description": "Nous fournissons une checklist et aidons à réunir les bons documents."
+        },
+        "s3": {
+          "title": "Préparer et vérifier la demande.",
+          "description": "Nous vérifions formulaires et justificatifs pour cohérence et complétude."
+        },
+        "s4": {
+          "title": "Déposer via les canaux officiels.",
+          "description": "Vous déposez via le canal officiel ; nous vous aidons à comprendre la suite."
+        }
+      },
+      "requirements": {
+        "heading": "Ce qu'il faut généralement",
+        "r1": {
+          "label": "Passeport",
+          "value": "Passeport valide et pièces d'identité."
+        },
+        "r2": {
+          "label": "Justificatifs",
+          "value": "Documents prouvant l'éligibilité pour cette voie."
+        },
+        "r3": {
+          "label": "Formulaires",
+          "value": "Formulaires officiels complétés et reçus."
+        },
+        "r4": {
+          "label": "Documents supplémentaires",
+          "value": "Toute preuve spécifique demandée par les autorités."
+        }
+      },
+      "faqs": {
+        "heading": "Questions fréquentes",
+        "q1": "Garantissez-vous l'approbation ?",
+        "a1": "Non. Les décisions sont prises par les autorités officielles. Nous aidons à préparer un dossier complet.",
+        "q2": "Fournissez-vous des conseils juridiques ?",
+        "a2": "Non. Nous offrons une aide documentaire et procédurale, pas un conseil juridique.",
+        "q3": "Où trouver les règles officielles ?",
+        "a3": "Utilisez toujours le site officiel d'immigration du gouvernement du pays de destination.",
+        "q4": "Pouvez-vous aider avec les documents ?",
+        "a4": "Oui. Nous pouvons aider à organiser et vérifier les documents requis pour votre voie.",
+        "q5": "Combien de temps cela prend-il ?",
+        "a5": "Les délais varient selon la voie et l'autorité. Vérifiez les délais officiels avant de postuler."
+      },
+      "cta": {
+        "title": "Prêt à commencer ?",
+        "body": "Contactez-nous avec votre objectif et nous indiquerons les prochaines étapes.",
+        "button": "Nous contacter"
+      }
     }
   }
 }

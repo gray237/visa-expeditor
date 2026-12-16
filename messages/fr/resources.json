@@ -93,5 +93,238 @@
       "body": "Envoyez-nous vos informations et nous vous répondrons clairement.",
       "button": "Nous Contacter"
     }
+  },
+  "guidesPage": {
+    "meta": {
+      "title": "Guides de voyage — Visa Expeditor",
+      "description": "Guides pratiques pour passeports, visas, documents et conditions d'entrée."
+    },
+    "hero": {
+      "eyebrow": "Guides",
+      "heading": "Guides pratiques des documents de voyage",
+      "subhead": "Une aide étape par étape pour les démarches courantes de passeport et visa, à vérifier avec les sources officielles."
+    },
+    "label": "Guide",
+    "readMore": "Lire le guide",
+    "stepsHeading": "Étapes",
+    "tipsHeading": "Conseils",
+    "disclaimerLabel": "Note :",
+    "disclaimer": "Les exigences varient selon le pays et peuvent changer. Confirmez toujours auprès de l'autorité gouvernementale officielle avant de demander ou voyager.",
+    "cta": {
+      "title": "Besoin d'aide pour votre demande ?",
+      "body": "Notre équipe peut vérifier vos documents et vous aider à préparer la prochaine étape.",
+      "button": "Nous contacter"
+    },
+    "items": {
+      "passport-renewal": {
+        "title": "Comment renouveler un passeport",
+        "description": "Une liste pratique pour renouveler un passeport adulte avant son expiration.",
+        "metaTitle": "Guide de renouvellement de passeport — Visa Expeditor",
+        "metaDescription": "Checklist étape par étape pour renouveler un passeport : quoi préparer, quoi vérifier et comment éviter les retards.",
+        "intro": "Renouveler tôt réduit le stress du voyage. De nombreuses destinations exigent un passeport valable bien après la date de retour ; vérifiez donc la validité avant de réserver.",
+        "steps": [
+          "Confirmez que votre passeport est éligible au renouvellement (non endommagé, émis à votre nom, dans la période autorisée).",
+          "Vérifiez la règle de validité du passeport pour votre destination (souvent 3 à 6 mois après le voyage).",
+          "Rassemblez votre passeport actuel, une photo conforme et tout document de changement de nom si nécessaire.",
+          "Remplissez le formulaire officiel de renouvellement de votre pays émetteur.",
+          "Payez les frais gouvernementaux via le canal officiel et conservez le reçu.",
+          "Déposez la demande par la méthode approuvée et suivez-la avec les outils officiels."
+        ],
+        "tips": [
+          "Renouvelez 9 à 12 mois avant l'expiration si vous voyagez souvent.",
+          "Assurez-vous que la photo respecte les règles officielles de taille et de fond.",
+          "Si vous avez changé de nom, incluez le justificatif légal."
+        ]
+      },
+      "first-passport": {
+        "title": "Obtenir son premier passeport",
+        "description": "Ce dont les primo-demandeurs ont généralement besoin et comment se préparer.",
+        "metaTitle": "Guide du premier passeport — Visa Expeditor",
+        "metaDescription": "Guide de première demande de passeport : documents, photos, preuve d'identité et conseils de dépôt.",
+        "intro": "Les premières demandes de passeport exigent souvent une vérification d'identité en personne et des documents originaux.",
+        "steps": [
+          "Confirmez les exigences de citoyenneté/d'éligibilité du pays émetteur.",
+          "Rassemblez une preuve d'identité et une preuve de citoyenneté (originaux si requis).",
+          "Faites une photo de passeport conforme chez un prestataire fiable.",
+          "Remplissez le formulaire officiel sans signer avant instruction (si requis).",
+          "Prenez rendez-vous ou rendez-vous dans un centre agréé.",
+          "Payez les frais officiels et conservez le reçu/le suivi."
+        ],
+        "tips": [
+          "Apportez des originaux, pas seulement des copies, lorsque requis.",
+          "Vérifiez que noms et dates correspondent sur tous les documents.",
+          "Déposez bien avant le voyage ; une première demande peut prendre plus de temps."
+        ]
+      },
+      "lost-passport": {
+        "title": "Remplacer un passeport perdu ou volé",
+        "description": "Les étapes immédiates pour vous protéger et remplacer votre passeport.",
+        "metaTitle": "Guide passeport perdu ou volé — Visa Expeditor",
+        "metaDescription": "Que faire en cas de perte ou vol de passeport : signaler, protéger votre identité et demander un remplacement.",
+        "intro": "Si votre passeport est perdu ou volé, agissez vite pour limiter les risques d'identité et éviter les perturbations de voyage.",
+        "steps": [
+          "Signalez la perte/le vol aux autorités locales si nécessaire et conservez le rapport.",
+          "Déclarez le passeport perdu/volé auprès de l'autorité officielle des passeports de votre pays.",
+          "Rassemblez vos pièces d'identité et toute copie/photo disponible du passeport perdu.",
+          "Remplissez le formulaire officiel de remplacement/perte.",
+          "Déposez la demande de remplacement et payez les frais officiels.",
+          "Si vous êtes à l'étranger, contactez votre ambassade ou consulat pour les options de voyage d'urgence."
+        ],
+        "tips": [
+          "Conservez une copie numérique de votre passeport dans un endroit sûr.",
+          "Ne voyagez pas avec un passeport déclaré perdu/volé.",
+          "Demandez à l'ambassade les documents d'urgence si vous devez voyager rapidement."
+        ]
+      },
+      "visa-documents": {
+        "title": "Checklist des documents de visa courants",
+        "description": "Les documents les plus demandés pour un visa et comment les préparer.",
+        "metaTitle": "Guide des documents de visa — Visa Expeditor",
+        "metaDescription": "Documents courants pour les visas : passeport, photos, finances, itinéraire et justificatifs.",
+        "intro": "Les exigences exactes dépendent de la destination et du type de visa, mais beaucoup de demandes exigent les mêmes documents de base.",
+        "steps": [
+          "Vérifiez la checklist officielle de la destination pour votre nationalité et type de visa.",
+          "Confirmez la validité du passeport et les exigences de pages vierges.",
+          "Préparez des photos conformes et le formulaire complété.",
+          "Rassemblez les preuves de voyage (itinéraire/réservations) et d'hébergement si requis.",
+          "Préparez les preuves financières et professionnelles/scolaires selon le cas.",
+          "Ajoutez les justificatifs (invitation, assurance, actes civils) si requis."
+        ],
+        "tips": [
+          "Utilisez la checklist officielle comme source de vérité.",
+          "N'envoyez pas de dates incohérentes entre les documents.",
+          "Conservez des copies numériques de tout ce que vous soumettez."
+        ]
+      },
+      "entry-requirements": {
+        "title": "Comment vérifier les conditions d'entrée",
+        "description": "Une méthode sûre pour vérifier visa, passeport et règles d'entrée avant de voyager.",
+        "metaTitle": "Guide des conditions d'entrée — Visa Expeditor",
+        "metaDescription": "Comment vérifier les conditions de visa et d'entrée en toute sécurité avec des sources officielles.",
+        "intro": "Les règles d'entrée dépendent de votre passeport, destination, motif et durée du séjour. Vérifiez toujours avec des sources officielles près du départ.",
+        "steps": [
+          "Confirmez la nationalité de votre passeport et la destination.",
+          "Identifiez le motif du voyage (tourisme, affaires, études, travail, transit).",
+          "Consultez le site officiel d'immigration de la destination pour votre nationalité.",
+          "Vérifiez la validité du passeport, les pages vierges et les règles de billet retour/continuation.",
+          "Vérifiez les exigences santé, assurance et déclaration douanière si applicable.",
+          "Revérifiez peu avant le départ car les règles peuvent changer."
+        ],
+        "tips": [
+          "Utilisez les sources gouvernementales officielles comme autorité finale.",
+          "Conservez une copie ou un lien de la règle consultée.",
+          "Vérifiez aussi les règles de chaque pays de transit."
+        ]
+      },
+      "photo-requirements": {
+        "title": "Bases des photos de passeport et visa",
+        "description": "Comment éviter les refus de photo avec des vérifications simples.",
+        "metaTitle": "Guide des exigences photo — Visa Expeditor",
+        "metaDescription": "Bases photo passeport/visa : taille, fond, éclairage et erreurs courantes à éviter.",
+        "intro": "Les refus de photo sont fréquents et évitables. Suivez toujours la spécification officielle de la demande concernée.",
+        "steps": [
+          "Utilisez la taille et le format officiels pour la demande concernée.",
+          "Prenez la photo sur fond clair uni avec un éclairage uniforme.",
+          "Gardez une expression neutre, regardez l'objectif, sans chapeau/reflets (sauf exception).",
+          "Assurez-vous que l'image est nette, non filtrée et récente.",
+          "Vérifiez les règles du fichier numérique (taille, dimensions, format) en cas de téléversement.",
+          "Imprimez sur papier photo de qualité si des copies physiques sont requises."
+        ],
+        "tips": [
+          "N'utilisez pas de filtres ni de retouches excessives.",
+          "Les reflets sur lunettes et les ombres sont des causes fréquentes de refus.",
+          "En cas de doute, utilisez un service photo professionnel."
+        ]
+      }
+    }
+  },
+  "processingPage": {
+    "meta": {
+      "title": "Délais de traitement — Visa Expeditor",
+      "description": "Ce qui influence les délais de passeport et de visa, avec des liens officiels par destination."
+    },
+    "hero": {
+      "eyebrow": "Planification",
+      "heading": "Délais de traitement",
+      "subhead": "Les délais varient selon le pays, la saison et le type de demande. Utilisez les sources officielles pour les délais actuels."
+    },
+    "whatAffects": {
+      "heading": "Ce qui influence le délai",
+      "items": [
+        "Type de demande (nouvelle, renouvellement, remplacement, catégorie de visa).",
+        "Demande saisonnière et arriérés locaux.",
+        "Dossier complet et photo conforme.",
+        "Contrôles de sécurité ou demandes de preuves supplémentaires.",
+        "Délais postaux/coursier et disponibilité des rendez-vous.",
+        "Lieu de dépôt (national, ambassade, consulat ou en ligne)."
+      ]
+    },
+    "note": "Nous ne publions pas de promesses fixes de délais car les délais officiels changent. Vérifiez toujours le lien officiel pour l'estimation la plus récente avant de payer ou réserver.",
+    "official": {
+      "heading": "Sources officielles par destination",
+      "subhead": "Utilisez ces liens officiels gouvernementaux/portails pour les délais et exigences actuels.",
+      "checkEmbassy": "Consultez le site officiel de l'ambassade ou de l'immigration pour les délais actuels."
+    },
+    "cta": {
+      "title": "Besoin d'aide pour planifier les délais ?",
+      "body": "Nous pouvons vous aider à préparer un dossier complet pour réduire les retards évitables.",
+      "button": "Nous contacter"
+    }
+  },
+  "insightsPage": {
+    "meta": {
+      "title": "Conseils voyage — Visa Expeditor",
+      "description": "Explications claires sur les règles de voyage, la validité du passeport et les conditions d'entrée."
+    },
+    "hero": {
+      "eyebrow": "Conseils",
+      "heading": "Les règles de voyage, expliquées",
+      "subhead": "Des explications pratiques pour comprendre les conditions d'entrée avant de réserver ou demander."
+    },
+    "readMore": "Lire l'article",
+    "items": {
+      "entry-rules-change": {
+        "date": "2026-05-01",
+        "title": "Pourquoi les règles d'entrée changent — et comment vérifier",
+        "description": "Les politiques de visa et d'entrée peuvent changer vite. Voici une habitude de vérification sûre.",
+        "metaTitle": "Pourquoi les règles d'entrée changent — Visa Expeditor",
+        "metaDescription": "Pourquoi les règles de visa changent et comment vérifier avec des sources officielles.",
+        "intro": "Les règles d'entrée sont des décisions politiques, pas des faits statiques. Vérifiez toujours.",
+        "body": [
+          "Les gouvernements mettent à jour les règles pour la sécurité, la réciprocité, la santé publique et la politique migratoire. Une règle valable l'an dernier peut ne plus l'être.",
+          "Les compagnies aériennes peuvent appliquer des règles à l'enregistrement, mais l'autorité frontalière décide au final. D'où l'importance des sources officielles.",
+          "Vérifiez en deux étapes : consultez notre résumé, puis ouvrez la source officielle et revérifiez près du départ.",
+          "En cas de conflit, suivez l'autorité officielle d'immigration de la destination et contactez l'ambassade/consulat."
+        ]
+      },
+      "passport-validity-mistakes": {
+        "date": "2026-05-01",
+        "title": "Erreurs de validité du passeport qui bloquent un voyage",
+        "description": "Les malentendus fréquents sur la validité et comment les éviter.",
+        "metaTitle": "Erreurs de validité du passeport — Visa Expeditor",
+        "metaDescription": "Erreurs courantes de validité de passeport et comment éviter les refus d'embarquement.",
+        "intro": "Un passeport non expiré ne suffit pas toujours. Beaucoup de pays exigent des mois de validité supplémentaires.",
+        "body": [
+          "Certains pays exigent 3 ou 6 mois de validité au-delà de l'arrivée ou du départ. D'autres exigent la validité pendant tout le séjour.",
+          "Les exigences de pages vierges peuvent aussi bloquer le voyage. Certains pays demandent une ou deux pages vierges.",
+          "Les différences de nom entre billet et passeport peuvent poser problème à l'enregistrement. Renouvelez si le passeport est abîmé ou proche de l'expiration.",
+          "Utilisez notre outil de validité comme vérification rapide, puis confirmez la règle exacte sur la source officielle."
+        ]
+      },
+      "evisa-vs-eta": {
+        "date": "2026-05-01",
+        "title": "eVisa vs AVE/ETA vs visa à l'arrivée",
+        "description": "Ils se ressemblent mais fonctionnent différemment. Sachez quoi demander avant de voyager.",
+        "metaTitle": "eVisa vs ETA vs visa à l'arrivée — Visa Expeditor",
+        "metaDescription": "Comprendre la différence entre eVisa, ETA et visa à l'arrivée avant de voyager.",
+        "intro": "Les autorisations électroniques ne sont pas toutes identiques. Le bon choix dépend des règles de la destination pour votre passeport.",
+        "body": [
+          "Un eVisa est généralement une demande en ligne à approuver avant le voyage. Il peut exiger des documents, des frais et un délai.",
+          "Une ETA est souvent une autorisation préalable plus légère liée au passeport, mais elle doit aussi être approuvée avant l'embarquement si requis.",
+          "Un visa à l'arrivée est délivré à la frontière/aéroport dans certains pays, mais vous pouvez encore avoir besoin de photos, frais, preuve de sortie ou d'éligibilité.",
+          "Ne supposez jamais qu'« électronique » veut dire instantané. Vérifiez délai, site officiel et documents avant de réserver."
+        ]
+      }
+    }
   }
 }

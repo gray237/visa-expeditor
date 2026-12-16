@@ -5,6 +5,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { escapeHtml, sendEmail, TEAM_EMAIL } from "@/lib/resend";
 import { isSubmissionRateLimited } from "@/lib/rate-limit";
 import { isTurnstileConfigured, verifyTurnstile } from "@/lib/turnstile";
+import { getDb } from "@/lib/db";
 
 export type ContactState =
   | { status: "success" }
@@ -92,6 +93,18 @@ export async function submitContact(
     "",
     message,
   ].join("\n");
+
+  const db = getDb();
+  if (db) {
+    try {
+      await db`
+        INSERT INTO contact_messages (name, email, topic, message, locale, source_ip_hash)
+        VALUES (${name}, ${email}, ${topic}, ${message}, ${locale}, ${ip ? "received" : null})
+      `;
+    } catch (err) {
+      console.error("[contact] Failed to store message.", err);
+    }
+  }
 
   const { error } = await sendEmail({
     to: TEAM_EMAIL,

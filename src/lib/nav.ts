@@ -73,7 +73,7 @@ export const NAV_ITEMS: NavItem[] = [
     href: "/tools",
     items: [
       { key: "visaChecker", href: "/tools/visa-checker", icon: Search },
-      { key: "passportPower", href: "/tools/passport-power", icon: BarChart3, soon: true },
+      { key: "passportPower", href: "/tools/passport-power", icon: BarChart3 },
       { key: "checklist", href: "/tools/checklist", icon: ClipboardCheck },
       { key: "passportValidity", href: "/tools/passport-validity", icon: CalendarCheck },
     ],
@@ -84,10 +84,10 @@ export const NAV_ITEMS: NavItem[] = [
     key: "resources",
     href: "/resources",
     items: [
-      { key: "processingTimes", href: "/resources/processing-times", icon: Clock, soon: true },
-      { key: "guides", href: "/resources/guides", icon: BookOpen, soon: true },
+      { key: "processingTimes", href: "/resources/processing-times", icon: Clock },
+      { key: "guides", href: "/resources/guides", icon: BookOpen },
       { key: "faqs", href: "/resources/faqs", icon: HelpCircle },
-      { key: "insights", href: "/insights", icon: Newspaper, soon: true },
+      { key: "insights", href: "/insights", icon: Newspaper },
     ],
     viewAllHref: "/resources",
     align: "end",

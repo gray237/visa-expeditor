@@ -49,3 +49,12 @@ next-env.d.ts
 # allow the documented example env file
 !.env.example
 .neon
+
+# Sentry Config File
+.env.sentry-build-plugin
+
+# Local secrets
+/.secrets/
+
+# Destination images (hosted on Cloudinary)
+/public/images/final/destinations/

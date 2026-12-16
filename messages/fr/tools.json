@@ -30,8 +30,8 @@
       "description": "Créez une liste des documents généralement exigés selon votre type d'entrée."
     },
     "passportPower": {
-      "label": "Puissance du Passeport",
-      "description": "Découvrez où votre passeport peut vous emmener, calculé à partir de notre propre jeu de données."
+      "label": "Puissance du passeport",
+      "description": "Découvrez où votre passeport peut vous emmener, calculé à partir de notre jeu de données."
     },
     "idp": {
       "label": "Permis International de Conduire",
@@ -205,5 +205,37 @@
         "button": "Nous Contacter"
       }
     }
+  },
+  "passportPowerPage": {
+    "meta": {
+      "title": "Puissance du passeport — Visa Expeditor",
+      "description": "Découvrez combien de destinations votre passeport peut atteindre selon notre jeu de données sourcé."
+    },
+    "hero": {
+      "eyebrow": "Accès voyage",
+      "heading": "Puissance du passeport",
+      "subhead": "Découvrez où votre passeport peut vous emmener, selon notre jeu de données sur les conditions d'entrée."
+    },
+    "form": {
+      "heading": "Choisir un passeport",
+      "description": "Sélectionnez un passeport pour voir l'accès aux destinations de notre jeu de données."
+    },
+    "score": {
+      "label": "Score d'accès",
+      "outOf": "sur {total} destinations avec entrée sans visa ou électronique",
+      "note": "Le score compte les destinations sans visa/libre circulation plus eVisa/ETA/visa à l'arrivée dans notre jeu de données."
+    },
+    "groups": {
+      "visaFree": "Sans visa",
+      "electronic": "eVisa / ETA / VÀA",
+      "visaRequired": "Visa requis",
+      "unknown": "Aucune donnée"
+    },
+    "result": {
+      "heading": "Destinations",
+      "description": "Regroupées par type d'entrée du jeu de données. Vérifiez toujours la source officielle avant de voyager.",
+      "empty": "Aucune destination dans ce groupe."
+    },
+    "disclaimer": "Ceci est un résumé informatif basé sur des données importées, pas une décision officielle. Les règles changent et les autorités frontalières décident de l'admission."
   }
 }

@@ -1,6 +1,6 @@
 "use server";
 
-import { neon } from "@neondatabase/serverless";
+import { getDb } from "@/lib/db";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { getLocale, getTranslations } from "next-intl/server";
@@ -73,30 +73,28 @@ export async function submitApplication(
     return { status: "error", error: "turnstile" };
   }
 
-  const databaseUrl = process.env.DATABASE_URL?.trim();
-  if (!databaseUrl) return { status: "error", error: "databaseNotConfigured" };
+  const db = getDb();
+  if (!db) return { status: "error", error: "databaseNotConfigured" };
   if (!resend || !TEAM_EMAIL) return { status: "error", error: "emailNotConfigured" };
 
   const application = parsed.data;
+  const locale = await getLocale();
   try {
-    const sql = neon(databaseUrl);
-    await sql`
+    await db`
       INSERT INTO visa_applications (
         service, purpose, passport_country, destination, full_name, email, phone,
-        travel_start, travel_end, message
+        travel_start, travel_end, message, locale, source
       ) VALUES (
         ${application.service}, ${application.purpose}, ${application.passport},
         ${application.destination}, ${application.name}, ${application.email},
-        ${application.phone || null}, ${application.travelStart}, ${application.travelEnd},
-        ${application.message || null}
+        ${application.phone || null}, ${application.travelStart || null}, ${application.travelEnd || null},
+        ${application.message || null}, ${locale}, 'start-form'
       )
     `;
-  } catch {
-    console.error("[start] Application insert failed.");
+  } catch (err) {
+    console.error("[start] Application insert failed.", err);
     return { status: "error", error: "databaseUnavailable" };
   }
-
-  const locale = await getLocale();
   const t = await getTranslations({ locale, namespace: "start" });
   const safeName = escapeHtml(application.name);
   const safeEmail = escapeHtml(application.email);

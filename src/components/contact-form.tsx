@@ -22,7 +22,7 @@ export function ContactForm({ turnstileConfigured }: { turnstileConfigured: bool
   );
   const protectionRequired = process.env.NODE_ENV === "production";
   const protectionReady = !protectionRequired || turnstileConfigured;
-  const supportEmail = process.env.NEXT_PUBLIC_SUPPORT_EMAIL?.trim();
+  const supportEmail = process.env.NEXT_PUBLIC_SUPPORT_EMAIL?.trim() || "hello@visaexpeditor.com";
 
   if (state?.status === "success") {
     return (

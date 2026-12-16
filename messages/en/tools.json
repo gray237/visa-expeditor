@@ -31,7 +31,7 @@
     },
     "passportPower": {
       "label": "Passport Power",
-      "description": "See where your passport can take you, computed from our own dataset."
+      "description": "See where your passport can take you, computed from our sourced dataset."
     },
     "idp": {
       "label": "International Driving Permit",
@@ -205,5 +205,37 @@
         "button": "Contact Us"
       }
     }
+  },
+  "passportPowerPage": {
+    "meta": {
+      "title": "Passport Power — Visa Expeditor",
+      "description": "See how many destinations your passport can access based on our sourced visa dataset."
+    },
+    "hero": {
+      "eyebrow": "Travel Access",
+      "heading": "Passport Power",
+      "subhead": "See where your passport can take you, based on our sourced entry-requirements dataset."
+    },
+    "form": {
+      "heading": "Choose a passport",
+      "description": "Select a passport to see access across the destinations in our dataset."
+    },
+    "score": {
+      "label": "Access score",
+      "outOf": "of {total} destinations with visa-free or electronic entry",
+      "note": "Score counts visa-free/freedom-of-movement plus eVisa/ETA/visa-on-arrival destinations in our dataset."
+    },
+    "groups": {
+      "visaFree": "Visa-free",
+      "electronic": "eVisa / ETA / VOA",
+      "visaRequired": "Visa required",
+      "unknown": "No data"
+    },
+    "result": {
+      "heading": "Destinations",
+      "description": "Grouped by entry type from the dataset. Always confirm with the official source before travel.",
+      "empty": "No destinations in this group."
+    },
+    "disclaimer": "This is an informational summary from imported dataset records, not an official decision. Entry rules change and border authorities decide admission."
   }
 }

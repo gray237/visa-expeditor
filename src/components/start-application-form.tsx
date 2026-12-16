@@ -41,7 +41,7 @@ export function StartApplicationForm({
 }) {
   const locale = useLocale();
   const t = useTranslations("start");
-  const supportEmail = process.env.NEXT_PUBLIC_SUPPORT_EMAIL?.trim();
+  const supportEmail = process.env.NEXT_PUBLIC_SUPPORT_EMAIL?.trim() || "hello@visaexpeditor.com";
   const [state, formAction, isPending] = useActionState<ApplicationState, FormData>(
     submitApplication,
     undefined,

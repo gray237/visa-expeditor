@@ -13,21 +13,7 @@ export interface ComingSoonRoute {
  * Routes that exist and must return HTTP 200 with a noindex ComingSoon page
  * (P1-2). They are intentionally excluded from the sitemap.
  */
-export const COMING_SOON_ROUTES: ComingSoonRoute[] = [
-  { path: "/tools/passport-power", key: "toolsPassportPower", slot: "page.tools.hero" },
-  { path: "/resources/guides", key: "resourcesGuides", slot: "page.resources.hero" },
-  { path: "/resources/processing-times", key: "resourcesProcessingTimes", slot: "page.resources.hero" },
-  { path: "/insights", key: "insights", slot: "page.insights.hero" },
-  { path: "/immigration/united-states", key: "immigrationUnitedStates", slot: "page.immigration.hero" },
-  { path: "/immigration/canada", key: "immigrationCanada", slot: "page.immigration.hero" },
-  { path: "/immigration/united-kingdom", key: "immigrationUnitedKingdom", slot: "page.immigration.hero" },
-  { path: "/immigration/australia", key: "immigrationAustralia", slot: "page.immigration.hero" },
-  { path: "/immigration/portugal", key: "immigrationPortugal", slot: "page.immigration.hero" },
-  { path: "/immigration/new-zealand", key: "immigrationNewZealand", slot: "page.immigration.hero" },
-  { path: "/immigration/united-states/green-card-lottery", key: "immigrationGreenCardLottery", slot: "page.immigration.hero" },
-  { path: "/immigration/skilled-worker", key: "immigrationSkilledWorker", slot: "page.immigration.hero" },
-  { path: "/immigration/digital-nomad", key: "immigrationDigitalNomad", slot: "page.immigration.hero" },
-];
+export const COMING_SOON_ROUTES: ComingSoonRoute[] = [];
 
 const BY_PATH = new Map(COMING_SOON_ROUTES.map((route) => [route.path, route]));
 

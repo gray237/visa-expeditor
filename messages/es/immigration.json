@@ -364,6 +364,708 @@
         "body": "Hable con nosotros sobre los documentos involucrados; las decisiones de inversión son suyas.",
         "button": "Contáctenos"
       }
+    },
+    "unitedStates": {
+      "meta": {
+        "title": "Inmigración a Estados Unidos — Visa Expeditor",
+        "description": "Orientación sobre vías comunes de inmigración a EE. UU. y los documentos requeridos."
+      },
+      "hero": {
+        "eyebrow": "Vías de EE. UU.",
+        "heading": "Vías de inmigración a EE. UU.",
+        "subhead": "Comprende rutas comunes para vivir, trabajar o estudiar en Estados Unidos."
+      },
+      "overview": {
+        "heading": "Qué cubre este servicio",
+        "p1": "La inmigración de EE. UU. incluye vías familiares, laborales, humanitarias y de diversidad. Cada ruta tiene reglas, formularios y evidencia propios.",
+        "p2": "Te ayudamos a identificar una vía posible, organizar documentos y preparar una solicitud completa. No damos asesoría legal ni garantizamos resultados."
+      },
+      "whoFor": {
+        "heading": "Para quién es",
+        "i1": "Personas que exploran opciones familiares o laborales.",
+        "i2": "Solicitantes que necesitan ayuda con formularios y evidencia.",
+        "i3": "Quienes desean una lista clara antes de presentar por canales oficiales."
+      },
+      "steps": {
+        "heading": "Cómo funciona",
+        "s1": {
+          "title": "Confirmar tu objetivo y elegibilidad básica.",
+          "description": "Confirmamos que la ruta coincide con tu objetivo y elegibilidad básica."
+        },
+        "s2": {
+          "title": "Reunir documentos civiles, financieros y de identidad.",
+          "description": "Damos una lista y ayudamos a reunir los registros correctos."
+        },
+        "s3": {
+          "title": "Preparar y revisar formularios para consistencia.",
+          "description": "Revisamos formularios y documentos para completitud y consistencia."
+        },
+        "s4": {
+          "title": "Presentar por canales oficiales y seguir próximos pasos.",
+          "description": "Presentas por el canal oficial; te ayudamos a entender los próximos pasos."
+        }
+      },
+      "requirements": {
+        "heading": "Qué necesitarás normalmente",
+        "r1": {
+          "label": "Pasaporte válido",
+          "value": "Pasaporte válido e historial de viaje si aplica."
+        },
+        "r2": {
+          "label": "Registros civiles",
+          "value": "Actas de nacimiento/matrimonio y traducciones si se requieren."
+        },
+        "r3": {
+          "label": "Evidencia de respaldo",
+          "value": "Prueba de elegibilidad para la vía seleccionada."
+        },
+        "r4": {
+          "label": "Formularios",
+          "value": "Formularios oficiales completos y recibos de tasas."
+        }
+      },
+      "faqs": {
+        "heading": "Preguntas frecuentes",
+        "q1": "¿Garantizan la aprobación?",
+        "a1": "No. Las decisiones las toman autoridades oficiales. Te ayudamos a preparar una solicitud completa.",
+        "q2": "¿Dan asesoría legal?",
+        "a2": "No. Ofrecemos preparación de documentos y orientación de proceso, no asesoría legal.",
+        "q3": "¿Dónde encuentro reglas oficiales?",
+        "a3": "Usa siempre el sitio oficial de inmigración del gobierno del país de destino.",
+        "q4": "¿Pueden ayudar con documentos?",
+        "a4": "Sí. Podemos ayudarte a organizar y revisar los documentos requeridos para tu ruta.",
+        "q5": "¿Cuánto tarda?",
+        "a5": "Los tiempos varían según la ruta y autoridad. Revisa tiempos oficiales antes de aplicar."
+      },
+      "cta": {
+        "title": "¿Listo para comenzar?",
+        "body": "Contáctanos con tu objetivo y te indicaremos los próximos pasos.",
+        "button": "Contáctanos"
+      }
+    },
+    "canada": {
+      "meta": {
+        "title": "Inmigración a Canadá — Visa Expeditor",
+        "description": "Orientación sobre vías comunes de inmigración a Canadá y documentos requeridos."
+      },
+      "hero": {
+        "eyebrow": "Vías de Canadá",
+        "heading": "Vías de inmigración a Canadá",
+        "subhead": "Explora rutas comunes para visitar, trabajar, estudiar o establecerte en Canadá."
+      },
+      "overview": {
+        "heading": "Qué cubre este servicio",
+        "p1": "Canadá ofrece vías por Express Entry, patrocinio familiar, estudio, permisos de trabajo y programas provinciales. Los requisitos dependen del programa y tu perfil.",
+        "p2": "Te ayudamos a entender la vía, preparar documentos y evitar errores comunes. Las decisiones las toman las autoridades canadienses."
+      },
+      "whoFor": {
+        "heading": "Para quién es",
+        "i1": "Trabajadores calificados que exploran residencia permanente.",
+        "i2": "Familias que planean patrocinio o reunificación.",
+        "i3": "Estudiantes y trabajadores que preparan permisos."
+      },
+      "steps": {
+        "heading": "Cómo funciona",
+        "s1": {
+          "title": "Identificar el programa adecuado.",
+          "description": "Confirmamos que la ruta coincide con tu objetivo y elegibilidad básica."
+        },
+        "s2": {
+          "title": "Revisar elegibilidad y evidencia requerida.",
+          "description": "Damos una lista y ayudamos a reunir los registros correctos."
+        },
+        "s3": {
+          "title": "Preparar formularios y documentos de respaldo.",
+          "description": "Revisamos formularios y documentos para completitud y consistencia."
+        },
+        "s4": {
+          "title": "Presentar por canales oficiales de IRCC.",
+          "description": "Presentas por el canal oficial; te ayudamos a entender los próximos pasos."
+        }
+      },
+      "requirements": {
+        "heading": "Qué necesitarás normalmente",
+        "r1": {
+          "label": "Pasaporte",
+          "value": "Pasaporte válido y documentos de identidad."
+        },
+        "r2": {
+          "label": "Prueba de elegibilidad",
+          "value": "Educación, trabajo, idioma o relación según aplique."
+        },
+        "r3": {
+          "label": "Documentos financieros",
+          "value": "Prueba de fondos o patrocinio cuando se requiera."
+        },
+        "r4": {
+          "label": "Formularios y tasas",
+          "value": "Solicitudes completas y recibos oficiales."
+        }
+      },
+      "faqs": {
+        "heading": "Preguntas frecuentes",
+        "q1": "¿Garantizan la aprobación?",
+        "a1": "No. Las decisiones las toman autoridades oficiales. Te ayudamos a preparar una solicitud completa.",
+        "q2": "¿Dan asesoría legal?",
+        "a2": "No. Ofrecemos preparación de documentos y orientación de proceso, no asesoría legal.",
+        "q3": "¿Dónde encuentro reglas oficiales?",
+        "a3": "Usa siempre el sitio oficial de inmigración del gobierno del país de destino.",
+        "q4": "¿Pueden ayudar con documentos?",
+        "a4": "Sí. Podemos ayudarte a organizar y revisar los documentos requeridos para tu ruta.",
+        "q5": "¿Cuánto tarda?",
+        "a5": "Los tiempos varían según la ruta y autoridad. Revisa tiempos oficiales antes de aplicar."
+      },
+      "cta": {
+        "title": "¿Listo para comenzar?",
+        "body": "Contáctanos con tu objetivo y te indicaremos los próximos pasos.",
+        "button": "Contáctanos"
+      }
+    },
+    "unitedKingdom": {
+      "meta": {
+        "title": "Inmigración al Reino Unido — Visa Expeditor",
+        "description": "Orientación sobre rutas de inmigración al Reino Unido y preparación de documentos."
+      },
+      "hero": {
+        "eyebrow": "Inmigración al Reino Unido",
+        "heading": "Inmigración al Reino Unido",
+        "subhead": "Orientación sobre rutas de inmigración al Reino Unido y preparación de documentos."
+      },
+      "overview": {
+        "heading": "Qué cubre este servicio",
+        "p1": "Las rutas del Reino Unido incluyen trabajo, familia, estudio y asentamiento con reglas específicas.",
+        "p2": "Te ayudamos a preparar documentos y entender pasos oficiales. No damos asesoría legal ni garantizamos resultados."
+      },
+      "whoFor": {
+        "heading": "Para quién es",
+        "i1": "Solicitantes que exploran esta vía.",
+        "i2": "Personas que necesitan apoyo con documentos.",
+        "i3": "Quienes necesitan una lista clara antes de aplicar."
+      },
+      "steps": {
+        "heading": "Cómo funciona",
+        "s1": {
+          "title": "Confirmar elegibilidad y objetivo.",
+          "description": "Confirmamos que la ruta coincide con tu objetivo y elegibilidad básica."
+        },
+        "s2": {
+          "title": "Reunir documentos requeridos.",
+          "description": "Damos una lista y ayudamos a reunir los registros correctos."
+        },
+        "s3": {
+          "title": "Preparar y revisar la solicitud.",
+          "description": "Revisamos formularios y documentos para completitud y consistencia."
+        },
+        "s4": {
+          "title": "Presentar por canales oficiales.",
+          "description": "Presentas por el canal oficial; te ayudamos a entender los próximos pasos."
+        }
+      },
+      "requirements": {
+        "heading": "Qué necesitarás normalmente",
+        "r1": {
+          "label": "Pasaporte",
+          "value": "Pasaporte válido y registros de identidad."
+        },
+        "r2": {
+          "label": "Evidencia de respaldo",
+          "value": "Documentos que prueben elegibilidad para esta ruta."
+        },
+        "r3": {
+          "label": "Formularios",
+          "value": "Formularios oficiales completos y recibos."
+        },
+        "r4": {
+          "label": "Documentos extra",
+          "value": "Evidencia específica solicitada por autoridades."
+        }
+      },
+      "faqs": {
+        "heading": "Preguntas frecuentes",
+        "q1": "¿Garantizan la aprobación?",
+        "a1": "No. Las decisiones las toman autoridades oficiales. Te ayudamos a preparar una solicitud completa.",
+        "q2": "¿Dan asesoría legal?",
+        "a2": "No. Ofrecemos preparación de documentos y orientación de proceso, no asesoría legal.",
+        "q3": "¿Dónde encuentro reglas oficiales?",
+        "a3": "Usa siempre el sitio oficial de inmigración del gobierno del país de destino.",
+        "q4": "¿Pueden ayudar con documentos?",
+        "a4": "Sí. Podemos ayudarte a organizar y revisar los documentos requeridos para tu ruta.",
+        "q5": "¿Cuánto tarda?",
+        "a5": "Los tiempos varían según la ruta y autoridad. Revisa tiempos oficiales antes de aplicar."
+      },
+      "cta": {
+        "title": "¿Listo para comenzar?",
+        "body": "Contáctanos con tu objetivo y te indicaremos los próximos pasos.",
+        "button": "Contáctanos"
+      }
+    },
+    "australia": {
+      "meta": {
+        "title": "Inmigración a Australia — Visa Expeditor",
+        "description": "Orientación sobre rutas de inmigración a Australia y preparación de documentos."
+      },
+      "hero": {
+        "eyebrow": "Inmigración a Australia",
+        "heading": "Inmigración a Australia",
+        "subhead": "Orientación sobre rutas de inmigración a Australia y preparación de documentos."
+      },
+      "overview": {
+        "heading": "Qué cubre este servicio",
+        "p1": "Australia ofrece vías calificadas, familiares, de estudio y patrocinadas por empleador gestionadas por Home Affairs.",
+        "p2": "Te ayudamos a preparar documentos y entender pasos oficiales. No damos asesoría legal ni garantizamos resultados."
+      },
+      "whoFor": {
+        "heading": "Para quién es",
+        "i1": "Solicitantes que exploran esta vía.",
+        "i2": "Personas que necesitan apoyo con documentos.",
+        "i3": "Quienes necesitan una lista clara antes de aplicar."
+      },
+      "steps": {
+        "heading": "Cómo funciona",
+        "s1": {
+          "title": "Confirmar elegibilidad y objetivo.",
+          "description": "Confirmamos que la ruta coincide con tu objetivo y elegibilidad básica."
+        },
+        "s2": {
+          "title": "Reunir documentos requeridos.",
+          "description": "Damos una lista y ayudamos a reunir los registros correctos."
+        },
+        "s3": {
+          "title": "Preparar y revisar la solicitud.",
+          "description": "Revisamos formularios y documentos para completitud y consistencia."
+        },
+        "s4": {
+          "title": "Presentar por canales oficiales.",
+          "description": "Presentas por el canal oficial; te ayudamos a entender los próximos pasos."
+        }
+      },
+      "requirements": {
+        "heading": "Qué necesitarás normalmente",
+        "r1": {
+          "label": "Pasaporte",
+          "value": "Pasaporte válido y registros de identidad."
+        },
+        "r2": {
+          "label": "Evidencia de respaldo",
+          "value": "Documentos que prueben elegibilidad para esta ruta."
+        },
+        "r3": {
+          "label": "Formularios",
+          "value": "Formularios oficiales completos y recibos."
+        },
+        "r4": {
+          "label": "Documentos extra",
+          "value": "Evidencia específica solicitada por autoridades."
+        }
+      },
+      "faqs": {
+        "heading": "Preguntas frecuentes",
+        "q1": "¿Garantizan la aprobación?",
+        "a1": "No. Las decisiones las toman autoridades oficiales. Te ayudamos a preparar una solicitud completa.",
+        "q2": "¿Dan asesoría legal?",
+        "a2": "No. Ofrecemos preparación de documentos y orientación de proceso, no asesoría legal.",
+        "q3": "¿Dónde encuentro reglas oficiales?",
+        "a3": "Usa siempre el sitio oficial de inmigración del gobierno del país de destino.",
+        "q4": "¿Pueden ayudar con documentos?",
+        "a4": "Sí. Podemos ayudarte a organizar y revisar los documentos requeridos para tu ruta.",
+        "q5": "¿Cuánto tarda?",
+        "a5": "Los tiempos varían según la ruta y autoridad. Revisa tiempos oficiales antes de aplicar."
+      },
+      "cta": {
+        "title": "¿Listo para comenzar?",
+        "body": "Contáctanos con tu objetivo y te indicaremos los próximos pasos.",
+        "button": "Contáctanos"
+      }
+    },
+    "portugal": {
+      "meta": {
+        "title": "Inmigración a Portugal — Visa Expeditor",
+        "description": "Orientación sobre rutas de residencia en Portugal y preparación de documentos."
+      },
+      "hero": {
+        "eyebrow": "Inmigración a Portugal",
+        "heading": "Inmigración a Portugal",
+        "subhead": "Orientación sobre rutas de residencia en Portugal y preparación de documentos."
+      },
+      "overview": {
+        "heading": "Qué cubre este servicio",
+        "p1": "Portugal ofrece rutas de residencia incluyendo trabajo, reunificación familiar, estudio y otras vías legales sujetas a requisitos oficiales.",
+        "p2": "Te ayudamos a preparar documentos y entender pasos oficiales. No damos asesoría legal ni garantizamos resultados."
+      },
+      "whoFor": {
+        "heading": "Para quién es",
+        "i1": "Solicitantes que exploran esta vía.",
+        "i2": "Personas que necesitan apoyo con documentos.",
+        "i3": "Quienes necesitan una lista clara antes de aplicar."
+      },
+      "steps": {
+        "heading": "Cómo funciona",
+        "s1": {
+          "title": "Confirmar elegibilidad y objetivo.",
+          "description": "Confirmamos que la ruta coincide con tu objetivo y elegibilidad básica."
+        },
+        "s2": {
+          "title": "Reunir documentos requeridos.",
+          "description": "Damos una lista y ayudamos a reunir los registros correctos."
+        },
+        "s3": {
+          "title": "Preparar y revisar la solicitud.",
+          "description": "Revisamos formularios y documentos para completitud y consistencia."
+        },
+        "s4": {
+          "title": "Presentar por canales oficiales.",
+          "description": "Presentas por el canal oficial; te ayudamos a entender los próximos pasos."
+        }
+      },
+      "requirements": {
+        "heading": "Qué necesitarás normalmente",
+        "r1": {
+          "label": "Pasaporte",
+          "value": "Pasaporte válido y registros de identidad."
+        },
+        "r2": {
+          "label": "Evidencia de respaldo",
+          "value": "Documentos que prueben elegibilidad para esta ruta."
+        },
+        "r3": {
+          "label": "Formularios",
+          "value": "Formularios oficiales completos y recibos."
+        },
+        "r4": {
+          "label": "Documentos extra",
+          "value": "Evidencia específica solicitada por autoridades."
+        }
+      },
+      "faqs": {
+        "heading": "Preguntas frecuentes",
+        "q1": "¿Garantizan la aprobación?",
+        "a1": "No. Las decisiones las toman autoridades oficiales. Te ayudamos a preparar una solicitud completa.",
+        "q2": "¿Dan asesoría legal?",
+        "a2": "No. Ofrecemos preparación de documentos y orientación de proceso, no asesoría legal.",
+        "q3": "¿Dónde encuentro reglas oficiales?",
+        "a3": "Usa siempre el sitio oficial de inmigración del gobierno del país de destino.",
+        "q4": "¿Pueden ayudar con documentos?",
+        "a4": "Sí. Podemos ayudarte a organizar y revisar los documentos requeridos para tu ruta.",
+        "q5": "¿Cuánto tarda?",
+        "a5": "Los tiempos varían según la ruta y autoridad. Revisa tiempos oficiales antes de aplicar."
+      },
+      "cta": {
+        "title": "¿Listo para comenzar?",
+        "body": "Contáctanos con tu objetivo y te indicaremos los próximos pasos.",
+        "button": "Contáctanos"
+      }
+    },
+    "newZealand": {
+      "meta": {
+        "title": "Inmigración a Nueva Zelanda — Visa Expeditor",
+        "description": "Orientación sobre rutas de inmigración a Nueva Zelanda y preparación de documentos."
+      },
+      "hero": {
+        "eyebrow": "Inmigración a Nueva Zelanda",
+        "heading": "Inmigración a Nueva Zelanda",
+        "subhead": "Orientación sobre rutas de inmigración a Nueva Zelanda y preparación de documentos."
+      },
+      "overview": {
+        "heading": "Qué cubre este servicio",
+        "p1": "Las vías de Nueva Zelanda incluyen residencia calificada, trabajo, familia y estudio administradas por Immigration New Zealand.",
+        "p2": "Te ayudamos a preparar documentos y entender pasos oficiales. No damos asesoría legal ni garantizamos resultados."
+      },
+      "whoFor": {
+        "heading": "Para quién es",
+        "i1": "Solicitantes que exploran esta vía.",
+        "i2": "Personas que necesitan apoyo con documentos.",
+        "i3": "Quienes necesitan una lista clara antes de aplicar."
+      },
+      "steps": {
+        "heading": "Cómo funciona",
+        "s1": {
+          "title": "Confirmar elegibilidad y objetivo.",
+          "description": "Confirmamos que la ruta coincide con tu objetivo y elegibilidad básica."
+        },
+        "s2": {
+          "title": "Reunir documentos requeridos.",
+          "description": "Damos una lista y ayudamos a reunir los registros correctos."
+        },
+        "s3": {
+          "title": "Preparar y revisar la solicitud.",
+          "description": "Revisamos formularios y documentos para completitud y consistencia."
+        },
+        "s4": {
+          "title": "Presentar por canales oficiales.",
+          "description": "Presentas por el canal oficial; te ayudamos a entender los próximos pasos."
+        }
+      },
+      "requirements": {
+        "heading": "Qué necesitarás normalmente",
+        "r1": {
+          "label": "Pasaporte",
+          "value": "Pasaporte válido y registros de identidad."
+        },
+        "r2": {
+          "label": "Evidencia de respaldo",
+          "value": "Documentos que prueben elegibilidad para esta ruta."
+        },
+        "r3": {
+          "label": "Formularios",
+          "value": "Formularios oficiales completos y recibos."
+        },
+        "r4": {
+          "label": "Documentos extra",
+          "value": "Evidencia específica solicitada por autoridades."
+        }
+      },
+      "faqs": {
+        "heading": "Preguntas frecuentes",
+        "q1": "¿Garantizan la aprobación?",
+        "a1": "No. Las decisiones las toman autoridades oficiales. Te ayudamos a preparar una solicitud completa.",
+        "q2": "¿Dan asesoría legal?",
+        "a2": "No. Ofrecemos preparación de documentos y orientación de proceso, no asesoría legal.",
+        "q3": "¿Dónde encuentro reglas oficiales?",
+        "a3": "Usa siempre el sitio oficial de inmigración del gobierno del país de destino.",
+        "q4": "¿Pueden ayudar con documentos?",
+        "a4": "Sí. Podemos ayudarte a organizar y revisar los documentos requeridos para tu ruta.",
+        "q5": "¿Cuánto tarda?",
+        "a5": "Los tiempos varían según la ruta y autoridad. Revisa tiempos oficiales antes de aplicar."
+      },
+      "cta": {
+        "title": "¿Listo para comenzar?",
+        "body": "Contáctanos con tu objetivo y te indicaremos los próximos pasos.",
+        "button": "Contáctanos"
+      }
+    },
+    "greenCardLottery": {
+      "meta": {
+        "title": "Lotería de Green Card (Visa de Diversidad) — Visa Expeditor",
+        "description": "Orientación sobre el proceso oficial de la lotería de Visa de Diversidad de EE. UU."
+      },
+      "hero": {
+        "eyebrow": "Lotería de Green Card (Visa de Diversidad)",
+        "heading": "Lotería de Green Card (Visa de Diversidad)",
+        "subhead": "Orientación sobre el proceso oficial de la lotería de Visa de Diversidad de EE. UU."
+      },
+      "overview": {
+        "heading": "Qué cubre este servicio",
+        "p1": "El programa de Visa de Diversidad lo administra el gobierno de EE. UU. La elegibilidad, periodos y selección se rigen por reglas oficiales.",
+        "p2": "Te ayudamos a preparar documentos y entender pasos oficiales. No damos asesoría legal ni garantizamos resultados."
+      },
+      "whoFor": {
+        "heading": "Para quién es",
+        "i1": "Solicitantes que exploran esta vía.",
+        "i2": "Personas que necesitan apoyo con documentos.",
+        "i3": "Quienes necesitan una lista clara antes de aplicar."
+      },
+      "steps": {
+        "heading": "Cómo funciona",
+        "s1": {
+          "title": "Confirmar elegibilidad y objetivo.",
+          "description": "Confirmamos que la ruta coincide con tu objetivo y elegibilidad básica."
+        },
+        "s2": {
+          "title": "Reunir documentos requeridos.",
+          "description": "Damos una lista y ayudamos a reunir los registros correctos."
+        },
+        "s3": {
+          "title": "Preparar y revisar la solicitud.",
+          "description": "Revisamos formularios y documentos para completitud y consistencia."
+        },
+        "s4": {
+          "title": "Presentar por canales oficiales.",
+          "description": "Presentas por el canal oficial; te ayudamos a entender los próximos pasos."
+        }
+      },
+      "requirements": {
+        "heading": "Qué necesitarás normalmente",
+        "r1": {
+          "label": "Pasaporte",
+          "value": "Pasaporte válido y registros de identidad."
+        },
+        "r2": {
+          "label": "Evidencia de respaldo",
+          "value": "Documentos que prueben elegibilidad para esta ruta."
+        },
+        "r3": {
+          "label": "Formularios",
+          "value": "Formularios oficiales completos y recibos."
+        },
+        "r4": {
+          "label": "Documentos extra",
+          "value": "Evidencia específica solicitada por autoridades."
+        }
+      },
+      "faqs": {
+        "heading": "Preguntas frecuentes",
+        "q1": "¿Garantizan la aprobación?",
+        "a1": "No. Las decisiones las toman autoridades oficiales. Te ayudamos a preparar una solicitud completa.",
+        "q2": "¿Dan asesoría legal?",
+        "a2": "No. Ofrecemos preparación de documentos y orientación de proceso, no asesoría legal.",
+        "q3": "¿Dónde encuentro reglas oficiales?",
+        "a3": "Usa siempre el sitio oficial de inmigración del gobierno del país de destino.",
+        "q4": "¿Pueden ayudar con documentos?",
+        "a4": "Sí. Podemos ayudarte a organizar y revisar los documentos requeridos para tu ruta.",
+        "q5": "¿Cuánto tarda?",
+        "a5": "Los tiempos varían según la ruta y autoridad. Revisa tiempos oficiales antes de aplicar."
+      },
+      "cta": {
+        "title": "¿Listo para comenzar?",
+        "body": "Contáctanos con tu objetivo y te indicaremos los próximos pasos.",
+        "button": "Contáctanos"
+      }
+    },
+    "skilledWorker": {
+      "meta": {
+        "title": "Visas de trabajador calificado — Visa Expeditor",
+        "description": "Orientación sobre rutas de visa para trabajadores calificados y evidencia requerida."
+      },
+      "hero": {
+        "eyebrow": "Visas de trabajador calificado",
+        "heading": "Visas de trabajador calificado",
+        "subhead": "Orientación sobre rutas de visa para trabajadores calificados y evidencia requerida."
+      },
+      "overview": {
+        "heading": "Qué cubre este servicio",
+        "p1": "Las rutas para trabajadores calificados suelen requerir oferta laboral calificada, patrocinio de empleador y evidencia de habilidades, idioma o salario.",
+        "p2": "Te ayudamos a preparar documentos y entender pasos oficiales. No damos asesoría legal ni garantizamos resultados."
+      },
+      "whoFor": {
+        "heading": "Para quién es",
+        "i1": "Solicitantes que exploran esta vía.",
+        "i2": "Personas que necesitan apoyo con documentos.",
+        "i3": "Quienes necesitan una lista clara antes de aplicar."
+      },
+      "steps": {
+        "heading": "Cómo funciona",
+        "s1": {
+          "title": "Confirmar elegibilidad y objetivo.",
+          "description": "Confirmamos que la ruta coincide con tu objetivo y elegibilidad básica."
+        },
+        "s2": {
+          "title": "Reunir documentos requeridos.",
+          "description": "Damos una lista y ayudamos a reunir los registros correctos."
+        },
+        "s3": {
+          "title": "Preparar y revisar la solicitud.",
+          "description": "Revisamos formularios y documentos para completitud y consistencia."
+        },
+        "s4": {
+          "title": "Presentar por canales oficiales.",
+          "description": "Presentas por el canal oficial; te ayudamos a entender los próximos pasos."
+        }
+      },
+      "requirements": {
+        "heading": "Qué necesitarás normalmente",
+        "r1": {
+          "label": "Pasaporte",
+          "value": "Pasaporte válido y registros de identidad."
+        },
+        "r2": {
+          "label": "Evidencia de respaldo",
+          "value": "Documentos que prueben elegibilidad para esta ruta."
+        },
+        "r3": {
+          "label": "Formularios",
+          "value": "Formularios oficiales completos y recibos."
+        },
+        "r4": {
+          "label": "Documentos extra",
+          "value": "Evidencia específica solicitada por autoridades."
+        }
+      },
+      "faqs": {
+        "heading": "Preguntas frecuentes",
+        "q1": "¿Garantizan la aprobación?",
+        "a1": "No. Las decisiones las toman autoridades oficiales. Te ayudamos a preparar una solicitud completa.",
+        "q2": "¿Dan asesoría legal?",
+        "a2": "No. Ofrecemos preparación de documentos y orientación de proceso, no asesoría legal.",
+        "q3": "¿Dónde encuentro reglas oficiales?",
+        "a3": "Usa siempre el sitio oficial de inmigración del gobierno del país de destino.",
+        "q4": "¿Pueden ayudar con documentos?",
+        "a4": "Sí. Podemos ayudarte a organizar y revisar los documentos requeridos para tu ruta.",
+        "q5": "¿Cuánto tarda?",
+        "a5": "Los tiempos varían según la ruta y autoridad. Revisa tiempos oficiales antes de aplicar."
+      },
+      "cta": {
+        "title": "¿Listo para comenzar?",
+        "body": "Contáctanos con tu objetivo y te indicaremos los próximos pasos.",
+        "button": "Contáctanos"
+      }
+    },
+    "digitalNomad": {
+      "meta": {
+        "title": "Visas para nómadas digitales — Visa Expeditor",
+        "description": "Orientación sobre opciones de visa para nómadas digitales/trabajo remoto y documentos."
+      },
+      "hero": {
+        "eyebrow": "Visas para nómadas digitales",
+        "heading": "Visas para nómadas digitales",
+        "subhead": "Orientación sobre opciones de visa para nómadas digitales/trabajo remoto y documentos."
+      },
+      "overview": {
+        "heading": "Qué cubre este servicio",
+        "p1": "Las visas para nómadas digitales permiten a trabajadores remotos elegibles vivir en el extranjero mientras trabajan para clientes o empleadores extranjeros, sujetas a reglas de ingresos y seguro.",
+        "p2": "Te ayudamos a preparar documentos y entender pasos oficiales. No damos asesoría legal ni garantizamos resultados."
+      },
+      "whoFor": {
+        "heading": "Para quién es",
+        "i1": "Solicitantes que exploran esta vía.",
+        "i2": "Personas que necesitan apoyo con documentos.",
+        "i3": "Quienes necesitan una lista clara antes de aplicar."
+      },
+      "steps": {
+        "heading": "Cómo funciona",
+        "s1": {
+          "title": "Confirmar elegibilidad y objetivo.",
+          "description": "Confirmamos que la ruta coincide con tu objetivo y elegibilidad básica."
+        },
+        "s2": {
+          "title": "Reunir documentos requeridos.",
+          "description": "Damos una lista y ayudamos a reunir los registros correctos."
+        },
+        "s3": {
+          "title": "Preparar y revisar la solicitud.",
+          "description": "Revisamos formularios y documentos para completitud y consistencia."
+        },
+        "s4": {
+          "title": "Presentar por canales oficiales.",
+          "description": "Presentas por el canal oficial; te ayudamos a entender los próximos pasos."
+        }
+      },
+      "requirements": {
+        "heading": "Qué necesitarás normalmente",
+        "r1": {
+          "label": "Pasaporte",
+          "value": "Pasaporte válido y registros de identidad."
+        },
+        "r2": {
+          "label": "Evidencia de respaldo",
+          "value": "Documentos que prueben elegibilidad para esta ruta."
+        },
+        "r3": {
+          "label": "Formularios",
+          "value": "Formularios oficiales completos y recibos."
+        },
+        "r4": {
+          "label": "Documentos extra",
+          "value": "Evidencia específica solicitada por autoridades."
+        }
+      },
+      "faqs": {
+        "heading": "Preguntas frecuentes",
+        "q1": "¿Garantizan la aprobación?",
+        "a1": "No. Las decisiones las toman autoridades oficiales. Te ayudamos a preparar una solicitud completa.",
+        "q2": "¿Dan asesoría legal?",
+        "a2": "No. Ofrecemos preparación de documentos y orientación de proceso, no asesoría legal.",
+        "q3": "¿Dónde encuentro reglas oficiales?",
+        "a3": "Usa siempre el sitio oficial de inmigración del gobierno del país de destino.",
+        "q4": "¿Pueden ayudar con documentos?",
+        "a4": "Sí. Podemos ayudarte a organizar y revisar los documentos requeridos para tu ruta.",
+        "q5": "¿Cuánto tarda?",
+        "a5": "Los tiempos varían según la ruta y autoridad. Revisa tiempos oficiales antes de aplicar."
+      },
+      "cta": {
+        "title": "¿Listo para comenzar?",
+        "body": "Contáctanos con tu objetivo y te indicaremos los próximos pasos.",
+        "button": "Contáctanos"
+      }
     }
   }
 }

@@ -9,6 +9,7 @@ import { isAdminEmail } from "@/lib/auth/isAdmin";
 import { escapeHtml, sendEmail } from "@/lib/resend";
 import { SITE_URL } from "@/lib/seo";
 import { verifyTurnstile } from "@/lib/turnstile";
+import { getDb } from "@/lib/db";
 
 export type AuthActionState = { error?: string } | undefined;
 
@@ -141,7 +142,21 @@ export async function signUpAction(
   if (error) return { error: normalizeAuthError(error) };
 
   const locale = await getLocale();
-  after(() => sendWelcomeEmail({ to: email, name: displayName, locale }));
+  after(async () => {
+    await sendWelcomeEmail({ to: email, name: displayName, locale });
+    const db = getDb();
+    if (db) {
+      try {
+        await db`
+          INSERT INTO user_profiles (email, full_name, preferred_locale, role)
+          VALUES (${email.toLowerCase()}, ${displayName}, ${locale}, ${isAdminEmail(email) ? "admin" : "user"})
+          ON CONFLICT (email) DO UPDATE SET full_name = EXCLUDED.full_name, preferred_locale = EXCLUDED.preferred_locale, updated_at = NOW()
+        `;
+      } catch (err) {
+        console.error("[auth] Failed to upsert user profile.", err);
+      }
+    }
+  });
 
   const { data: session } = await auth.getSession();
   if (session?.user) {

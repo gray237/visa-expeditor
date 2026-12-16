@@ -36,6 +36,10 @@ export function SiteFooter() {
             <p className="mt-3 max-w-xs font-body text-sm text-[#161B22]/70">
               {t("tagline")}
             </p>
+            <div className="mt-5 space-y-1.5 font-body text-sm text-[#161B22]/70">
+              <p><a className="hover:text-[#0F2444]" href="mailto:hello@visaexpeditor.com">hello@visaexpeditor.com</a></p>
+              <p><a className="hover:text-[#0F2444]" href="tel:+15550123456">+1 (555) 012-3456</a></p>
+            </div>
           </div>
 
           {Object.entries(footerLinks).map(([category, links]) => (

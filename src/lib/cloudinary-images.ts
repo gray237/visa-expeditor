@@ -1,0 +1,21 @@
+import destinationManifest from "@/data/cloudinary-destinations.json";
+
+const manifest = destinationManifest as Record<string, string>;
+
+export function cloudinaryImageUrl(path: string): string | null {
+  const cloudName = (
+    process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME ||
+    process.env.CLOUDINARY_CLOUD_NAME ||
+    ""
+  ).trim();
+  if (!cloudName) return null;
+
+  const cleanPath = path.replace(/^\/+/, "");
+  return `https://res.cloudinary.com/${encodeURIComponent(cloudName)}/image/upload/f_auto,q_auto/${cleanPath}`;
+}
+
+export function cloudinaryDestinationUrl(code: string): string | null {
+  const publicId = manifest[code.toLowerCase()];
+  if (!publicId) return null;
+  return cloudinaryImageUrl(`${publicId}.jpg`);
+}

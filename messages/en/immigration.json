@@ -364,6 +364,708 @@
         "body": "Talk to us about the documents involved; investment decisions are yours.",
         "button": "Contact Us"
       }
+    },
+    "unitedStates": {
+      "meta": {
+        "title": "United States Immigration — Visa Expeditor",
+        "description": "Guidance on common U.S. immigration pathways and the documents they require."
+      },
+      "hero": {
+        "eyebrow": "U.S. pathways",
+        "heading": "U.S. Immigration Pathways",
+        "subhead": "Understand common routes to live, work, or study in the United States."
+      },
+      "overview": {
+        "heading": "This service covers",
+        "p1": "U.S. immigration includes family, employment, humanitarian, and diversity pathways. Each route has its own eligibility rules, forms, and evidence.",
+        "p2": "We help you identify a plausible pathway, organize supporting documents, and prepare a complete application package. We do not provide legal advice or guarantee outcomes."
+      },
+      "whoFor": {
+        "heading": "Who this is for",
+        "i1": "People exploring family or employment-based immigration options.",
+        "i2": "Applicants who need help organizing forms and supporting evidence.",
+        "i3": "Anyone who wants a clear checklist before filing through official channels."
+      },
+      "steps": {
+        "heading": "How it works",
+        "s1": {
+          "title": "Confirm your goal and eligibility basics.",
+          "description": "We confirm the route matches your goal and basic eligibility."
+        },
+        "s2": {
+          "title": "Gather civil, financial, and identity documents.",
+          "description": "We provide a checklist and help you gather the right records."
+        },
+        "s3": {
+          "title": "Prepare and review forms for consistency.",
+          "description": "We review forms and supporting documents for completeness and consistency."
+        },
+        "s4": {
+          "title": "Submit through official channels and track next steps.",
+          "description": "You submit through the official channel; we help you understand next steps."
+        }
+      },
+      "requirements": {
+        "heading": "What you'll typically need",
+        "r1": {
+          "label": "Valid passport",
+          "value": "A valid passport and travel history where relevant."
+        },
+        "r2": {
+          "label": "Civil records",
+          "value": "Birth/marriage certificates and translations when required."
+        },
+        "r3": {
+          "label": "Supporting evidence",
+          "value": "Proof of eligibility for the selected pathway."
+        },
+        "r4": {
+          "label": "Application forms",
+          "value": "Completed official forms and fee receipts."
+        }
+      },
+      "faqs": {
+        "heading": "Frequently Asked Questions",
+        "q1": "Do you guarantee approval?",
+        "a1": "No. Decisions are made by official authorities. We help you prepare a complete application.",
+        "q2": "Do you provide legal advice?",
+        "a2": "No. We provide document preparation and process guidance, not legal advice.",
+        "q3": "Where do I find official rules?",
+        "a3": "Always use the official government immigration website for the destination country.",
+        "q4": "Can you help with documents?",
+        "a4": "Yes. We can help you organize and review the documents required for your route.",
+        "q5": "How long does it take?",
+        "a5": "Timelines vary by route and authority. Check official processing times before applying."
+      },
+      "cta": {
+        "title": "Ready to get started?",
+        "body": "Contact us with your goal and we’ll outline the next steps.",
+        "button": "Contact Us"
+      }
+    },
+    "canada": {
+      "meta": {
+        "title": "Canada Immigration — Visa Expeditor",
+        "description": "Guidance on common Canadian immigration pathways and required documents."
+      },
+      "hero": {
+        "eyebrow": "Canada pathways",
+        "heading": "Canada Immigration Pathways",
+        "subhead": "Explore common routes to visit, work, study, or settle in Canada."
+      },
+      "overview": {
+        "heading": "This service covers",
+        "p1": "Canada offers pathways through Express Entry, family sponsorship, study, work permits, and provincial programs. Requirements depend on the program and your profile.",
+        "p2": "We help you understand the pathway, prepare documents, and avoid common application mistakes. Decisions are made by Canadian authorities."
+      },
+      "whoFor": {
+        "heading": "Who this is for",
+        "i1": "Skilled workers exploring permanent residence options.",
+        "i2": "Families planning sponsorship or reunification.",
+        "i3": "Students and workers preparing permit applications."
+      },
+      "steps": {
+        "heading": "How it works",
+        "s1": {
+          "title": "Identify the program that fits your goal.",
+          "description": "We confirm the route matches your goal and basic eligibility."
+        },
+        "s2": {
+          "title": "Check eligibility factors and required evidence.",
+          "description": "We provide a checklist and help you gather the right records."
+        },
+        "s3": {
+          "title": "Prepare forms and supporting documents.",
+          "description": "We review forms and supporting documents for completeness and consistency."
+        },
+        "s4": {
+          "title": "Submit through official IRCC channels.",
+          "description": "You submit through the official channel; we help you understand next steps."
+        }
+      },
+      "requirements": {
+        "heading": "What you'll typically need",
+        "r1": {
+          "label": "Passport",
+          "value": "Valid passport and identity documents."
+        },
+        "r2": {
+          "label": "Status/eligibility proof",
+          "value": "Education, work, language, or relationship evidence as applicable."
+        },
+        "r3": {
+          "label": "Financial documents",
+          "value": "Proof of funds or sponsorship where required."
+        },
+        "r4": {
+          "label": "Forms and fees",
+          "value": "Completed applications and official fee receipts."
+        }
+      },
+      "faqs": {
+        "heading": "Frequently Asked Questions",
+        "q1": "Do you guarantee approval?",
+        "a1": "No. Decisions are made by official authorities. We help you prepare a complete application.",
+        "q2": "Do you provide legal advice?",
+        "a2": "No. We provide document preparation and process guidance, not legal advice.",
+        "q3": "Where do I find official rules?",
+        "a3": "Always use the official government immigration website for the destination country.",
+        "q4": "Can you help with documents?",
+        "a4": "Yes. We can help you organize and review the documents required for your route.",
+        "q5": "How long does it take?",
+        "a5": "Timelines vary by route and authority. Check official processing times before applying."
+      },
+      "cta": {
+        "title": "Ready to get started?",
+        "body": "Contact us with your goal and we’ll outline the next steps.",
+        "button": "Contact Us"
+      }
+    },
+    "unitedKingdom": {
+      "meta": {
+        "title": "United Kingdom Immigration — Visa Expeditor",
+        "description": "Guidance on UK immigration routes and document preparation."
+      },
+      "hero": {
+        "eyebrow": "United Kingdom Immigration",
+        "heading": "United Kingdom Immigration",
+        "subhead": "Guidance on UK immigration routes and document preparation."
+      },
+      "overview": {
+        "heading": "This service covers",
+        "p1": "UK routes include work, family, study, and settlement pathways with specific eligibility and evidence rules.",
+        "p2": "We help you prepare documents and understand official steps. We do not provide legal advice or guarantee outcomes."
+      },
+      "whoFor": {
+        "heading": "Who this is for",
+        "i1": "Applicants exploring this pathway.",
+        "i2": "People who need document preparation support.",
+        "i3": "Anyone needing a clear checklist before applying."
+      },
+      "steps": {
+        "heading": "How it works",
+        "s1": {
+          "title": "Confirm eligibility and goal.",
+          "description": "We confirm the route matches your goal and basic eligibility."
+        },
+        "s2": {
+          "title": "Collect required documents.",
+          "description": "We provide a checklist and help you gather the right records."
+        },
+        "s3": {
+          "title": "Prepare and review the application.",
+          "description": "We review forms and supporting documents for completeness and consistency."
+        },
+        "s4": {
+          "title": "Submit through official channels.",
+          "description": "You submit through the official channel; we help you understand next steps."
+        }
+      },
+      "requirements": {
+        "heading": "What you'll typically need",
+        "r1": {
+          "label": "Passport",
+          "value": "Valid passport and identity records."
+        },
+        "r2": {
+          "label": "Supporting evidence",
+          "value": "Documents proving eligibility for this route."
+        },
+        "r3": {
+          "label": "Forms",
+          "value": "Completed official forms and receipts."
+        },
+        "r4": {
+          "label": "Extra documents",
+          "value": "Any route-specific evidence requested by authorities."
+        }
+      },
+      "faqs": {
+        "heading": "Frequently Asked Questions",
+        "q1": "Do you guarantee approval?",
+        "a1": "No. Decisions are made by official authorities. We help you prepare a complete application.",
+        "q2": "Do you provide legal advice?",
+        "a2": "No. We provide document preparation and process guidance, not legal advice.",
+        "q3": "Where do I find official rules?",
+        "a3": "Always use the official government immigration website for the destination country.",
+        "q4": "Can you help with documents?",
+        "a4": "Yes. We can help you organize and review the documents required for your route.",
+        "q5": "How long does it take?",
+        "a5": "Timelines vary by route and authority. Check official processing times before applying."
+      },
+      "cta": {
+        "title": "Ready to get started?",
+        "body": "Contact us with your goal and we’ll outline the next steps.",
+        "button": "Contact Us"
+      }
+    },
+    "australia": {
+      "meta": {
+        "title": "Australia Immigration — Visa Expeditor",
+        "description": "Guidance on Australian immigration routes and document preparation."
+      },
+      "hero": {
+        "eyebrow": "Australia Immigration",
+        "heading": "Australia Immigration",
+        "subhead": "Guidance on Australian immigration routes and document preparation."
+      },
+      "overview": {
+        "heading": "This service covers",
+        "p1": "Australia offers skilled, family, student, and employer-sponsored pathways managed by the Department of Home Affairs.",
+        "p2": "We help you prepare documents and understand official steps. We do not provide legal advice or guarantee outcomes."
+      },
+      "whoFor": {
+        "heading": "Who this is for",
+        "i1": "Applicants exploring this pathway.",
+        "i2": "People who need document preparation support.",
+        "i3": "Anyone needing a clear checklist before applying."
+      },
+      "steps": {
+        "heading": "How it works",
+        "s1": {
+          "title": "Confirm eligibility and goal.",
+          "description": "We confirm the route matches your goal and basic eligibility."
+        },
+        "s2": {
+          "title": "Collect required documents.",
+          "description": "We provide a checklist and help you gather the right records."
+        },
+        "s3": {
+          "title": "Prepare and review the application.",
+          "description": "We review forms and supporting documents for completeness and consistency."
+        },
+        "s4": {
+          "title": "Submit through official channels.",
+          "description": "You submit through the official channel; we help you understand next steps."
+        }
+      },
+      "requirements": {
+        "heading": "What you'll typically need",
+        "r1": {
+          "label": "Passport",
+          "value": "Valid passport and identity records."
+        },
+        "r2": {
+          "label": "Supporting evidence",
+          "value": "Documents proving eligibility for this route."
+        },
+        "r3": {
+          "label": "Forms",
+          "value": "Completed official forms and receipts."
+        },
+        "r4": {
+          "label": "Extra documents",
+          "value": "Any route-specific evidence requested by authorities."
+        }
+      },
+      "faqs": {
+        "heading": "Frequently Asked Questions",
+        "q1": "Do you guarantee approval?",
+        "a1": "No. Decisions are made by official authorities. We help you prepare a complete application.",
+        "q2": "Do you provide legal advice?",
+        "a2": "No. We provide document preparation and process guidance, not legal advice.",
+        "q3": "Where do I find official rules?",
+        "a3": "Always use the official government immigration website for the destination country.",
+        "q4": "Can you help with documents?",
+        "a4": "Yes. We can help you organize and review the documents required for your route.",
+        "q5": "How long does it take?",
+        "a5": "Timelines vary by route and authority. Check official processing times before applying."
+      },
+      "cta": {
+        "title": "Ready to get started?",
+        "body": "Contact us with your goal and we’ll outline the next steps.",
+        "button": "Contact Us"
+      }
+    },
+    "portugal": {
+      "meta": {
+        "title": "Portugal Immigration — Visa Expeditor",
+        "description": "Guidance on Portuguese residence routes and document preparation."
+      },
+      "hero": {
+        "eyebrow": "Portugal Immigration",
+        "heading": "Portugal Immigration",
+        "subhead": "Guidance on Portuguese residence routes and document preparation."
+      },
+      "overview": {
+        "heading": "This service covers",
+        "p1": "Portugal offers residence routes including work, family reunification, study, and other legal pathways subject to official requirements.",
+        "p2": "We help you prepare documents and understand official steps. We do not provide legal advice or guarantee outcomes."
+      },
+      "whoFor": {
+        "heading": "Who this is for",
+        "i1": "Applicants exploring this pathway.",
+        "i2": "People who need document preparation support.",
+        "i3": "Anyone needing a clear checklist before applying."
+      },
+      "steps": {
+        "heading": "How it works",
+        "s1": {
+          "title": "Confirm eligibility and goal.",
+          "description": "We confirm the route matches your goal and basic eligibility."
+        },
+        "s2": {
+          "title": "Collect required documents.",
+          "description": "We provide a checklist and help you gather the right records."
+        },
+        "s3": {
+          "title": "Prepare and review the application.",
+          "description": "We review forms and supporting documents for completeness and consistency."
+        },
+        "s4": {
+          "title": "Submit through official channels.",
+          "description": "You submit through the official channel; we help you understand next steps."
+        }
+      },
+      "requirements": {
+        "heading": "What you'll typically need",
+        "r1": {
+          "label": "Passport",
+          "value": "Valid passport and identity records."
+        },
+        "r2": {
+          "label": "Supporting evidence",
+          "value": "Documents proving eligibility for this route."
+        },
+        "r3": {
+          "label": "Forms",
+          "value": "Completed official forms and receipts."
+        },
+        "r4": {
+          "label": "Extra documents",
+          "value": "Any route-specific evidence requested by authorities."
+        }
+      },
+      "faqs": {
+        "heading": "Frequently Asked Questions",
+        "q1": "Do you guarantee approval?",
+        "a1": "No. Decisions are made by official authorities. We help you prepare a complete application.",
+        "q2": "Do you provide legal advice?",
+        "a2": "No. We provide document preparation and process guidance, not legal advice.",
+        "q3": "Where do I find official rules?",
+        "a3": "Always use the official government immigration website for the destination country.",
+        "q4": "Can you help with documents?",
+        "a4": "Yes. We can help you organize and review the documents required for your route.",
+        "q5": "How long does it take?",
+        "a5": "Timelines vary by route and authority. Check official processing times before applying."
+      },
+      "cta": {
+        "title": "Ready to get started?",
+        "body": "Contact us with your goal and we’ll outline the next steps.",
+        "button": "Contact Us"
+      }
+    },
+    "newZealand": {
+      "meta": {
+        "title": "New Zealand Immigration — Visa Expeditor",
+        "description": "Guidance on New Zealand immigration routes and document preparation."
+      },
+      "hero": {
+        "eyebrow": "New Zealand Immigration",
+        "heading": "New Zealand Immigration",
+        "subhead": "Guidance on New Zealand immigration routes and document preparation."
+      },
+      "overview": {
+        "heading": "This service covers",
+        "p1": "New Zealand pathways include skilled residence, work, family, and study options administered by Immigration New Zealand.",
+        "p2": "We help you prepare documents and understand official steps. We do not provide legal advice or guarantee outcomes."
+      },
+      "whoFor": {
+        "heading": "Who this is for",
+        "i1": "Applicants exploring this pathway.",
+        "i2": "People who need document preparation support.",
+        "i3": "Anyone needing a clear checklist before applying."
+      },
+      "steps": {
+        "heading": "How it works",
+        "s1": {
+          "title": "Confirm eligibility and goal.",
+          "description": "We confirm the route matches your goal and basic eligibility."
+        },
+        "s2": {
+          "title": "Collect required documents.",
+          "description": "We provide a checklist and help you gather the right records."
+        },
+        "s3": {
+          "title": "Prepare and review the application.",
+          "description": "We review forms and supporting documents for completeness and consistency."
+        },
+        "s4": {
+          "title": "Submit through official channels.",
+          "description": "You submit through the official channel; we help you understand next steps."
+        }
+      },
+      "requirements": {
+        "heading": "What you'll typically need",
+        "r1": {
+          "label": "Passport",
+          "value": "Valid passport and identity records."
+        },
+        "r2": {
+          "label": "Supporting evidence",
+          "value": "Documents proving eligibility for this route."
+        },
+        "r3": {
+          "label": "Forms",
+          "value": "Completed official forms and receipts."
+        },
+        "r4": {
+          "label": "Extra documents",
+          "value": "Any route-specific evidence requested by authorities."
+        }
+      },
+      "faqs": {
+        "heading": "Frequently Asked Questions",
+        "q1": "Do you guarantee approval?",
+        "a1": "No. Decisions are made by official authorities. We help you prepare a complete application.",
+        "q2": "Do you provide legal advice?",
+        "a2": "No. We provide document preparation and process guidance, not legal advice.",
+        "q3": "Where do I find official rules?",
+        "a3": "Always use the official government immigration website for the destination country.",
+        "q4": "Can you help with documents?",
+        "a4": "Yes. We can help you organize and review the documents required for your route.",
+        "q5": "How long does it take?",
+        "a5": "Timelines vary by route and authority. Check official processing times before applying."
+      },
+      "cta": {
+        "title": "Ready to get started?",
+        "body": "Contact us with your goal and we’ll outline the next steps.",
+        "button": "Contact Us"
+      }
+    },
+    "greenCardLottery": {
+      "meta": {
+        "title": "Green Card Lottery (Diversity Visa) — Visa Expeditor",
+        "description": "Guidance on the official U.S. Diversity Visa lottery process."
+      },
+      "hero": {
+        "eyebrow": "Green Card Lottery (Diversity Visa)",
+        "heading": "Green Card Lottery (Diversity Visa)",
+        "subhead": "Guidance on the official U.S. Diversity Visa lottery process."
+      },
+      "overview": {
+        "heading": "This service covers",
+        "p1": "The Diversity Visa program is run by the U.S. government. Eligibility, entry periods, and selection are controlled by official rules.",
+        "p2": "We help you prepare documents and understand official steps. We do not provide legal advice or guarantee outcomes."
+      },
+      "whoFor": {
+        "heading": "Who this is for",
+        "i1": "Applicants exploring this pathway.",
+        "i2": "People who need document preparation support.",
+        "i3": "Anyone needing a clear checklist before applying."
+      },
+      "steps": {
+        "heading": "How it works",
+        "s1": {
+          "title": "Confirm eligibility and goal.",
+          "description": "We confirm the route matches your goal and basic eligibility."
+        },
+        "s2": {
+          "title": "Collect required documents.",
+          "description": "We provide a checklist and help you gather the right records."
+        },
+        "s3": {
+          "title": "Prepare and review the application.",
+          "description": "We review forms and supporting documents for completeness and consistency."
+        },
+        "s4": {
+          "title": "Submit through official channels.",
+          "description": "You submit through the official channel; we help you understand next steps."
+        }
+      },
+      "requirements": {
+        "heading": "What you'll typically need",
+        "r1": {
+          "label": "Passport",
+          "value": "Valid passport and identity records."
+        },
+        "r2": {
+          "label": "Supporting evidence",
+          "value": "Documents proving eligibility for this route."
+        },
+        "r3": {
+          "label": "Forms",
+          "value": "Completed official forms and receipts."
+        },
+        "r4": {
+          "label": "Extra documents",
+          "value": "Any route-specific evidence requested by authorities."
+        }
+      },
+      "faqs": {
+        "heading": "Frequently Asked Questions",
+        "q1": "Do you guarantee approval?",
+        "a1": "No. Decisions are made by official authorities. We help you prepare a complete application.",
+        "q2": "Do you provide legal advice?",
+        "a2": "No. We provide document preparation and process guidance, not legal advice.",
+        "q3": "Where do I find official rules?",
+        "a3": "Always use the official government immigration website for the destination country.",
+        "q4": "Can you help with documents?",
+        "a4": "Yes. We can help you organize and review the documents required for your route.",
+        "q5": "How long does it take?",
+        "a5": "Timelines vary by route and authority. Check official processing times before applying."
+      },
+      "cta": {
+        "title": "Ready to get started?",
+        "body": "Contact us with your goal and we’ll outline the next steps.",
+        "button": "Contact Us"
+      }
+    },
+    "skilledWorker": {
+      "meta": {
+        "title": "Skilled Worker Visas — Visa Expeditor",
+        "description": "Guidance on skilled worker visa routes and required evidence."
+      },
+      "hero": {
+        "eyebrow": "Skilled Worker Visas",
+        "heading": "Skilled Worker Visas",
+        "subhead": "Guidance on skilled worker visa routes and required evidence."
+      },
+      "overview": {
+        "heading": "This service covers",
+        "p1": "Skilled worker routes usually require a qualifying job offer, employer sponsorship, and evidence of skills, language, or salary thresholds.",
+        "p2": "We help you prepare documents and understand official steps. We do not provide legal advice or guarantee outcomes."
+      },
+      "whoFor": {
+        "heading": "Who this is for",
+        "i1": "Applicants exploring this pathway.",
+        "i2": "People who need document preparation support.",
+        "i3": "Anyone needing a clear checklist before applying."
+      },
+      "steps": {
+        "heading": "How it works",
+        "s1": {
+          "title": "Confirm eligibility and goal.",
+          "description": "We confirm the route matches your goal and basic eligibility."
+        },
+        "s2": {
+          "title": "Collect required documents.",
+          "description": "We provide a checklist and help you gather the right records."
+        },
+        "s3": {
+          "title": "Prepare and review the application.",
+          "description": "We review forms and supporting documents for completeness and consistency."
+        },
+        "s4": {
+          "title": "Submit through official channels.",
+          "description": "You submit through the official channel; we help you understand next steps."
+        }
+      },
+      "requirements": {
+        "heading": "What you'll typically need",
+        "r1": {
+          "label": "Passport",
+          "value": "Valid passport and identity records."
+        },
+        "r2": {
+          "label": "Supporting evidence",
+          "value": "Documents proving eligibility for this route."
+        },
+        "r3": {
+          "label": "Forms",
+          "value": "Completed official forms and receipts."
+        },
+        "r4": {
+          "label": "Extra documents",
+          "value": "Any route-specific evidence requested by authorities."
+        }
+      },
+      "faqs": {
+        "heading": "Frequently Asked Questions",
+        "q1": "Do you guarantee approval?",
+        "a1": "No. Decisions are made by official authorities. We help you prepare a complete application.",
+        "q2": "Do you provide legal advice?",
+        "a2": "No. We provide document preparation and process guidance, not legal advice.",
+        "q3": "Where do I find official rules?",
+        "a3": "Always use the official government immigration website for the destination country.",
+        "q4": "Can you help with documents?",
+        "a4": "Yes. We can help you organize and review the documents required for your route.",
+        "q5": "How long does it take?",
+        "a5": "Timelines vary by route and authority. Check official processing times before applying."
+      },
+      "cta": {
+        "title": "Ready to get started?",
+        "body": "Contact us with your goal and we’ll outline the next steps.",
+        "button": "Contact Us"
+      }
+    },
+    "digitalNomad": {
+      "meta": {
+        "title": "Digital Nomad Visas — Visa Expeditor",
+        "description": "Guidance on digital nomad/remote work visa options and documents."
+      },
+      "hero": {
+        "eyebrow": "Digital Nomad Visas",
+        "heading": "Digital Nomad Visas",
+        "subhead": "Guidance on digital nomad/remote work visa options and documents."
+      },
+      "overview": {
+        "heading": "This service covers",
+        "p1": "Digital nomad visas allow eligible remote workers to live abroad while working for foreign clients or employers, subject to income and insurance rules.",
+        "p2": "We help you prepare documents and understand official steps. We do not provide legal advice or guarantee outcomes."
+      },
+      "whoFor": {
+        "heading": "Who this is for",
+        "i1": "Applicants exploring this pathway.",
+        "i2": "People who need document preparation support.",
+        "i3": "Anyone needing a clear checklist before applying."
+      },
+      "steps": {
+        "heading": "How it works",
+        "s1": {
+          "title": "Confirm eligibility and goal.",
+          "description": "We confirm the route matches your goal and basic eligibility."
+        },
+        "s2": {
+          "title": "Collect required documents.",
+          "description": "We provide a checklist and help you gather the right records."
+        },
+        "s3": {
+          "title": "Prepare and review the application.",
+          "description": "We review forms and supporting documents for completeness and consistency."
+        },
+        "s4": {
+          "title": "Submit through official channels.",
+          "description": "You submit through the official channel; we help you understand next steps."
+        }
+      },
+      "requirements": {
+        "heading": "What you'll typically need",
+        "r1": {
+          "label": "Passport",
+          "value": "Valid passport and identity records."
+        },
+        "r2": {
+          "label": "Supporting evidence",
+          "value": "Documents proving eligibility for this route."
+        },
+        "r3": {
+          "label": "Forms",
+          "value": "Completed official forms and receipts."
+        },
+        "r4": {
+          "label": "Extra documents",
+          "value": "Any route-specific evidence requested by authorities."
+        }
+      },
+      "faqs": {
+        "heading": "Frequently Asked Questions",
+        "q1": "Do you guarantee approval?",
+        "a1": "No. Decisions are made by official authorities. We help you prepare a complete application.",
+        "q2": "Do you provide legal advice?",
+        "a2": "No. We provide document preparation and process guidance, not legal advice.",
+        "q3": "Where do I find official rules?",
+        "a3": "Always use the official government immigration website for the destination country.",
+        "q4": "Can you help with documents?",
+        "a4": "Yes. We can help you organize and review the documents required for your route.",
+        "q5": "How long does it take?",
+        "a5": "Timelines vary by route and authority. Check official processing times before applying."
+      },
+      "cta": {
+        "title": "Ready to get started?",
+        "body": "Contact us with your goal and we’ll outline the next steps.",
+        "button": "Contact Us"
+      }
     }
   }
 }

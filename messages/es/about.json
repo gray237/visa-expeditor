@@ -22,5 +22,50 @@
     "title": "¿Tiene previsto viajar al extranjero?",
     "body": "Consulta el conjunto de datos de muestra o contáctanos si tienes preguntas sobre tu destino.",
     "button": "Consultar Requisitos de Visado"
+  },
+  "team": {
+    "eyebrow": "Nuestro equipo",
+    "heading": "Personas detrás de la orientación",
+    "subhead": "Un equipo pequeño enfocado en la preparación clara de documentos y soporte atento.",
+    "members": [
+      {
+        "name": "Alex Morgan",
+        "role": "Fundador y asesor de clientes",
+        "bio": "Lidera la orientación para pasaportes y visas con enfoque en listas de verificación claras y precisas."
+      },
+      {
+        "name": "Jordan Lee",
+        "role": "Especialista en documentación",
+        "bio": "Revisa formularios y documentos de respaldo para ayudar a detectar errores comunes antes del envío."
+      },
+      {
+        "name": "Sam Rivera",
+        "role": "Líder de atención al cliente",
+        "bio": "Coordina actualizaciones y responde preguntas para que sepas qué esperar en cada paso."
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Precios",
+    "heading": "Precios de servicio simples",
+    "subhead": "Las tasas gubernamentales son independientes y se pagan a la autoridad oficial. El precio del servicio se confirma antes de comenzar.",
+    "items": [
+      {
+        "name": "Asistencia de pasaporte",
+        "price": "Desde $99",
+        "description": "Lista de documentos, revisión de formularios y guía de envío para solicitudes de pasaporte."
+      },
+      {
+        "name": "Asistencia de visa",
+        "price": "Desde $149",
+        "description": "Revisión de requisitos, preparación de documentos y apoyo para solicitudes de visa."
+      },
+      {
+        "name": "Consulta de inmigración",
+        "price": "Desde $199",
+        "description": "Orientación sobre rutas, evidencia requerida y próximos pasos para procesos migratorios."
+      }
+    ],
+    "note": "El precio final depende del destino, la urgencia y la complejidad del caso. Contáctanos para una cotización exacta."
   }
 }

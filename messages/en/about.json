@@ -22,5 +22,50 @@
     "title": "Have upcoming international travel?",
     "body": "Review the sample visa dataset or contact us with questions about your destination.",
     "button": "Check Visa Requirements"
+  },
+  "team": {
+    "eyebrow": "Our Team",
+    "heading": "People behind the guidance",
+    "subhead": "A small team focused on clear document preparation and responsive support.",
+    "members": [
+      {
+        "name": "Alex Morgan",
+        "role": "Founder & Client Advisor",
+        "bio": "Leads client guidance for passport and visa preparation with a focus on clear, accurate checklists."
+      },
+      {
+        "name": "Jordan Lee",
+        "role": "Documentation Specialist",
+        "bio": "Reviews forms and supporting documents to help catch common mistakes before submission."
+      },
+      {
+        "name": "Sam Rivera",
+        "role": "Customer Support Lead",
+        "bio": "Coordinates updates and answers questions so clients know what to expect at each step."
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "heading": "Simple service pricing",
+    "subhead": "Government fees are separate and paid to the official authority. Service pricing is confirmed before you start.",
+    "items": [
+      {
+        "name": "Passport assistance",
+        "price": "From $99",
+        "description": "Document checklist, form review, and submission guidance for passport applications."
+      },
+      {
+        "name": "Visa assistance",
+        "price": "From $149",
+        "description": "Requirements review, document preparation, and application support for visa requests."
+      },
+      {
+        "name": "Immigration consultation",
+        "price": "From $199",
+        "description": "Guidance on routes, required evidence, and next steps for immigration pathways."
+      }
+    ],
+    "note": "Final pricing depends on destination, urgency, and case complexity. Contact us for an exact quote."
   }
 }

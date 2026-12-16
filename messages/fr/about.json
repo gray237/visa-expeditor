@@ -22,5 +22,50 @@
     "title": "Un déplacement international en prévision ?",
     "body": "Consultez le jeu de données de visa d’exemple ou contactez-nous pour toute question sur votre destination.",
     "button": "Consulter les Conditions de Visa"
+  },
+  "team": {
+    "eyebrow": "Notre équipe",
+    "heading": "Les personnes derrière l'accompagnement",
+    "subhead": "Une petite équipe axée sur une préparation claire des documents et un support réactif.",
+    "members": [
+      {
+        "name": "Alex Morgan",
+        "role": "Fondateur et conseiller client",
+        "bio": "Dirige l'accompagnement passeport et visa avec des check-lists claires et précises."
+      },
+      {
+        "name": "Jordan Lee",
+        "role": "Spécialiste de la documentation",
+        "bio": "Vérifie les formulaires et pièces justificatives pour éviter les erreurs courantes avant dépôt."
+      },
+      {
+        "name": "Sam Rivera",
+        "role": "Responsable support client",
+        "bio": "Coordonne les mises à jour et répond aux questions pour que vous sachiez quoi attendre à chaque étape."
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Tarifs",
+    "heading": "Une tarification de service simple",
+    "subhead": "Les frais gouvernementaux sont séparés et payés à l'autorité officielle. Le tarif du service est confirmé avant de commencer.",
+    "items": [
+      {
+        "name": "Assistance passeport",
+        "price": "À partir de 99 $",
+        "description": "Liste de documents, vérification du formulaire et conseils de dépôt pour les demandes de passeport."
+      },
+      {
+        "name": "Assistance visa",
+        "price": "À partir de 149 $",
+        "description": "Vérification des exigences, préparation des documents et accompagnement pour les demandes de visa."
+      },
+      {
+        "name": "Consultation immigration",
+        "price": "À partir de 199 $",
+        "description": "Conseils sur les voies, les preuves requises et les prochaines étapes pour l'immigration."
+      }
+    ],
+    "note": "Le tarif final dépend de la destination, de l'urgence et de la complexité du dossier. Contactez-nous pour un devis précis."
   }
 }
