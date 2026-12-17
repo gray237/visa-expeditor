@@ -1,59 +1,434 @@
 {
   "mexico": {
     "overview": [
-      "Le Mexique figure parmi les destinations les plus visitées des Amériques, et cette diversité fait partie de son attrait — villes coloniales chargées de siècles d'histoire, côtes des Caraïbes et du Pacifique, désert et jungle, le tout à quelques heures les uns des autres.",
-      "Les conditions d'entrée dépendent de votre passeport, du motif du voyage et de votre mode d'arrivée ; consultez donc les règles en vigueur pour votre nationalité avant de réserver. Confirmez-les auprès des autorités officielles du Mexique avant de partir."
+      "Le Mexique figure parmi les destinations les plus visitées des Amériques, grâce à la richesse de ses contrastes : villes coloniales chargées d'histoire, côtes des Caraïbes et du Pacifique, déserts et jungles à quelques heures les uns des autres.",
+      "Les conditions d'entrée dépendent de votre passeport, du motif du voyage et de votre point d'arrivée. Vérifiez les règles en vigueur auprès des autorités mexicaines avant de réserver."
     ],
-    "attractionsHeading": "Principales Attractions",
+    "attractionsHeading": "Attractions Incontournables",
     "attractions": [
       {
         "name": "Chichén Itzá",
-        "description": "L'une des Nouvelles Sept Merveilles du Monde et l'un des sites archéologiques les plus visités du Mexique."
+        "description": "L'une des sept nouvelles merveilles du monde et l'un des sites archéologiques les plus visités du Mexique."
       },
       {
         "name": "Tulum",
-        "description": "Des ruines mayas perchées directement au-dessus de plages caribéennes, un cadre qui se démarque dans la région."
+        "description": "Ruines mayas perchées directement au-dessus des plages des Caraïbes, un cadre unique dans la région."
       },
       {
-        "name": "Zócalo et Templo Mayor, Mexico",
-        "description": "Le cœur historique de la capitale, construit sur les ruines du temple principal de l'empire aztèque."
+        "name": "Zócalo & Templo Mayor de Mexico",
+        "description": "Le cœur historique de la capitale, bâti sur les vestiges du temple principal de l'empire aztèque."
       },
       {
         "name": "Teotihuacán",
-        "description": "Ancienne cité pyramidale juste à l'extérieur de Mexico, abritant la Pyramide du Soleil."
+        "description": "Cité pyramidale antique aux portes de Mexico, abritant la pyramide du Soleil."
       },
       {
         "name": "Playa del Carmen",
-        "description": "Une base tranquille pour explorer les plages et cenotes de la Riviera Maya."
+        "description": "Point de départ décontracté pour explorer les plages et les cénotes de la Riviera Maya."
       }
     ]
   },
   "france": {
     "overview": [
-      "La France figure parmi les pays les plus visités au monde en arrivées internationales, et Paris n'explique qu'une partie de cet attrait — la Côte d'Azur, les châteaux de la Loire et les régions viticoles de Bordeaux et de Bourgogne attirent chacun leur propre flux régulier de voyageurs.",
-      "En tant que membre de l'espace Schengen, les règles d'entrée de court séjour de la France sont coordonnées avec d'autres pays européens : un voyage qui traverse plusieurs pays peut donc être soumis aux mêmes conditions. Confirmez les règles applicables à votre passeport avant de partir."
+      "La France est l'un des pays les plus visités au monde par le nombre d'arrivées internationales, et Paris n'en est qu'une facette : Côte d'Azur, châteaux de la Loire et vignobles de Bordeaux ou de Bourgogne attirent toute l'année.",
+      "Membre de l'espace Schengen, la France applique des règles coordonnées pour les courts séjours. Vérifiez les conditions propres à votre passeport avant le départ."
     ],
-    "attractionsHeading": "Principales Attractions",
+    "attractionsHeading": "Attractions Incontournables",
     "attractions": [
       {
         "name": "Tour Eiffel",
-        "description": "L'un des monuments payants les plus visités au monde, et le symbole incontournable de Paris."
+        "description": "L'un des monuments payants les plus visités au monde et le symbole emblématique de Paris."
       },
       {
         "name": "Musée du Louvre",
-        "description": "L'un des musées les plus visités au monde, abritant la Joconde."
+        "description": "L'un des plus grands musées du monde, qui abrite notamment la Joconde."
       },
       {
         "name": "Château de Versailles",
-        "description": "L'ancienne résidence royale somptueuse aux portes de Paris, avec des jardins s'étendant sur plus de 800 hectares."
+        "description": "Ancienne résidence royale aux portes de Paris, entourée de jardins sur plus de 800 hectares."
       },
       {
         "name": "Cathédrale Notre-Dame",
-        "description": "Un chef-d'œuvre de l'architecture gothique française, et l'un des sites les plus emblématiques de la Seine."
+        "description": "Chef-d'œuvre de l'architecture gothique française et monument phare des berges de la Seine."
       },
       {
         "name": "Côte d'Azur",
-        "description": "Le glamour du littoral méditerranéen s'étendant de Cannes à Menton."
+        "description": "Le littoral méditerranéen mythique s'étendant de Cannes à Menton."
+      }
+    ]
+  },
+  "canada": {
+    "overview": [
+      "Le Canada s'étend sur six fuseaux horaires de l'Atlantique au Pacifique, mêlant métropoles cosmopolites et grands espaces naturels protégés.",
+      "De nombreux voyageurs exemptés de visa arrivant par avion doivent obtenir une autorisation de voyage électronique (AVE) avant l'embarquement."
+    ],
+    "attractionsHeading": "Attractions Incontournables",
+    "attractions": [
+      {
+        "name": "Parc national Banff",
+        "description": "Le plus ancien parc national du Canada, réputé pour ses lacs glaciaires turquoise et les Rocheuses."
+      },
+      {
+        "name": "Chutes du Niagara",
+        "description": "Chutes spectaculaires à la frontière entre l'Ontario et l'État de New York."
+      },
+      {
+        "name": "Vieux-Québec",
+        "description": "Quartier historique classé à l'UNESCO avec rues pavées et remparts fortifiés."
+      },
+      {
+        "name": "Parc Stanley, Vancouver",
+        "description": "Parc urbain de 400 hectares bordé d'une digue panoramique et de forêts côtières."
+      }
+    ]
+  },
+  "unitedKingdom": {
+    "overview": [
+      "Le Royaume-Uni réunit capitales historiques, villes universitaires, parcs côtiers et grands musées à travers l'Angleterre, l'Écosse, le Pays de Galles et l'Irlande du Nord.",
+      "Les ressortissants exemptés de visa relèvent progressivement du dispositif britannique ETA, tandis que d'autres doivent demander un Standard Visitor Visa."
+    ],
+    "attractionsHeading": "Attractions Incontournables",
+    "attractions": [
+      {
+        "name": "Tour de Londres",
+        "description": "Forteresse royale historique sur la Tamise abritant les joyaux de la Couronne."
+      },
+      {
+        "name": "British Museum",
+        "description": "Collection mondialement reconnue couvrant deux millions d'années d'histoire humaine."
+      },
+      {
+        "name": "Château d'Édimbourg",
+        "description": "Forteresse perchée dominant la capitale écossaise."
+      },
+      {
+        "name": "Stonehenge",
+        "description": "Monument mégalithique préhistorique situé dans la plaine de Salisbury."
+      }
+    ]
+  },
+  "italy": {
+    "overview": [
+      "L'Italie compte plus de sites classés à l'UNESCO que tout autre pays, réunissant vestiges romains, cités de la Renaissance, sommets alpins et îles méditerranéennes.",
+      "L'Italie fait partie de l'espace Schengen pour les règles de court séjour (90/180 jours)."
+    ],
+    "attractionsHeading": "Attractions Incontournables",
+    "attractions": [
+      {
+        "name": "Colisée et Forum romain",
+        "description": "Amphithéâtre monumental et cœur civique de la Rome antique."
+      },
+      {
+        "name": "Canaux de Venise et place Saint-Marc",
+        "description": "Cité lacustre célèbre pour ses palais gothiques, ses ponts et ses canaux."
+      },
+      {
+        "name": "Dôme de Florence et Offices",
+        "description": "Joyaux de la Renaissance italienne autour de la coupole de Brunelleschi."
+      },
+      {
+        "name": "Côte amalfitaine",
+        "description": "Villages côtiers accrochés aux falaises face à la mer Tyrrhénienne."
+      }
+    ]
+  },
+  "japan": {
+    "overview": [
+      "Le Japon allie trains à grande vitesse et quartiers futuristes à des sanctuaires séculaires, châteaux, sources thermales et traditions culinaires régionales.",
+      "De nombreux passeports bénéficient d'une exemption de visa de court séjour, tandis que d'autres passent par le portail eVISA ou une ambassade."
+    ],
+    "attractionsHeading": "Attractions Incontournables",
+    "attractions": [
+      {
+        "name": "Mont Fuji",
+        "description": "Plus haut sommet du Japon et volcan sacré au sud-ouest de Tokyo."
+      },
+      {
+        "name": "Fushimi Inari Taisha, Kyoto",
+        "description": "Sanctuaire shinto célèbre pour ses milliers de portiques torii vermillon."
+      },
+      {
+        "name": "Senso-ji et Asakusa, Tokyo",
+        "description": "Le plus ancien temple bouddhiste de Tokyo, entouré d'allées commerçantes traditionnelles."
+      },
+      {
+        "name": "Parc du Mémorial de la Paix d'Hiroshima",
+        "description": "Parc classé à l'UNESCO dédié à la paix et au souvenir."
+      }
+    ]
+  },
+  "germany": {
+    "overview": [
+      "L'Allemagne se trouve au carrefour de l'Europe centrale, offrant grandes métropoles culturelles, bourgs médiévaux, châteaux du Rhin et paysages alpins en Bavière.",
+      "En tant que membre de l'espace Schengen, les courts séjours suivent les règles européennes communes."
+    ],
+    "attractionsHeading": "Attractions Incontournables",
+    "attractions": [
+      {
+        "name": "Porte de Brandebourg",
+        "description": "Monument néoclassique et symbole de l'histoire contemporaine de Berlin."
+      },
+      {
+        "name": "Château de Neuschwanstein",
+        "description": "Palais du XIXe siècle perché dans les Alpes bavaroises."
+      },
+      {
+        "name": "Cathédrale de Cologne",
+        "description": "Majestueuse cathédrale gothique dominant les rives du Rhin."
+      },
+      {
+        "name": "Forêt-Noire",
+        "description": "Massif boisé réputé pour ses sentiers panoramiques et villes thermales."
+      }
+    ]
+  },
+  "spain": {
+    "overview": [
+      "L'Espagne associe métropoles architecturales, palais mauresques en Andalousie, côtes atlantiques verdoyantes et îles méditerranéennes.",
+      "L'Espagne fait partie de l'espace Schengen pour les visas de court séjour."
+    ],
+    "attractionsHeading": "Attractions Incontournables",
+    "attractions": [
+      {
+        "name": "Sagrada Família, Barcelone",
+        "description": "Basilique monumentale d'Antoni Gaudí et icône architecturale de Barcelone."
+      },
+      {
+        "name": "L'Alhambra, Grenade",
+        "description": "Ensemble palatial et forteresse illustrant l'art nasride et ses jardins."
+      },
+      {
+        "name": "Musée du Prado, Madrid",
+        "description": "Grand musée national d'art conservant des chefs-d'œuvre de Velázquez et Goya."
+      },
+      {
+        "name": "Plaza de España, Séville",
+        "description": "Grande place semi-circulaire ornée de faïences et de canaux."
+      }
+    ]
+  },
+  "thailand": {
+    "overview": [
+      "La Thaïlande accueille les voyageurs entre marchés animés de Bangkok, temples du nord à Chiang Mai et îles calcaires de la mer d'Andaman.",
+      "Selon la nationalité, la Thaïlande propose exemption de visa, eVisa ou visa à l'arrivée."
+    ],
+    "attractionsHeading": "Attractions Incontournables",
+    "attractions": [
+      {
+        "name": "Grand Palais de Bangkok",
+        "description": "Complexe royal historique abritant le temple du Bouddha d'émeraude."
+      },
+      {
+        "name": "Wat Arun",
+        "description": "Temple en bord de fleuve célèbre pour sa flèche ornée de porcelaine."
+      },
+      {
+        "name": "Vieille ville de Chiang Mai",
+        "description": "Cœur fortifié ponctué de temples Lanna centenaires."
+      },
+      {
+        "name": "Baie de Phang Nga",
+        "description": "Baie émeraude célèbre pour ses pitons calcaires karstiques."
+      }
+    ]
+  },
+  "australia": {
+    "overview": [
+      "L'Australie offre des villes portuaires emblématiques, récifs coralliens, forêts tropicales anciennes et étendues de l'Outback.",
+      "Presque tous les voyageurs étrangers (hors Nouvelle-Zélande) doivent obtenir une ETA, un eVisitor ou un visa avant le départ."
+    ],
+    "attractionsHeading": "Attractions Incontournables",
+    "attractions": [
+      {
+        "name": "Opéra et port de Sydney",
+        "description": "Centre culturel classé à l'UNESCO surplombant la baie de Sydney."
+      },
+      {
+        "name": "Grande Barrière de corail",
+        "description": "Le plus vaste système corallien du monde au large du Queensland."
+      },
+      {
+        "name": "Parc national d'Uluru-Kata Tjuta",
+        "description": "Monolithes de grès sacrés au cœur du Centre Rouge australien."
+      },
+      {
+        "name": "Great Ocean Road",
+        "description": "Route côtière panoramique jalonnée par les Douze Apôtres."
+      }
+    ]
+  },
+  "southKorea": {
+    "overview": [
+      "La Corée du Sud mêle palais royaux Joseon et parcs nationaux montagneux aux quartiers dynamiques de Séoul et de Busan.",
+      "Selon le passeport et la période de voyage, une K-ETA ou un visa coréen peut être requis."
+    ],
+    "attractionsHeading": "Attractions Incontournables",
+    "attractions": [
+      {
+        "name": "Palais Gyeongbokgung",
+        "description": "Le plus vaste des cinq grands palais royaux Joseon à Séoul."
+      },
+      {
+        "name": "Village hanok de Bukchon",
+        "description": "Quartier historique préservé de maisons traditionnelles coréennes en bois."
+      },
+      {
+        "name": "Île de Jeju",
+        "description": "Île volcanique réputée pour ses tunnels de lave, cascades et le mont Hallasan."
+      },
+      {
+        "name": "Village culturel de Gamcheon, Busan",
+        "description": "Quartier coloré à flanc de colline dominant le port de Busan."
+      }
+    ]
+  },
+  "ireland": {
+    "overview": [
+      "L'Irlande séduit par le patrimoine littéraire de Dublin, ses falaises atlantiques et ses villages côtiers.",
+      "L'Irlande ne fait pas partie de l'espace Schengen ; ses règles d'entrée sont distinctes."
+    ],
+    "attractionsHeading": "Attractions Incontournables",
+    "attractions": [
+      {
+        "name": "Falaises de Moher",
+        "description": "Vertigineuses falaises surplombant l'océan Atlantique dans le comté de Clare."
+      },
+      {
+        "name": "Trinity College et Livre de Kells",
+        "description": "Université historique de Dublin conservant le manuscrit médiéval enluminé."
+      },
+      {
+        "name": "Anneau du Kerry",
+        "description": "Itinéraire panoramique entre lacs, montagnes et villages côtiers."
+      },
+      {
+        "name": "Chaussée des Géants",
+        "description": "Colonnes de basalte géométriques le long de la côte d'Antrim."
+      }
+    ]
+  },
+  "switzerland": {
+    "overview": [
+      "La Suisse propose des trajets ferroviaires panoramiques à travers les Alpes, des villes lacustres et plusieurs aires culturelles.",
+      "La Suisse participe à l'espace Schengen pour les courts séjours."
+    ],
+    "attractionsHeading": "Attractions Incontournables",
+    "attractions": [
+      {
+        "name": "Cervin et Zermatt",
+        "description": "Sommet alpin pyramidal emblématique dominant le village sans voiture de Zermatt."
+      },
+      {
+        "name": "Jungfraujoch",
+        "description": "Col alpin d'altitude desservi par la plus haute gare ferroviaire d'Europe."
+      },
+      {
+        "name": "Pont de la Chapelle, Lucerne",
+        "description": "Pont en bois couvert du XIVe siècle traversant la Reuss."
+      },
+      {
+        "name": "Lac Léman et château de Chillon",
+        "description": "Forteresse médiévale lacustre encadrée par les sommets alpins."
+      }
+    ]
+  },
+  "netherlands": {
+    "overview": [
+      "Les Pays-Bas offrent des villes historiques sillonnées de canaux, des musées majeurs, des champs de tulipes et un vaste réseau cyclable.",
+      "Les Pays-Bas font partie de l'espace Schengen."
+    ],
+    "attractionsHeading": "Attractions Incontournables",
+    "attractions": [
+      {
+        "name": "Ceinture de canaux d'Amsterdam",
+        "description": "Réseau du XVIIe siècle classé à l'UNESCO de canaux concentriques et façades à pignons."
+      },
+      {
+        "name": "Rijksmuseum et musée Van Gogh",
+        "description": "Grands musées consacrés au Siècle d'or néerlandais et au postimpressionnisme."
+      },
+      {
+        "name": "Moulins de Kinderdijk",
+        "description": "Ensemble historique de 19 moulins à vent du XVIIIe siècle préservés."
+      },
+      {
+        "name": "Jardins de Keukenhof",
+        "description": "Parc botanique printanier présentant des millions de tulipes en fleurs."
+      }
+    ]
+  },
+  "singapore": {
+    "overview": [
+      "Singapour est une cité-État d'Asie du Sud-Est réputée pour ses jardins futuristes, ses quartiers multiculturels et ses transports fluides.",
+      "Tous les voyageurs doivent remplir gratuitement la SG Arrival Card dans les trois jours précédant l'arrivée."
+    ],
+    "attractionsHeading": "Attractions Incontournables",
+    "attractions": [
+      {
+        "name": "Gardens by the Bay",
+        "description": "Parc côtier célèbre pour ses Supertrees et ses serres climatisées."
+      },
+      {
+        "name": "Marina Bay Sands SkyPark",
+        "description": "Belvédère panoramique dominant la skyline et la baie de Singapour."
+      },
+      {
+        "name": "Jardin botanique de Singapour",
+        "description": "Jardin tropical classé à l'UNESCO abritant le Jardin national des orchidées."
+      },
+      {
+        "name": "Kampong Glam et Chinatown",
+        "description": "Quartiers patrimoniaux animés aux maisons traditionnelles et tables réputées."
+      }
+    ]
+  },
+  "newZealand": {
+    "overview": [
+      "La Nouvelle-Zélande s'étend des plateaux géothermiques aux fjords, glaciers et terres culturelles maories sur les îles du Nord et du Sud.",
+      "Les ressortissants dispensés de visa doivent généralement obtenir une NZeTA avant le voyage."
+    ],
+    "attractionsHeading": "Attractions Incontournables",
+    "attractions": [
+      {
+        "name": "Milford Sound",
+        "description": "Fjord spectaculaire du parc national de Fiordland encadré de falaises et cascades."
+      },
+      {
+        "name": "Décor de Hobbiton",
+        "description": "Collines verdoyantes du Waikato préservées comme village de la Comté."
+      },
+      {
+        "name": "Aoraki / Mont Cook",
+        "description": "Point culminant de la Nouvelle-Zélande dans les Alpes du Sud."
+      },
+      {
+        "name": "Parcs géothermiques de Rotorua",
+        "description": "Geysers actifs, sources chaudes et découvertes culturelles maories."
+      }
+    ]
+  },
+  "uae": {
+    "overview": [
+      "Les Émirats arabes unis associent tours record à Dubaï et hauts lieux culturels à Abou Dabi, entre dunes désertiques et plages du Golfe.",
+      "De nombreuses nationalités obtiennent un visa à l'arrivée, tandis que d'autres en font la demande préalable."
+    ],
+    "attractionsHeading": "Attractions Incontournables",
+    "attractions": [
+      {
+        "name": "Burj Khalifa, Dubaï",
+        "description": "Plus haute tour du monde, dotée de plateformes d'observation au-dessus de Downtown Dubaï."
+      },
+      {
+        "name": "Grande Mosquée Sheikh Zayed",
+        "description": "Monumentale mosquée en marbre blanc à Abou Dabi aux motifs floraux ciselés."
+      },
+      {
+        "name": "Louvre Abou Dabi",
+        "description": "Musée d'art en bord de mer coiffé d'un dôme géométrique ajouré."
+      },
+      {
+        "name": "Quartier historique d'Al Fahidi",
+        "description": "Quartier restauré aux tours à vent le long de la crique de Dubaï."
       }
     ]
   }

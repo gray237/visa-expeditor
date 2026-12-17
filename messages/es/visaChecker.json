@@ -74,6 +74,10 @@
     "officialSource": "Abrir fuente oficial",
     "feeLabel": "Tasa oficial"
   },
+  "topAttractionsSectionHeading": "Atracciones Principales",
+  "topAttractionsSectionSubtitle": "Lugares emblemáticos y destacados en nuestros destinos principales",
+  "viewDestinationGuide": "Ver guía del destino",
+  "globalAccessSummary": "{visaFree} sin visa · {electronic} eVisa/VoA",
   "checklist": {
     "heading": "Antes de viajar",
     "passport": "Comprueba la validez de tu pasaporte según los requisitos oficiales.",

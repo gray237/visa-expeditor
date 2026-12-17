@@ -4,6 +4,9 @@ import { setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { buildMetadata } from "@/lib/seo";
 import { visaRecordsForPassport } from "@/data/visa";
+import { DESTINATIONS } from "@/lib/destinations";
+import { cloudinaryDestinationUrl } from "@/lib/cloudinary-images";
+import { getImage, type ImageSlot } from "@/lib/image-slots";
 import { Hero } from "@/components/hero";
 import { DestinationGrid } from "@/components/destination-grid";
 import { Services } from "@/components/services";
@@ -48,6 +51,13 @@ export default async function HomePage({
   setRequestLocale(locale);
 
   const defaultPassport = "US";
+  const destinationImages = Object.fromEntries(
+    DESTINATIONS.map((item) => {
+      const slot = `destination.${item.key}.card` as ImageSlot;
+      const src = cloudinaryDestinationUrl(item.countryCode) ?? getImage(slot).src;
+      return [item.key, src];
+    }),
+  );
 
   return (
     <>
@@ -55,6 +65,7 @@ export default async function HomePage({
       <DestinationGrid
         initialPassport={defaultPassport}
         initialRecords={visaRecordsForPassport(defaultPassport)}
+        destinationImages={destinationImages}
       />
       <Services />
       <ImmigrationShowcase />

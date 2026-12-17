@@ -10,22 +10,24 @@ export type PageHeroProps = {
 };
 
 export function PageHero({ slot, heading, subhead, eyebrow }: PageHeroProps) {
-  const { src, width, height } = getImage(slot);
+  const { src } = getImage(slot);
 
   return (
-    <section className="relative overflow-hidden bg-[#0F2444] pb-16 pt-20 sm:pb-24 sm:pt-28">
+    <section className="relative flex min-h-[50vh] items-end overflow-hidden bg-[#0F2444] py-16 sm:min-h-[60vh] sm:py-24">
       <Image
         src={src}
         alt=""
         aria-hidden="true"
-        width={width}
-        height={height}
+        fill
         sizes="100vw"
-        className="w-full h-64 sm:h-80 object-cover"
-        style={{ objectPosition: "center" }}
+        className="object-cover object-center"
         priority
       />
-      <div className="relative mx-auto max-w-350 px-6 -mt-16 sm:-mt-20">
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 bg-gradient-to-t from-[#0F2444] via-[#0F2444]/80 to-[#0F2444]/45"
+      />
+      <div className="relative z-10 mx-auto w-full max-w-350 px-6">
         <div className="max-w-2xl">
           {eyebrow && (
             <p className="font-mono text-[11px] uppercase tracking-wider text-[#B8925A]">
@@ -36,7 +38,7 @@ export function PageHero({ slot, heading, subhead, eyebrow }: PageHeroProps) {
             {heading}
           </h1>
           {subhead && (
-            <p className="mt-5 max-w-lg font-body text-base text-[#F5F6F4]/70 sm:text-lg">
+            <p className="mt-5 max-w-lg font-body text-base text-[#F5F6F4]/85 sm:text-lg">
               {subhead}
             </p>
           )}

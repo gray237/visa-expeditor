@@ -56,5 +56,380 @@
         "description": "The glamorous Mediterranean coastline stretching from Cannes to Menton."
       }
     ]
+  },
+  "canada": {
+    "overview": [
+      "Canada spans six time zones from Atlantic coastlines to the Pacific Northwest, offering cosmopolitan cities alongside some of the largest protected wilderness areas in the world.",
+      "Many visa-exempt air travelers require an Electronic Travel Authorization (eTA) before boarding a flight to Canada, while others require a visitor visa. Confirm the requirements for your passport with Immigration, Refugees and Citizenship Canada before travel."
+    ],
+    "attractionsHeading": "Top Attractions",
+    "attractions": [
+      {
+        "name": "Banff National Park",
+        "description": "Canada's oldest national park, known for turquoise glacial lakes and Rocky Mountain peaks."
+      },
+      {
+        "name": "Niagara Falls",
+        "description": "Massive waterfalls straddling the Ontario-New York border, accessible year-round."
+      },
+      {
+        "name": "Old Québec",
+        "description": "UNESCO-listed historic district with cobblestone streets and North America's only remaining fortified city walls."
+      },
+      {
+        "name": "Stanley Park, Vancouver",
+        "description": "A 400-hectare urban rainforest park framed by seawall trails and harbor views."
+      }
+    ]
+  },
+  "unitedKingdom": {
+    "overview": [
+      "The United Kingdom blends historic capitals, university towns, coastal national parks, and major cultural institutions across England, Scotland, Wales, and Northern Ireland.",
+      "Visa-free nationalities traveling to the UK are increasingly covered by the Electronic Travel Authorisation (ETA) scheme, while other nationals require a Standard Visitor visa."
+    ],
+    "attractionsHeading": "Top Attractions",
+    "attractions": [
+      {
+        "name": "Tower of London",
+        "description": "Historic royal fortress on the Thames housing the Crown Jewels."
+      },
+      {
+        "name": "British Museum",
+        "description": "World-renowned collection spanning two million years of human history and culture."
+      },
+      {
+        "name": "Edinburgh Castle",
+        "description": "Iconic hilltop fortress dominating Scotland's capital skyline."
+      },
+      {
+        "name": "Stonehenge",
+        "description": "Prehistoric stone circle monument on Salisbury Plain."
+      }
+    ]
+  },
+  "italy": {
+    "overview": [
+      "Italy holds more UNESCO World Heritage sites than any other country, uniting classical Roman ruins, Renaissance art cities, Alpine valleys, and Mediterranean islands.",
+      "Italy is a Schengen Area member, meaning short stays generally count toward the 90/180-day Schengen allowance."
+    ],
+    "attractionsHeading": "Top Attractions",
+    "attractions": [
+      {
+        "name": "Colosseum & Roman Forum",
+        "description": "Monumental amphitheater and civic heart of ancient Rome."
+      },
+      {
+        "name": "Venice Canals & St. Mark's Square",
+        "description": "Lagoon city famous for Gothic palaces, bridges, and waterways."
+      },
+      {
+        "name": "Florence Duomo & Uffizi",
+        "description": "Centerpiece of the Italian Renaissance with Brunelleschi's dome and masterworks."
+      },
+      {
+        "name": "Amalfi Coast",
+        "description": "Cliffside coastal towns overlooking the Tyrrhenian Sea."
+      }
+    ]
+  },
+  "japan": {
+    "overview": [
+      "Japan pairs ultra-modern rail networks and neon cityscapes with centuries-old shrines, castles, hot-spring towns, and regional culinary traditions.",
+      "Many nationalities qualify for short-term visa-free entry, while others apply through the Japan eVISA portal or an embassy."
+    ],
+    "attractionsHeading": "Top Attractions",
+    "attractions": [
+      {
+        "name": "Mount Fuji",
+        "description": "Japan's highest peak and sacred volcanic symbol southwest of Tokyo."
+      },
+      {
+        "name": "Fushimi Inari Taisha, Kyoto",
+        "description": "Shinto shrine famous for thousands of vermilion torii gates winding up Mount Inari."
+      },
+      {
+        "name": "Senso-ji & Asakusa, Tokyo",
+        "description": "Tokyo's oldest Buddhist temple surrounded by traditional market streets."
+      },
+      {
+        "name": "Hiroshima Peace Memorial Park",
+        "description": "UNESCO-listed memorial park dedicated to peace and reflection."
+      }
+    ]
+  },
+  "germany": {
+    "overview": [
+      "Germany sits at the crossroads of Central Europe, offering dynamic cities, medieval towns along the Romantic Road, Rhine castles, and Alpine scenery in Bavaria.",
+      "As a Schengen Area member, short-stay rules align with the broader Schengen framework."
+    ],
+    "attractionsHeading": "Top Attractions",
+    "attractions": [
+      {
+        "name": "Brandenburg Gate",
+        "description": "Neoclassical landmark and symbol of Berlin's modern history."
+      },
+      {
+        "name": "Neuschwanstein Castle",
+        "description": "19th-century hilltop palace in the Bavarian Alps."
+      },
+      {
+        "name": "Cologne Cathedral",
+        "description": "Towering Gothic cathedral beside the Rhine River."
+      },
+      {
+        "name": "Black Forest",
+        "description": "Forested mountain region known for scenic trails and spa towns."
+      }
+    ]
+  },
+  "spain": {
+    "overview": [
+      "Spain combines vibrant architectural cities, Moorish palaces in Andalusia, Atlantic green coastlines, and Mediterranean islands.",
+      "Spain is part of the Schengen Area for short-stay visa and passport validity rules."
+    ],
+    "attractionsHeading": "Top Attractions",
+    "attractions": [
+      {
+        "name": "Sagrada Família, Barcelona",
+        "description": "Antoni Gaudí's monumental unfinished basilica and architectural icon."
+      },
+      {
+        "name": "The Alhambra, Granada",
+        "description": "Palace and fortress complex showcasing Nasrid Moorish art and gardens."
+      },
+      {
+        "name": "Prado Museum, Madrid",
+        "description": "Spain's premier national art museum housing works by Velázquez and Goya."
+      },
+      {
+        "name": "Plaza de España, Seville",
+        "description": "Grand semicircular plaza adorned with ceramic tilework and canals."
+      }
+    ]
+  },
+  "thailand": {
+    "overview": [
+      "Thailand welcomes travelers to bustling Bangkok street markets, northern mountain temples in Chiang Mai, and limestone islands across the Andaman Sea and Gulf of Thailand.",
+      "Thailand offers visa exemptions, eVisas, and visas on arrival depending on nationality."
+    ],
+    "attractionsHeading": "Top Attractions",
+    "attractions": [
+      {
+        "name": "The Grand Palace, Bangkok",
+        "description": "Historic royal complex housing the Temple of the Emerald Buddha."
+      },
+      {
+        "name": "Wat Arun",
+        "description": "Riverside temple famed for its porcelain-encrusted central spire."
+      },
+      {
+        "name": "Chiang Mai Old City",
+        "description": "Walled historic center dotted with centuries-old Lanna temples."
+      },
+      {
+        "name": "Phang Nga Bay",
+        "description": "Emerald bay known for dramatic karst limestone cliffs."
+      }
+    ]
+  },
+  "australia": {
+    "overview": [
+      "Australia offers iconic harbor cities, coral reefs, ancient rainforests, and vast Outback landscapes.",
+      "Nearly all non-Australian and non-New Zealand travelers require an electronic authorization (ETA, eVisitor) or visitor visa prior to departure."
+    ],
+    "attractionsHeading": "Top Attractions",
+    "attractions": [
+      {
+        "name": "Sydney Opera House & Harbour",
+        "description": "UNESCO-listed performing arts center overlooking Sydney Harbour."
+      },
+      {
+        "name": "Great Barrier Reef",
+        "description": "The world's largest coral reef system stretching off Queensland's coast."
+      },
+      {
+        "name": "Uluru-Kata Tjuta National Park",
+        "description": "Sacred sandstone monoliths in the heart of Australia's Red Centre."
+      },
+      {
+        "name": "Great Ocean Road",
+        "description": "Scenic coastal drive lined with the Twelve Apostles sea stacks."
+      }
+    ]
+  },
+  "southKorea": {
+    "overview": [
+      "South Korea blends royal Joseon palaces and mountain national parks with cutting-edge neighborhoods in Seoul and coastal cities like Busan.",
+      "Depending on passport and travel dates, travelers may need a K-ETA or Korean visa before boarding."
+    ],
+    "attractionsHeading": "Top Attractions",
+    "attractions": [
+      {
+        "name": "Gyeongbokgung Palace",
+        "description": "Grandest of Seoul's five royal Joseon-dynasty palaces."
+      },
+      {
+        "name": "Bukchon Hanok Village",
+        "description": "Preserved historic neighborhood of traditional Korean wooden homes."
+      },
+      {
+        "name": "Jeju Island",
+        "description": "Volcanic island famed for lava tubes, waterfalls, and Hallasan Mountain."
+      },
+      {
+        "name": "Gamcheon Culture Village, Busan",
+        "description": "Colorful hillside neighborhood overlooking Busan's harbor."
+      }
+    ]
+  },
+  "ireland": {
+    "overview": [
+      "Ireland is celebrated for literary Dublin, rugged Atlantic sea cliffs, and welcoming rural towns.",
+      "Ireland is not part of the Schengen Area, so entry rules are separate from continental Europe."
+    ],
+    "attractionsHeading": "Top Attractions",
+    "attractions": [
+      {
+        "name": "Cliffs of Moher",
+        "description": "Towering sea cliffs rising above the Atlantic Ocean in County Clare."
+      },
+      {
+        "name": "Trinity College & Book of Kells",
+        "description": "Historic Dublin university housing the illuminated medieval manuscript."
+      },
+      {
+        "name": "Ring of Kerry",
+        "description": "Scenic peninsula loop of lakes, mountains, and coastal villages."
+      },
+      {
+        "name": "Giant's Causeway",
+        "description": "Interlocking basalt columns along the dramatic Antrim coast."
+      }
+    ]
+  },
+  "switzerland": {
+    "overview": [
+      "Switzerland offers precision rail journeys through the Alps, lakeside cities, and multilingual cultural regions.",
+      "Switzerland participates in the Schengen Area for short-stay travel."
+    ],
+    "attractionsHeading": "Top Attractions",
+    "attractions": [
+      {
+        "name": "Matterhorn & Zermatt",
+        "description": "Iconic pyramid-shaped Alpine peak towering above car-free Zermatt."
+      },
+      {
+        "name": "Jungfraujoch",
+        "description": "High-altitude Alpine saddle reached by Europe's highest railway station."
+      },
+      {
+        "name": "Chapel Bridge, Lucerne",
+        "description": "Covered 14th-century wooden footbridge spanning the Reuss River."
+      },
+      {
+        "name": "Lake Geneva & Chillon Castle",
+        "description": "Lakeside medieval fortress framed by snow-capped peaks."
+      }
+    ]
+  },
+  "netherlands": {
+    "overview": [
+      "The Netherlands features canal-ringed historic cities, world-class art museums, tulip fields, and extensive cycling routes.",
+      "The Netherlands is part of the Schengen Area."
+    ],
+    "attractionsHeading": "Top Attractions",
+    "attractions": [
+      {
+        "name": "Amsterdam Canal Ring",
+        "description": "17th-century UNESCO-listed network of concentric waterways and gabled houses."
+      },
+      {
+        "name": "Rijksmuseum & Van Gogh Museum",
+        "description": "Museumplein institutions showcasing Dutch Golden Age and post-impressionist art."
+      },
+      {
+        "name": "Kinderdijk Windmills",
+        "description": "Historic network of 19 preserved 18th-century windmills."
+      },
+      {
+        "name": "Keukenhof Gardens",
+        "description": "Springtime botanical park displaying millions of blooming tulips."
+      }
+    ]
+  },
+  "singapore": {
+    "overview": [
+      "Singapore is a compact Southeast Asian city-state known for futuristic gardens, multicultural heritage districts, and seamless transit.",
+      "All travelers must submit the free SG Arrival Card within three days prior to arrival alongside any applicable visa."
+    ],
+    "attractionsHeading": "Top Attractions",
+    "attractions": [
+      {
+        "name": "Gardens by the Bay",
+        "description": "Waterfront nature park famous for its Supertree Grove and cooled conservatories."
+      },
+      {
+        "name": "Marina Bay Sands SkyPark",
+        "description": "Panoramic observation deck overlooking Singapore's skyline and harbor."
+      },
+      {
+        "name": "Singapore Botanic Gardens",
+        "description": "UNESCO-listed tropical garden home to the National Orchid Garden."
+      },
+      {
+        "name": "Kampong Glam & Chinatown",
+        "description": "Vibrant heritage neighborhoods showcasing historic shophouses and cuisine."
+      }
+    ]
+  },
+  "newZealand": {
+    "overview": [
+      "New Zealand spans geothermal plateaus, fjords, glaciers, and Māori cultural heartlands across the North and South Islands.",
+      "Visa-waiver nationals generally require a New Zealand Electronic Travel Authority (NZeTA) before travel."
+    ],
+    "attractionsHeading": "Top Attractions",
+    "attractions": [
+      {
+        "name": "Milford Sound",
+        "description": "Dramatic fjord in Fiordland National Park framed by sheer cliffs and waterfalls."
+      },
+      {
+        "name": "Hobbiton Movie Set",
+        "description": "Lush Waikato farmland preserved as the Shire film location."
+      },
+      {
+        "name": "Aoraki / Mount Cook",
+        "description": "New Zealand's highest mountain in the Southern Alps."
+      },
+      {
+        "name": "Rotorua Geothermal Parks",
+        "description": "Active geysers, hot springs, and Māori cultural experiences."
+      }
+    ]
+  },
+  "uae": {
+    "overview": [
+      "The United Arab Emirates pairs record-breaking skylines in Dubai and cultural landmarks in Abu Dhabi with desert dunes and Arabian Gulf beaches.",
+      "Many nationalities receive a visa on arrival, while others apply in advance through airlines or official UAE portals."
+    ],
+    "attractionsHeading": "Top Attractions",
+    "attractions": [
+      {
+        "name": "Burj Khalifa, Dubai",
+        "description": "The world's tallest building, with observation decks above Downtown Dubai."
+      },
+      {
+        "name": "Sheikh Zayed Grand Mosque",
+        "description": "Monumental white-marble mosque in Abu Dhabi with intricate floral inlays."
+      },
+      {
+        "name": "Louvre Abu Dhabi",
+        "description": "Waterfront art museum crowned by a geometric latticed dome."
+      },
+      {
+        "name": "Al Fahidi Historical Neighbourhood",
+        "description": "Restored wind-tower courtyard district along Dubai Creek."
+      }
+    ]
   }
 }

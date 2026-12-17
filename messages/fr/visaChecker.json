@@ -74,6 +74,10 @@
     "officialSource": "Ouvrir la source officielle",
     "feeLabel": "Frais officiels"
   },
+  "topAttractionsSectionHeading": "Attractions Incontournables",
+  "topAttractionsSectionSubtitle": "Sites emblématiques et incontournables de nos destinations phares",
+  "viewDestinationGuide": "Voir le guide de la destination",
+  "globalAccessSummary": "{visaFree} sans visa · {electronic} eVisa/VoA",
   "checklist": {
     "heading": "Avant votre voyage",
     "passport": "Vérifiez la validité de votre passeport selon les exigences officielles.",

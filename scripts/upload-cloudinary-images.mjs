@@ -5,6 +5,10 @@ import path from "node:path";
 const root = process.cwd();
 const dryRun = process.argv.includes("--dry-run");
 const overwrite = process.argv.includes("--overwrite");
+const codesArg = process.argv.find((arg) => arg.startsWith("--codes="));
+const onlyCodes = codesArg
+  ? new Set(codesArg.slice("--codes=".length).split(",").map((c) => c.trim().toUpperCase()).filter(Boolean))
+  : null;
 
 function loadEnvLocal() {
   const envPath = path.join(root, ".env.local");
@@ -41,7 +45,8 @@ const sourceDir = path.join(root, "public/images/final/destinations");
 const aggregate = JSON.parse(
   fs.readFileSync(path.join(root, "src/data/visa/destinations.aggregate.json"), "utf8"),
 );
-const codes = Object.keys(aggregate).sort();
+const allCodes = Object.keys(aggregate).sort();
+const codes = onlyCodes ? allCodes.filter((c) => onlyCodes.has(c)) : allCodes;
 
 if (dryRun) {
   let found = 0;
@@ -142,8 +147,12 @@ for (let i = 0; i < codes.length; i += CONCURRENCY) {
 }
 
 const manifestPath = path.join(root, "src/data/cloudinary-destinations.json");
+const existingManifest = fs.existsSync(manifestPath)
+  ? JSON.parse(fs.readFileSync(manifestPath, "utf8"))
+  : {};
+const mergedManifest = { ...existingManifest, ...manifest };
 const sortedManifest = Object.fromEntries(
-  Object.entries(manifest).sort(([a], [b]) => a.localeCompare(b)),
+  Object.entries(mergedManifest).sort(([a], [b]) => a.localeCompare(b)),
 );
 fs.writeFileSync(manifestPath, `${JSON.stringify(sortedManifest, null, 2)}\n`);
 console.log(`Wrote ${Object.keys(sortedManifest).length} entries to src/data/cloudinary-destinations.json`);

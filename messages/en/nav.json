@@ -100,9 +100,9 @@
         "label": "FAQs",
         "description": "Answers to common questions"
       },
-      "insights": {
-        "label": "Insights",
-        "description": "Deep dives on visas & travel"
+      "destinations": {
+        "label": "Destinations",
+        "description": "Entry rules & guides for 199 countries"
       }
     }
   }

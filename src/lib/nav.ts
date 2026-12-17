@@ -19,7 +19,7 @@ import {
   Search,
   BarChart3,
   CalendarCheck,
-  Newspaper,
+  Globe,
 } from "lucide-react";
 
 export type MegaMenuItem = {
@@ -87,7 +87,7 @@ export const NAV_ITEMS: NavItem[] = [
       { key: "processingTimes", href: "/resources/processing-times", icon: Clock },
       { key: "guides", href: "/resources/guides", icon: BookOpen },
       { key: "faqs", href: "/resources/faqs", icon: HelpCircle },
-      { key: "insights", href: "/insights", icon: Newspaper },
+      { key: "destinations", href: "/destinations", icon: Globe },
     ],
     viewAllHref: "/resources",
     align: "end",

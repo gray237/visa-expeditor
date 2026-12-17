@@ -74,6 +74,10 @@
     "officialSource": "Open official source",
     "feeLabel": "Government fee"
   },
+  "topAttractionsSectionHeading": "Top Attractions",
+  "topAttractionsSectionSubtitle": "Iconic landmarks and highlights across featured destinations",
+  "viewDestinationGuide": "View destination guide",
+  "globalAccessSummary": "{visaFree} visa-free · {electronic} eVisa/VoA",
   "checklist": {
     "heading": "Before you travel",
     "passport": "Check your passport's validity against official requirements.",

@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
-import { Info, Mail, MessageCircle, Phone, ShieldCheck } from "lucide-react";
+import Image from "next/image";
+import { Info, Mail, MapPin, MessageCircle, Phone, ShieldCheck } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { hasLocale } from "next-intl";
 import * as Flags from "country-flag-icons/react/3x2";
@@ -22,6 +23,8 @@ import {
   visaRecordsForPassport,
 } from "@/data/visa/full";
 import type { VisaStatus } from "@/data/visa/schema.mjs";
+import { cloudinaryDestinationUrl } from "@/lib/cloudinary-images";
+import aggregate from "@/data/visa/destinations.aggregate.json";
 import { routing } from "@/i18n/routing";
 import { buildMetadata } from "@/lib/seo";
 
@@ -116,13 +119,21 @@ function statusBucket(status: VisaStatus) {
   return "other";
 }
 
+function formatRegion(region?: string) {
+  if (!region) return "";
+  return region
+    .split("-")
+    .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+    .join(" ");
+}
+
 function ListFlagWatermark({ code }: { code: string }) {
   const Flag = Flags[code as keyof typeof Flags];
   if (!Flag) return null;
   return (
     <span
       aria-hidden="true"
-      className="pointer-events-none absolute -bottom-4 -right-4 h-24 w-32 rotate-[-12deg] opacity-[0.08] [&>svg]:h-full [&>svg]:w-full [&>svg]:object-cover dark:opacity-[0.12]"
+      className="pointer-events-none absolute -bottom-3 -right-3 z-[1] h-24 w-32 rotate-[-12deg] opacity-[0.18] [&>svg]:h-full [&>svg]:w-full [&>svg]:object-cover"
     >
       <Flag />
     </span>
@@ -356,7 +367,103 @@ export default async function VisaCheckerPage({
           </section>
         </div>
 
-        <section className="mt-10" aria-labelledby="visa-list-heading">
+        <section className="mt-12" aria-labelledby="top-attractions-heading">
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <h2
+                id="top-attractions-heading"
+                className="font-display text-2xl font-semibold text-[#161B22] dark:text-[#F5F6F4]"
+              >
+                {guide ? tg(`${guide.key}.attractionsHeading`) : t("topAttractionsSectionHeading")}
+              </h2>
+              <p className="mt-1 text-sm text-[#161B22]/70 dark:text-[#F5F6F4]/60">
+                {guide && knownDestinationCode
+                  ? fullCountryName(knownDestinationCode, locale)
+                  : t("topAttractionsSectionSubtitle")}
+              </p>
+            </div>
+            {guide && knownDestinationCode && (
+              <Link
+                href={`/destinations/${knownDestinationCode.toLowerCase()}`}
+                className="text-sm font-semibold text-[#72572F] underline underline-offset-4 hover:text-[#0F2444] dark:text-[#E2C58F]"
+              >
+                {t("viewDestinationGuide")} →
+              </Link>
+            )}
+          </div>
+
+          {guide ? (
+            <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {guide.attractions.map((attraction, index) => (
+                <article
+                  key={index}
+                  className="flex flex-col justify-between rounded-2xl border border-[#0F2444]/10 bg-white p-5 shadow-sm transition-shadow hover:shadow-md dark:border-white/10 dark:bg-[#1a1b20]"
+                >
+                  <div>
+                    <div className="flex items-center gap-2 text-[#8A6D3F]">
+                      <MapPin className="h-4 w-4 shrink-0" />
+                      <h3 className="font-display text-base font-semibold text-[#161B22] dark:text-[#F5F6F4]">
+                        {attraction.name}
+                      </h3>
+                    </div>
+                    <p className="mt-2 text-sm leading-relaxed text-[#161B22]/75 dark:text-[#F5F6F4]/70">
+                      {attraction.description}
+                    </p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          ) : (
+            <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {DESTINATIONS.filter((d) => DESTINATIONS_WITH_GUIDES.includes(d.key))
+                .slice(0, 8)
+                .map((dest) => {
+                  const items = tg.raw(`${dest.key}.attractions`) as {
+                    name: string;
+                    description: string;
+                  }[];
+                  const topItem = items?.[0];
+                  if (!topItem) return null;
+                  const cardImg = cloudinaryDestinationUrl(dest.countryCode);
+                  return (
+                    <Link
+                      key={dest.key}
+                      href={`/destinations/${dest.countryCode.toLowerCase()}`}
+                      className="group relative flex min-h-48 flex-col justify-end overflow-hidden rounded-2xl bg-[#0F2444] p-5 shadow-sm transition-transform duration-300 hover:-translate-y-0.5"
+                    >
+                      {cardImg && (
+                        <Image
+                          src={cardImg}
+                          alt=""
+                          aria-hidden="true"
+                          fill
+                          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                          className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                        />
+                      )}
+                      <div
+                        aria-hidden="true"
+                        className="absolute inset-0 bg-gradient-to-t from-[#0F2444]/95 via-[#0F2444]/75 to-[#0F2444]/30"
+                      />
+                      <div className="relative z-10">
+                        <p className="font-mono text-[11px] uppercase tracking-wider text-[#E2C58F]">
+                          {fullCountryName(dest.countryCode, locale)}
+                        </p>
+                        <h3 className="mt-1 font-display text-base font-semibold text-white">
+                          {topItem.name}
+                        </h3>
+                        <p className="mt-1 line-clamp-2 text-xs text-white/80">
+                          {topItem.description}
+                        </p>
+                      </div>
+                    </Link>
+                  );
+                })}
+            </div>
+          )}
+        </section>
+
+        <section className="mt-12" aria-labelledby="visa-list-heading">
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
               <h2
@@ -385,34 +492,80 @@ export default async function VisaCheckerPage({
                     {t(`buckets.${group.key}`)}
                   </h3>
                   <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                    {group.records.map((item, index) => (
-                      <li key={`${item.destination}-${item.purpose}`} className="reveal-card" style={{ animationDelay: `${Math.min(index, 12) * 45}ms` }}>
-                        <Link
-                          href={`/tools/visa-checker?passport=${passport}&to=${item.destination}&purpose=${item.purpose}`}
-                          className="group relative block h-full overflow-hidden rounded-2xl border border-[#0F2444]/10 bg-white p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#B8925A]/50 hover:shadow-md dark:border-white/10 dark:bg-[#1a1b20] dark:hover:border-[#B8925A]/50"
+                    {group.records.map((item, index) => {
+                      const info = aggregate[item.destination as keyof typeof aggregate];
+                      const cardImg =
+                        cloudinaryDestinationUrl(item.destination) ??
+                        "/images/placeholders/destination-country.svg";
+                      const regionLabel = formatRegion(info?.region);
+                      const electronicTotal = (info?.electronic ?? 0) + (info?.voa ?? 0);
+
+                      return (
+                        <li
+                          key={`${item.destination}-${item.purpose}`}
+                          className="reveal-card"
+                          style={{ animationDelay: `${Math.min(index, 12) * 45}ms` }}
                         >
-                          <ListFlagWatermark code={item.destination} />
-                          <div className="relative">
-                            <div className="flex items-start justify-between gap-3">
-                              <span className="font-semibold text-[#161B22] dark:text-[#F5F6F4]">
-                                {fullCountryName(item.destination, locale)}
-                              </span>
-                              <span className="rounded-full bg-[#0F2444]/5 px-2.5 py-1 text-xs text-[#161B22]/75 dark:bg-white/10 dark:text-[#F5F6F4]/75">
-                                {t(`statuses.${item.status}`)}
-                              </span>
+                          <Link
+                            href={`/tools/visa-checker?passport=${passport}&to=${item.destination}&purpose=${item.purpose}`}
+                            className="group relative flex h-full min-h-40 flex-col justify-between overflow-hidden rounded-2xl border border-[#0F2444]/15 bg-[#0F2444] p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#B8925A]/70 hover:shadow-md"
+                          >
+                            <Image
+                              src={cardImg}
+                              alt=""
+                              aria-hidden="true"
+                              fill
+                              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                              unoptimized={!cloudinaryDestinationUrl(item.destination)}
+                              className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                            />
+                            <div
+                              aria-hidden="true"
+                              className="absolute inset-0 bg-gradient-to-t from-[#0F2444]/95 via-[#0F2444]/82 to-[#0F2444]/55"
+                            />
+                            <ListFlagWatermark code={item.destination} />
+                            <div className="relative z-10">
+                              <div className="flex items-start justify-between gap-2">
+                                <div>
+                                  {regionLabel && (
+                                    <p className="font-mono text-[10px] uppercase tracking-wider text-[#E2C58F]">
+                                      {regionLabel}
+                                    </p>
+                                  )}
+                                  <span className="font-display text-base font-semibold text-white">
+                                    {fullCountryName(item.destination, locale)}
+                                  </span>
+                                </div>
+                                <span className="shrink-0 rounded-full bg-white/15 px-2.5 py-1 text-xs font-medium text-white backdrop-blur-sm">
+                                  {t(`statuses.${item.status}`)}
+                                </span>
+                              </div>
+                              {info && (
+                                <p className="mt-2 text-xs text-white/80">
+                                  {t("globalAccessSummary", {
+                                    visaFree: info.visaFree,
+                                    electronic: electronicTotal,
+                                  })}
+                                </p>
+                              )}
+                              {item.maxStayDays !== null && (
+                                <p className="mt-1 text-xs text-white/75">
+                                  {t("maximumStay", { days: item.maxStayDays })}
+                                </p>
+                              )}
+                              {item.visaTypeName && (
+                                <p className="mt-1 line-clamp-1 text-xs text-white/70">
+                                  {item.visaTypeName}
+                                </p>
+                              )}
                             </div>
-                            {item.maxStayDays !== null && (
-                              <p className="mt-2 text-xs text-[#161B22]/70 dark:text-[#F5F6F4]/60">
-                                {t("maximumStay", { days: item.maxStayDays })}
-                              </p>
-                            )}
-                            <span className="mt-3 inline-block rounded-full bg-[#B8925A]/10 px-2.5 py-1 text-[11px] font-semibold text-[#72572F] dark:text-[#E2C58F]">
+                            <span className="relative z-10 mt-3 inline-block w-fit rounded-full bg-[#B8925A]/25 px-2.5 py-1 text-[11px] font-semibold text-[#F5E6C8]">
                               {confidenceBadge(item, t)}
                             </span>
-                          </div>
-                        </Link>
-                      </li>
-                    ))}
+                          </Link>
+                        </li>
+                      );
+                    })}
                   </ul>
                 </section>
               ))}

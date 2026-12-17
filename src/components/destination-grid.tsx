@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useMemo } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import * as Flags from "country-flag-icons/react/3x2";
@@ -23,9 +24,11 @@ function CardFlag({ code }: { code: string }) {
 export function DestinationGrid({
   initialPassport,
   initialRecords,
+  destinationImages = {},
 }: {
   initialPassport: string;
   initialRecords: VisaSummaryRecord[];
+  destinationImages?: Record<string, string>;
 }) {
   const { passport: passportCode } = usePassport();
   const t = useTranslations("destinations");
@@ -56,6 +59,7 @@ export function DestinationGrid({
           {DESTINATIONS.map((destination) => {
             const requirement = recordByDestination.get(destination.countryCode);
             const isTall = destination.key === featuredKey;
+            const bgSrc = destinationImages[destination.key];
 
             return (
               <Link
@@ -68,15 +72,29 @@ export function DestinationGrid({
                   background: `linear-gradient(155deg, ${destination.accent}CC 0%, #0F2444 65%)`,
                 }}
               >
-                <div className="absolute left-5 top-5">
+                {bgSrc && (
+                  <Image
+                    src={bgSrc}
+                    alt=""
+                    aria-hidden="true"
+                    fill
+                    sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+                    className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  />
+                )}
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 bg-gradient-to-t from-[#0F2444]/95 via-[#0F2444]/60 to-[#0F2444]/25"
+                />
+                <div className="relative z-10 mb-auto">
                   <CardFlag code={destination.countryCode} />
                 </div>
 
-                <h3 className="relative font-display text-xl font-semibold text-white sm:text-2xl">
+                <h3 className="relative z-10 font-display text-xl font-semibold text-white sm:text-2xl">
                   {t(`countries.${destination.key}`)}
                 </h3>
 
-                <div className="relative mt-3 border-t border-white/15 pt-3">
+                <div className="relative z-10 mt-3 border-t border-white/15 pt-3">
                   {requirement ? (
                     <div className="flex flex-wrap items-center gap-2">
                       <p className="font-body text-sm font-semibold text-white">

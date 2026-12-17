@@ -60,7 +60,6 @@ export async function VisaResult({
   guide: VisaGuide | null;
 }) {
   const t = await getTranslations("visaChecker");
-  const tg = await getTranslations("destinationGuides");
 
   return (
     <section className="mt-0 max-w-full" aria-live="polite">
@@ -275,24 +274,14 @@ export async function VisaResult({
                   {paragraph}
                 </p>
               ))}
-              <h3 className="mt-6 font-display text-lg font-semibold text-[#161B22] dark:text-[#F5F6F4]">
-                {tg(`${guide.key}.attractionsHeading`)}
-              </h3>
-              <div className="mt-3 grid gap-3 sm:grid-cols-2">
-                {guide.attractions.map((attraction, index) => (
-                  <div
-                    key={index}
-                    className="rounded-xl border border-[#0F2444]/10 p-3 dark:border-white/10"
-                  >
-                    <p className="text-sm font-semibold text-[#161B22] dark:text-[#F5F6F4]">
-                      {attraction.name}
-                    </p>
-                    <p className="mt-1 text-xs text-[#161B22]/70 dark:text-[#F5F6F4]/60">
-                      {attraction.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
+              {knownDestinationCode && (
+                <Link
+                  href={`/destinations/${knownDestinationCode.toLowerCase()}`}
+                  className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#72572F] underline underline-offset-4 hover:text-[#0F2444] dark:text-[#E2C58F]"
+                >
+                  {t("viewDestinationGuide")} →
+                </Link>
+              )}
             </article>
           )}
         </div>

@@ -100,9 +100,9 @@
         "label": "Preguntas Frecuentes",
         "description": "Respuestas a preguntas comunes"
       },
-      "insights": {
-        "label": "Perspectivas",
-        "description": "Análisis a fondo sobre visas y viajes"
+      "destinations": {
+        "label": "Destinos",
+        "description": "Requisitos y guías para 199 países"
       }
     }
   }
