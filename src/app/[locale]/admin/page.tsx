@@ -47,7 +47,7 @@ export default async function AdminPage({ params }: { params: Promise<{ locale: 
 
   if (!isAuthConfigured) {
     return (
-      <div className="bg-[#F5F6F4] py-16 sm:py-24"><div className="mx-auto max-w-2xl px-6">
+      <div className="bg-[#F5F6F4] py-16 sm:py-24"><div className="mx-auto max-w-2xl px-2.5 sm:px-6">
         <div className="rounded-3xl border border-[#B8925A]/30 bg-[#B8925A]/8 p-8">
           <h1 className="font-display text-2xl font-semibold text-[#161B22]">{t("title")}</h1>
           <p className="mt-3 font-body text-sm leading-relaxed text-[#161B22]/65">{t("notConfigured")}</p>
@@ -62,7 +62,7 @@ export default async function AdminPage({ params }: { params: Promise<{ locale: 
 
   if (!isAdminEmail(email)) {
     return (
-      <div className="bg-[#F5F6F4] py-16 sm:py-24"><div className="mx-auto max-w-2xl px-6">
+      <div className="bg-[#F5F6F4] py-16 sm:py-24"><div className="mx-auto max-w-2xl px-2.5 sm:px-6">
         <div className="rounded-3xl border border-[#0F2444]/10 bg-white p-8 shadow-sm">
           <h2 className="font-display text-xl font-semibold text-[#161B22]">{t("notAdmin")}</h2>
           <p className="mt-2 font-body text-sm text-[#161B22]/65">{t("notAdminBody")}</p>
@@ -92,7 +92,7 @@ export default async function AdminPage({ params }: { params: Promise<{ locale: 
 
   return (
     <div className="bg-[#F5F6F4] py-16 sm:py-24">
-      <div className="mx-auto max-w-7xl px-6">
+      <div className="mx-auto max-w-7xl px-2.5 sm:px-6">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between mb-10">
           <div>
             <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#B8925A]">{t("eyebrow")}</p>

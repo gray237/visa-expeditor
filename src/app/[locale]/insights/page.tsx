@@ -30,7 +30,7 @@ export default async function InsightsPage({ params }: RouteArgs) {
     <div className="bg-[#F5F6F4]">
       <PageHero slot="page.insights.hero" eyebrow={t("insightsPage.hero.eyebrow")} heading={t("insightsPage.hero.heading")} subhead={t("insightsPage.hero.subhead")} />
       <div className="pt-6"><Breadcrumbs items={breadcrumbs} /></div>
-      <section className="mx-auto max-w-350 px-6 py-14 sm:py-20">
+      <section className="mx-auto max-w-350 px-2.5 sm:px-6 py-14 sm:py-20">
         <div className="grid gap-6 md:grid-cols-3">
           {POSTS.map((slug) => (
             <Link key={slug} href={`/insights/${slug}`} className="group rounded-2xl border border-[#0F2444]/10 bg-white p-6 transition-colors hover:border-[#B8925A]/40">

@@ -56,7 +56,7 @@ export default async function ProcessingTimesPage({ params }: RouteArgs) {
     <div className="bg-[#F5F6F4]">
       <PageHero slot="page.resources.hero" eyebrow={t("processingPage.hero.eyebrow")} heading={t("processingPage.hero.heading")} subhead={t("processingPage.hero.subhead")} />
       <div className="pt-6"><Breadcrumbs items={breadcrumbs} /></div>
-      <section className="mx-auto max-w-350 px-6 py-14 sm:py-20">
+      <section className="mx-auto max-w-350 px-2.5 sm:px-6 py-14 sm:py-20">
         <div className="max-w-3xl">
           <h2 className="font-display text-2xl font-semibold text-[#161B22]">{t("processingPage.whatAffects.heading")}</h2>
           <ul className="mt-5 space-y-3 font-body text-sm leading-relaxed text-[#161B22]/75 sm:text-base">
@@ -93,7 +93,7 @@ export default async function ProcessingTimesPage({ params }: RouteArgs) {
           </div>
         </div>
       </section>
-      <div className="mx-auto max-w-350 px-6 pb-20">
+      <div className="mx-auto max-w-350 px-2.5 sm:px-6 pb-20">
         <CtaBand title={t("processingPage.cta.title")} body={t("processingPage.cta.body")} buttonLabel={t("processingPage.cta.button")} buttonHref="/contact" />
       </div>
     </div>

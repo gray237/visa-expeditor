@@ -30,7 +30,7 @@ export async function ComingSoonPage({
       <div className="pt-6">
         <Breadcrumbs items={breadcrumbs} />
       </div>
-      <section className="py-14 sm:py-20 max-w-350 mx-auto px-6">
+      <section className="py-14 sm:py-20 max-w-350 mx-auto px-2.5 sm:px-6">
         <div className="rounded-3xl border border-[#0F2444]/10 p-8 sm:p-12">
           <h2 className="font-display text-2xl font-semibold text-[#161B22] sm:text-3xl">
             {t("bodyHeading")}

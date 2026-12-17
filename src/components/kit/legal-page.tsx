@@ -37,14 +37,14 @@ export async function LegalPage({
       </div>
 
       {LEGAL_DRAFT_BANNER && (
-        <div className="mx-auto max-w-350 px-6 pt-6">
+        <div className="mx-auto max-w-350 px-2.5 sm:px-6 pt-6">
           <p className="rounded-xl border border-[#B8925A]/40 bg-[#B8925A]/10 px-4 py-3 font-body text-sm text-[#836539]">
             {t("draftBanner")}
           </p>
         </div>
       )}
 
-      <section className="py-14 sm:py-20 max-w-350 mx-auto px-6">
+      <section className="py-14 sm:py-20 max-w-350 mx-auto px-2.5 sm:px-6">
         <div className="space-y-10">
           {sections.map((section) => (
             <div key={section.heading}>

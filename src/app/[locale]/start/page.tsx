@@ -59,7 +59,7 @@ export default async function StartPage({
 
   return (
     <div className="bg-[#F5F6F4] py-12 sm:py-20 dark:bg-[#101115]">
-      <div className="mx-auto max-w-4xl px-6">
+      <div className="mx-auto max-w-4xl px-2.5 sm:px-6">
         <div className="max-w-2xl">
           <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#836539]">
             {t("eyebrow")}

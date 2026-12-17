@@ -6,7 +6,7 @@ import { Link } from "@/i18n/navigation";
 export default function LocaleNotFound() {
   const t = useTranslations("common");
   return (
-    <div className="mx-auto max-w-3xl px-6 py-24 text-center">
+    <div className="mx-auto max-w-3xl px-2.5 sm:px-6 py-24 text-center">
       <p className="font-mono text-sm font-semibold uppercase tracking-wider text-[#836539]">
         Visa Expeditor
       </p>

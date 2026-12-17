@@ -16,7 +16,7 @@ export type HubGridProps = {
 
 export function HubGrid({ heading, subhead, items }: HubGridProps) {
   return (
-    <section className="py-14 sm:py-20 max-w-350 mx-auto px-6">
+    <section className="py-14 sm:py-20 max-w-350 mx-auto px-2.5 sm:px-6">
       <div className="mb-12">
         {heading && <h2 className="font-display text-3xl font-semibold text-[#161B22] sm:text-4xl">{heading}</h2>}
         {subhead && <p className="mt-3 font-body text-sm text-[#161B22]/60 sm:text-base">{subhead}</p>}

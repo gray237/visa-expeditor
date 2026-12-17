@@ -35,7 +35,7 @@ export default async function ApplicationConfirmationPage({
 
   return (
     <div className="bg-[#F5F6F4] py-16 sm:py-24 dark:bg-[#101115]">
-      <div className="mx-auto max-w-2xl px-6">
+      <div className="mx-auto max-w-2xl px-2.5 sm:px-6">
         <div className="rounded-3xl border border-[#0F2444]/10 bg-white p-8 dark:border-white/10 dark:bg-[#1a1b20]">
           <h1 className="font-display text-3xl font-semibold text-[#161B22] dark:text-[#F5F6F4]">
             {t("confirmation.title")}

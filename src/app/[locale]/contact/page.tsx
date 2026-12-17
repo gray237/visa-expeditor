@@ -71,7 +71,7 @@ export default async function ContactPage({
 
   return (
     <div className="bg-[#F5F6F4] py-16 sm:py-24">
-      <div className="mx-auto max-w-5xl px-6">
+      <div className="mx-auto max-w-5xl px-2.5 sm:px-6">
         <div className="max-w-2xl">
           <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#B8925A]">
             {t("eyebrow")}

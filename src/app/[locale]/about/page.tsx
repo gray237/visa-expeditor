@@ -76,7 +76,7 @@ export default async function AboutPage({
         </div>
       </ArticleLayout>
 
-      <section className="mx-auto max-w-350 px-6 py-14 sm:py-20">
+      <section className="mx-auto max-w-350 px-2.5 sm:px-6 py-14 sm:py-20">
         <p className="font-mono text-[11px] uppercase tracking-wider text-[#B8925A]">{t("team.eyebrow")}</p>
         <h2 className="mt-2 font-display text-2xl font-semibold text-[#161B22] sm:text-3xl">{t("team.heading")}</h2>
         <p className="mt-3 max-w-2xl font-body text-sm text-[#161B22]/70 sm:text-base">{t("team.subhead")}</p>
@@ -94,7 +94,7 @@ export default async function AboutPage({
         </div>
       </section>
 
-      <section className="mx-auto max-w-350 px-6 pb-14 sm:pb-20">
+      <section className="mx-auto max-w-350 px-2.5 sm:px-6 pb-14 sm:pb-20">
         <p className="font-mono text-[11px] uppercase tracking-wider text-[#B8925A]">{t("pricing.eyebrow")}</p>
         <h2 className="mt-2 font-display text-2xl font-semibold text-[#161B22] sm:text-3xl">{t("pricing.heading")}</h2>
         <p className="mt-3 max-w-2xl font-body text-sm text-[#161B22]/70 sm:text-base">{t("pricing.subhead")}</p>
@@ -110,7 +110,7 @@ export default async function AboutPage({
         <p className="mt-6 font-body text-sm text-[#161B22]/60">{t("pricing.note")}</p>
       </section>
 
-      <div className="mx-auto max-w-350 px-6 pb-20">
+      <div className="mx-auto max-w-350 px-2.5 sm:px-6 pb-20">
         <CtaBand
           title={t("cta.title")}
           body={t("cta.body")}

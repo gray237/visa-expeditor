@@ -7,7 +7,7 @@ export type StepListProps = {
 
 export function StepList({ heading, steps }: StepListProps) {
   return (
-    <section className="py-14 sm:py-20 max-w-350 mx-auto px-6">
+    <section className="py-14 sm:py-20 max-w-350 mx-auto px-2.5 sm:px-6">
       {heading && <h2 className="mb-10 font-display text-3xl font-semibold text-[#161B22] sm:text-4xl">{heading}</h2>}
       <ol className="space-y-6">
         {steps.map((step) => (

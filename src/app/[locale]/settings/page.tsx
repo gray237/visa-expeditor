@@ -41,7 +41,7 @@ export default async function SettingsPage({
   if (!isAuthConfigured) {
     return (
       <div className="bg-[#F5F6F4] py-16 sm:py-24">
-        <div className="mx-auto max-w-2xl px-6">
+        <div className="mx-auto max-w-2xl px-2.5 sm:px-6">
           <div className="rounded-3xl border border-[#B8925A]/30 bg-white p-8">
             <h1 className="font-display text-2xl font-semibold text-[#161B22]">
               {t("settingsTitle")}
@@ -73,7 +73,7 @@ export default async function SettingsPage({
 
   return (
     <div className="bg-[#F5F6F4] py-12 sm:py-20">
-      <div className="mx-auto max-w-3xl px-6">
+      <div className="mx-auto max-w-3xl px-2.5 sm:px-6">
         <div className="mb-8">
           <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#B8925A]">
             {t("settingsEyebrow")}

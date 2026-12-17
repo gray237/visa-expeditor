@@ -97,7 +97,7 @@ export function Hero() {
         </svg>
       </div>
 
-      <div className="relative mx-auto max-w-350 px-6">
+      <div className="relative mx-auto max-w-350 px-2.5 sm:px-6">
         <div className="max-w-2xl">
           <div className="inline-flex items-center gap-3 rounded-full border border-white/20 bg-white/10 py-1.5 pl-1.5 pr-4 backdrop-blur-md">
             <div className="flex -space-x-2">

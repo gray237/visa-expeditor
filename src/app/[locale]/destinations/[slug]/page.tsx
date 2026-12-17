@@ -149,7 +149,7 @@ export default async function DestinationDetailPage({
             <Flag />
           </span>
         )}
-        <div className="relative z-10 mx-auto w-full max-w-6xl px-6">
+        <div className="relative z-10 mx-auto w-full max-w-6xl px-2.5 sm:px-6">
           <div className="flex flex-wrap items-center gap-3">
             {Flag && (
               <span className="h-6 w-9 overflow-hidden rounded-[3px] ring-1 ring-white/40">
@@ -184,7 +184,7 @@ export default async function DestinationDetailPage({
         </div>
       </section>
 
-      <div className="mx-auto mt-10 max-w-6xl space-y-12 px-6">
+      <div className="mx-auto mt-10 max-w-6xl space-y-12 px-2.5 sm:px-6">
         <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <div className="rounded-2xl border border-[#0F2444]/10 bg-white p-5 shadow-sm">
             <p className="font-mono text-xs uppercase tracking-wider text-[#161B22]/55">

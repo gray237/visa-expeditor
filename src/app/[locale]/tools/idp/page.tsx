@@ -58,7 +58,7 @@ export default async function IdpPage({ params }: RouteArgs) {
         <Breadcrumbs items={breadcrumbs} />
       </div>
 
-      <article className="mx-auto max-w-3xl px-6 pb-20 pt-8 sm:pt-10">
+      <article className="mx-auto max-w-3xl px-2.5 sm:px-6 pb-20 pt-8 sm:pt-10">
         <div className="space-y-4 font-body text-sm leading-relaxed text-[#161B22]/75 sm:text-base">
           <p>{t("idp.body.p1")}</p>
           <p>{t("idp.body.p2")}</p>

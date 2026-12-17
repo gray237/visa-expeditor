@@ -49,7 +49,7 @@ export async function HubPage({
         items={gridItems}
       />
       <FaqSection heading={t("faqs.heading")} faqs={faqs} />
-      <div className="mx-auto max-w-350 px-6 pb-20">
+      <div className="mx-auto max-w-350 px-2.5 sm:px-6 pb-20">
         <CtaBand
           title={t("cta.title")}
           body={t("cta.body")}

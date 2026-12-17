@@ -27,7 +27,7 @@ export function SiteFooter() {
 
   return (
     <footer className="border-t border-[#0F2444]/10 bg-[#F5F6F4] print:hidden">
-      <div className="mx-auto max-w-350 px-6 py-16">
+      <div className="mx-auto max-w-350 px-2.5 sm:px-6 py-16">
         <div className="grid grid-cols-2 gap-10 md:grid-cols-5">
           <div className="col-span-2">
             <span className="font-display text-xl font-semibold text-[#0F2444]">

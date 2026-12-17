@@ -86,10 +86,10 @@ export async function ServiceDetailPage({
       </div>
 
       {beforeContent && (
-        <div className="mx-auto max-w-350 px-6 pt-8 sm:pt-10">{beforeContent}</div>
+        <div className="mx-auto max-w-350 px-2.5 sm:px-6 pt-8 sm:pt-10">{beforeContent}</div>
       )}
 
-      <section className="py-14 sm:py-20 max-w-350 mx-auto px-6">
+      <section className="py-14 sm:py-20 max-w-350 mx-auto px-2.5 sm:px-6">
         <h2 className="font-display text-3xl font-semibold text-[#161B22] sm:text-4xl">
           {t(`${base}.overview.heading`)}
         </h2>
@@ -99,7 +99,7 @@ export async function ServiceDetailPage({
         </div>
       </section>
 
-      <section className="py-14 sm:py-20 max-w-350 mx-auto px-6 border-t border-[#0F2444]/10">
+      <section className="py-14 sm:py-20 max-w-350 mx-auto px-2.5 sm:px-6 border-t border-[#0F2444]/10">
         <h2 className="font-display text-3xl font-semibold text-[#161B22] sm:text-4xl">
           {t(`${base}.whoFor.heading`)}
         </h2>
@@ -117,7 +117,7 @@ export async function ServiceDetailPage({
       <RequirementList heading={t(`${base}.requirements.heading`)} items={requirements} />
       <FaqSection heading={t(`${base}.faqs.heading`)} faqs={faqs} />
 
-      <div className="mx-auto max-w-350 px-6 pb-20">
+      <div className="mx-auto max-w-350 px-2.5 sm:px-6 pb-20">
         <CtaBand
           title={t(`${base}.cta.title`)}
           body={t(`${base}.cta.body`)}

@@ -13,7 +13,7 @@ export function HowItWorks() {
 
   return (
     <section className="py-10 sm:py-18">
-      <div className="mx-auto max-w-350 px-6">
+      <div className="mx-auto max-w-350 px-2.5 sm:px-6">
         <div className="max-w-xl">
           <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#836539]">
             {t("eyebrow")}

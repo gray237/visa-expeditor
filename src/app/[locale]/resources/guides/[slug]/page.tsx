@@ -53,7 +53,7 @@ export default async function GuideDetailPage({ params }: RouteArgs) {
         </ul>
         <p><strong>{t("guidesPage.disclaimerLabel")}</strong> {t("guidesPage.disclaimer")}</p>
       </ArticleLayout>
-      <div className="mx-auto max-w-350 px-6 pb-20">
+      <div className="mx-auto max-w-350 px-2.5 sm:px-6 pb-20">
         <CtaBand title={t("guidesPage.cta.title")} body={t("guidesPage.cta.body")} buttonLabel={t("guidesPage.cta.button")} buttonHref="/contact" />
       </div>
     </div>

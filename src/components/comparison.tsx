@@ -9,7 +9,7 @@ export function Comparison() {
 
   return (
     <section className="py-10 sm:py-18">
-      <div className="mx-auto max-w-350 px-6">
+      <div className="mx-auto max-w-350 px-2.5 sm:px-6">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="font-display text-3xl font-semibold text-[#161B22] sm:text-4xl dark:text-[#F5F6F4]">
             {t("heading")}

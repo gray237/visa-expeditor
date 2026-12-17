@@ -27,7 +27,7 @@ export function PageHero({ slot, heading, subhead, eyebrow }: PageHeroProps) {
         aria-hidden="true"
         className="absolute inset-0 bg-gradient-to-t from-[#0F2444] via-[#0F2444]/80 to-[#0F2444]/45"
       />
-      <div className="relative z-10 mx-auto w-full max-w-350 px-6">
+      <div className="relative z-10 mx-auto w-full max-w-350 px-2.5 sm:px-6">
         <div className="max-w-2xl">
           {eyebrow && (
             <p className="font-mono text-[11px] uppercase tracking-wider text-[#B8925A]">

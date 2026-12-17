@@ -7,7 +7,7 @@ export const STATUS_META = {
   visaFree: { label: "Visa-free", color: "var(--status-ok)", bg: "rgba(0,112,60,0.10)" },
   electronic: { label: "eVisa / ETA", color: "var(--status-info)", bg: "rgba(21,93,156,0.10)" },
   voa: { label: "Visa on arrival", color: "var(--status-warn)", bg: "var(--status-warn-bg)" },
-  embassy: { label: "Embassy visa", color: "#b8892e", bg: "var(--status-warn-bg)" },
+  embassy: { label: "Embassy visa", color: "var(--status-warn)", bg: "var(--status-warn-bg)" },
 } as const;
 
 export type StatusKey = keyof typeof STATUS_META;

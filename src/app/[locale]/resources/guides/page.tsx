@@ -36,7 +36,7 @@ export default async function GuidesPage({ params }: RouteArgs) {
     <div className="bg-[#F5F6F4]">
       <PageHero slot="page.resources.hero" eyebrow={t("guidesPage.hero.eyebrow")} heading={t("guidesPage.hero.heading")} subhead={t("guidesPage.hero.subhead")} />
       <div className="pt-6"><Breadcrumbs items={breadcrumbs} /></div>
-      <section className="mx-auto max-w-350 px-6 py-14 sm:py-20">
+      <section className="mx-auto max-w-350 px-2.5 sm:px-6 py-14 sm:py-20">
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {GUIDE_SLUGS.map((slug) => (
             <Link key={slug} href={`/resources/guides/${slug}`} className="group rounded-2xl border border-[#0F2444]/10 bg-white p-6 transition-colors hover:border-[#B8925A]/40">
@@ -48,7 +48,7 @@ export default async function GuidesPage({ params }: RouteArgs) {
           ))}
         </div>
       </section>
-      <div className="mx-auto max-w-350 px-6 pb-20">
+      <div className="mx-auto max-w-350 px-2.5 sm:px-6 pb-20">
         <CtaBand title={t("guidesPage.cta.title")} body={t("guidesPage.cta.body")} buttonLabel={t("guidesPage.cta.button")} buttonHref="/contact" />
       </div>
     </div>

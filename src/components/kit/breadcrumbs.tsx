@@ -12,7 +12,7 @@ export async function Breadcrumbs({ items }: BreadcrumbsProps) {
   const locale = await getLocale();
   const t = await getTranslations({ locale, namespace: "common" });
   return (
-    <nav className="mb-6 max-w-350 mx-auto px-6" aria-label={t("breadcrumbLabel")}>
+    <nav className="mb-6 max-w-350 mx-auto px-2.5 sm:px-6" aria-label={t("breadcrumbLabel")}>
       <ol className="flex flex-wrap gap-2 font-mono text-[11px] uppercase tracking-wider text-[#161B22]/40 sm:text-sm">
         {items.map((item, index) => {
           const isLast = index === items.length - 1;

@@ -44,7 +44,7 @@ export default async function SignInPage({
 
   return (
     <div className="bg-[#F5F6F4] py-16 sm:py-24">
-      <div className="mx-auto max-w-md px-6">
+      <div className="mx-auto max-w-md px-2.5 sm:px-6">
         <AuthCard
           eyebrow={t("signInEyebrow")}
           title={t("signInTitle")}
