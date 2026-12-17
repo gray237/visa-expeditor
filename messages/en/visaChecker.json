@@ -82,7 +82,10 @@
     "heading": "Before you travel",
     "passport": "Check your passport's validity against official requirements.",
     "purpose": "Confirm the purpose of travel matches the application category.",
-    "officialSource": "Review the latest instructions on the destination government's website."
+    "officialSource": "Review the latest instructions on the destination government's website.",
+    "entryRules": "Check entry rules (transit, onward ticket, funds) on the official source.",
+    "processingTime": "Confirm processing time and apply early enough for your travel date.",
+    "documents": "Prepare required documents (photo, insurance, bookings) before you apply."
   },
   "travelGuideHeading": "Travel guide for {passport} passport holders",
   "startApplication": "Ask about assistance",

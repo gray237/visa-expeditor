@@ -289,26 +289,28 @@ export function PassportSelector({
         className={
           variant === "pill"
             ? "flex h-9 w-9 items-center justify-center rounded-full px-0 text-sm transition-colors hover:bg-[#0F2444]/5 sm:w-auto sm:justify-start sm:gap-1.5 sm:px-2.5"
-            : "flex w-full items-center gap-3 rounded-2xl px-4 py-3 text-left transition-colors hover:bg-[#0F2444]/5"
+            : "flex w-full items-center justify-between gap-3 rounded-2xl px-4 py-3 text-left transition-colors hover:bg-[#0F2444]/5"
         }
       >
-        <FlagChip code={selected.code} />
-        {variant === "pill" ? (
-          <span className="hidden font-body font-medium text-[#161B22] sm:inline">
-            {abbreviated ? selected.code : selected.name}
-          </span>
-        ) : (
-          <span className="flex flex-col">
-            <span className="font-mono text-[11px] uppercase tracking-wider text-[#161B22]/70">
-              {abbreviated ? t("passport") : t("myPassport")}
-            </span>
-            <span className="font-body text-sm font-semibold text-[#161B22]">
+        <span className="flex min-w-0 items-center gap-3">
+          <FlagChip code={selected.code} />
+          {variant === "pill" ? (
+            <span className="hidden font-body font-medium text-[#161B22] sm:inline">
               {abbreviated ? selected.code : selected.name}
             </span>
-          </span>
-        )}
+          ) : (
+            <span className="flex min-w-0 flex-col">
+              <span className="font-mono text-[11px] uppercase tracking-wider text-[#161B22]/70">
+                {abbreviated ? t("passport") : t("myPassport")}
+              </span>
+              <span className="truncate font-body text-sm font-semibold text-[#161B22]">
+                {abbreviated ? selected.code : selected.name}
+              </span>
+            </span>
+          )}
+        </span>
         {!(variant === "pill" && abbreviated) && (
-          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" className="shrink-0 text-[#161B22]/70">
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" className="ml-2 shrink-0 text-[#161B22]/70">
             <path
               d="M2.5 4.5L6 8L9.5 4.5"
               stroke="currentColor"

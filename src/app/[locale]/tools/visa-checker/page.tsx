@@ -23,7 +23,7 @@ import {
   visaRecordsForPassport,
 } from "@/data/visa/full";
 import type { VisaStatus } from "@/data/visa/schema.mjs";
-import { cloudinaryDestinationUrl } from "@/lib/cloudinary-images";
+import { cloudinaryDestinationUrl, attractionImageSrc } from "@/lib/cloudinary-images";
 import aggregate from "@/data/visa/destinations.aggregate.json";
 import { routing } from "@/i18n/routing";
 import { buildMetadata } from "@/lib/seo";
@@ -333,7 +333,7 @@ export default async function VisaCheckerPage({
                 return (
                   <div
                     key={key}
-                    className="reveal-card relative flex flex-col overflow-hidden rounded-2xl border border-[#0F2444]/10 bg-white p-5 shadow-sm transition-shadow hover:shadow-md dark:border-white/10 dark:bg-[#1a1b20]"
+                    className="reveal-card relative flex min-h-36 flex-col justify-center overflow-hidden rounded-2xl border border-[#0F2444]/10 bg-white p-5 shadow-sm transition-shadow hover:shadow-md dark:border-white/10 dark:bg-[#1a1b20] sm:min-h-40"
                     style={{ animationDelay: `${index * 90}ms` }}
                   >
                     {bg && (
@@ -394,12 +394,19 @@ export default async function VisaCheckerPage({
 
           {guide ? (
             <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {guide.attractions.map((attraction, index) => (
+              {guide.attractions.map((attraction, index) => {
+                const slug = attractionImageSrc(`${knownDestinationCode?.toLowerCase()}-${index + 1}-${attraction.name.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "")}`);
+                return (
                 <article
                   key={index}
-                  className="flex flex-col justify-between rounded-2xl border border-[#0F2444]/10 bg-white p-5 shadow-sm transition-shadow hover:shadow-md dark:border-white/10 dark:bg-[#1a1b20]"
+                  className="overflow-hidden rounded-2xl border border-[#0F2444]/10 bg-white shadow-sm transition-shadow hover:shadow-md dark:border-white/10 dark:bg-[#1a1b20]"
                 >
-                  <div>
+                  {slug && (
+                    <div className="relative h-44 w-full bg-[#0F2444]/5">
+                      <Image src={slug} alt={attraction.name} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="object-cover" />
+                    </div>
+                  )}
+                  <div className="p-5">
                     <div className="flex items-center gap-2 text-[#8A6D3F]">
                       <MapPin className="h-4 w-4 shrink-0" />
                       <h3 className="font-display text-base font-semibold text-[#161B22] dark:text-[#F5F6F4]">
@@ -411,7 +418,7 @@ export default async function VisaCheckerPage({
                     </p>
                   </div>
                 </article>
-              ))}
+              );})}
             </div>
           ) : (
             <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -424,18 +431,19 @@ export default async function VisaCheckerPage({
                   }[];
                   const topItem = items?.[0];
                   if (!topItem) return null;
-                  const cardImg = cloudinaryDestinationUrl(dest.countryCode);
+                  const slug = `${dest.countryCode.toLowerCase()}-1-${topItem.name.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "")}`;
+                  const attractionImg = attractionImageSrc(slug);
+                  const cardImg = attractionImg ?? cloudinaryDestinationUrl(dest.countryCode);
                   return (
                     <Link
                       key={dest.key}
                       href={`/destinations/${dest.countryCode.toLowerCase()}`}
-                      className="group relative flex min-h-48 flex-col justify-end overflow-hidden rounded-2xl bg-[#0F2444] p-5 shadow-sm transition-transform duration-300 hover:-translate-y-0.5"
+                      className="group relative flex min-h-56 flex-col justify-end overflow-hidden rounded-2xl bg-[#0F2444] p-5 shadow-sm transition-transform duration-300 hover:-translate-y-0.5"
                     >
                       {cardImg && (
                         <Image
                           src={cardImg}
-                          alt=""
-                          aria-hidden="true"
+                          alt={topItem.name}
                           fill
                           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                           className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -443,7 +451,7 @@ export default async function VisaCheckerPage({
                       )}
                       <div
                         aria-hidden="true"
-                        className="absolute inset-0 bg-gradient-to-t from-[#0F2444]/95 via-[#0F2444]/75 to-[#0F2444]/30"
+                        className="absolute inset-0 bg-gradient-to-t from-[#0F2444]/95 via-[#0F2444]/72 to-[#0F2444]/25"
                       />
                       <div className="relative z-10">
                         <p className="font-mono text-[11px] uppercase tracking-wider text-[#E2C58F]">

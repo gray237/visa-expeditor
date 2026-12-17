@@ -82,7 +82,10 @@
     "heading": "Avant votre voyage",
     "passport": "Vérifiez la validité de votre passeport selon les exigences officielles.",
     "purpose": "Vérifiez que le motif du voyage correspond à la catégorie de demande.",
-    "officialSource": "Consultez les dernières instructions sur le site du gouvernement de destination."
+    "officialSource": "Consultez les dernières instructions sur le site du gouvernement de destination.",
+    "entryRules": "Vérifiez les règles d’entrée (transit, billet de continuation, fonds) sur la source officielle.",
+    "processingTime": "Confirmez le délai de traitement et déposez la demande suffisamment tôt.",
+    "documents": "Préparez les documents requis (photo, assurance, réservations) avant de postuler."
   },
   "travelGuideHeading": "Guide de voyage pour les titulaires d’un passeport {passport}",
   "startApplication": "Demander de l’aide",

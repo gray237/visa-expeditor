@@ -82,7 +82,10 @@
     "heading": "Antes de viajar",
     "passport": "Comprueba la validez de tu pasaporte según los requisitos oficiales.",
     "purpose": "Confirma que el motivo del viaje coincida con la categoría de solicitud.",
-    "officialSource": "Consulta las instrucciones más recientes en el sitio web del gobierno de destino."
+    "officialSource": "Consulta las instrucciones más recientes en el sitio web del gobierno de destino.",
+    "entryRules": "Comprueba las normas de entrada (tránsito, billete de salida, fondos) en la fuente oficial.",
+    "processingTime": "Confirma el tiempo de tramitación y solicita con suficiente antelación.",
+    "documents": "Prepara los documentos requeridos (foto, seguro, reservas) antes de solicitar."
   },
   "travelGuideHeading": "Guía de viaje para titulares de pasaporte de {passport}",
   "startApplication": "Consultar asistencia",

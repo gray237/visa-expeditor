@@ -250,7 +250,7 @@ export async function VisaResult({
               {t("checklist.heading")}
             </h3>
             <ul className="mt-4 space-y-3">
-              {(["passport", "purpose", "officialSource"] as const).map((key) => (
+              {(["passport", "purpose", "officialSource", "entryRules", "processingTime", "documents"] as const).map((key) => (
                 <li key={key} className="flex gap-3">
                   <CheckCircle2
                     className="mt-0.5 h-4 w-4 shrink-0 text-[#8A6D3F]"

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import { useTranslations } from "next-intl";
 import { ArrowRight } from "lucide-react";
 import { useRouter } from "@/i18n/navigation";
@@ -22,6 +22,10 @@ export function VisaCheckerSearch({
   const [passportCode, setPassportCode] = useState(initialPassport);
   const [destinationCode, setDestinationCode] = useState(initialDestination);
   const [purpose, setPurpose] = useState(initialPurpose);
+
+  useEffect(() => { setPassportCode(initialPassport); }, [initialPassport]);
+  useEffect(() => { setDestinationCode(initialDestination); }, [initialDestination]);
+  useEffect(() => { setPurpose(initialPurpose); }, [initialPurpose]);
 
   function handleSubmit(event: FormEvent) {
     event.preventDefault();

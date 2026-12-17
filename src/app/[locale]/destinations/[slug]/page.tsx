@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import fs from "node:fs";
+import path from "node:path";
 import { notFound } from "next/navigation";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -8,7 +10,7 @@ import { ArrowRight, Globe2, MapPin, ShieldCheck } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { buildMetadata } from "@/lib/seo";
-import { cloudinaryDestinationUrl } from "@/lib/cloudinary-images";
+import { cloudinaryDestinationUrl, attractionImageSrc } from "@/lib/cloudinary-images";
 import { DESTINATIONS } from "@/lib/destinations";
 import { DESTINATIONS_WITH_GUIDES } from "@/lib/destination-guides";
 import aggregate from "@/data/visa/destinations.aggregate.json";
@@ -96,6 +98,28 @@ export default async function DestinationDetailPage({
     hasGuide && featured
       ? (tg.raw(`${featured.key}.attractions`) as { name: string; description: string }[])
       : [];
+
+  // Fallback: show downloaded attraction images even when no curated text guide exists.
+  let galleryImages: { src: string; alt: string }[] = [];
+  if (guideAttractions.length === 0) {
+    try {
+      const dir = path.join(process.cwd(), "public/images/final/attractions");
+      const prefix = `${code.toLowerCase()}-`;
+      const files = fs.existsSync(dir)
+        ? fs.readdirSync(dir).filter((f) => f.startsWith(prefix) && f.endsWith(".jpg")).sort()
+        : [];
+      galleryImages = files.slice(0, 5).map((f) => {
+        const name = f
+          .replace(/\.jpg$/i, "")
+          .replace(new RegExp(`^${prefix}\\d+-`), "")
+          .replace(/-/g, " ")
+          .replace(/\b\w/g, (m) => m.toUpperCase());
+        return { src: `/images/final/attractions/${f}`, alt: name || data.name };
+      });
+    } catch {
+      galleryImages = [];
+    }
+  }
 
   const related = Object.entries(aggregate)
     .filter(([otherCode, entry]) => otherCode !== code && entry.region === data.region)
@@ -224,28 +248,45 @@ export default async function DestinationDetailPage({
           ))}
         </section>
 
-        {hasGuide && featured && guideAttractions.length > 0 && (
+        {(guideAttractions.length > 0 || galleryImages.length > 0) && (
           <section>
             <h2 className="font-display text-2xl font-semibold text-[#161B22]">
-              {tg(`${featured.key}.attractionsHeading`)}
+              {hasGuide && featured ? tg(`${featured.key}.attractionsHeading`) : `Top sights in ${data.name}`}
             </h2>
             <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {guideAttractions.map((attraction, index) => (
-                <article
-                  key={index}
-                  className="rounded-2xl border border-[#0F2444]/10 bg-white p-5 shadow-sm"
-                >
-                  <div className="flex items-center gap-2 text-[#8A6D3F]">
-                    <MapPin className="h-4 w-4 shrink-0" />
-                    <h3 className="font-display text-base font-semibold text-[#161B22]">
-                      {attraction.name}
-                    </h3>
-                  </div>
-                  <p className="mt-2 text-sm leading-relaxed text-[#161B22]/75">
-                    {attraction.description}
-                  </p>
-                </article>
-              ))}
+              {guideAttractions.length > 0
+                ? guideAttractions.map((attraction, index) => {
+                    const img = attractionImageSrc(`${code.toLowerCase()}-${index + 1}-${attraction.name.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "")}`);
+                    return (
+                      <article key={index} className="overflow-hidden rounded-2xl border border-[#0F2444]/10 bg-white shadow-sm">
+                        {img && (
+                          <div className="relative h-44 w-full bg-[#0F2444]/5">
+                            <Image src={img} alt={attraction.name} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="object-cover" />
+                          </div>
+                        )}
+                        <div className="p-5">
+                          <div className="flex items-center gap-2 text-[#8A6D3F]">
+                            <MapPin className="h-4 w-4 shrink-0" />
+                            <h3 className="font-display text-base font-semibold text-[#161B22]">{attraction.name}</h3>
+                          </div>
+                          <p className="mt-2 text-sm leading-relaxed text-[#161B22]/75">{attraction.description}</p>
+                        </div>
+                      </article>
+                    );
+                  })
+                : galleryImages.map((img, index) => (
+                    <article key={index} className="overflow-hidden rounded-2xl border border-[#0F2444]/10 bg-white shadow-sm">
+                      <div className="relative h-52 w-full bg-[#0F2444]/5">
+                        <Image src={img.src} alt={img.alt} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="object-cover" />
+                      </div>
+                      <div className="p-4">
+                        <div className="flex items-center gap-2 text-[#8A6D3F]">
+                          <MapPin className="h-4 w-4 shrink-0" />
+                          <h3 className="font-display text-base font-semibold text-[#161B22]">{img.alt}</h3>
+                        </div>
+                      </div>
+                    </article>
+                  ))}
             </div>
           </section>
         )}
