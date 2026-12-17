@@ -24,6 +24,7 @@ export type ImageSlot =
   | "page.about.hero"
   | "page.contact.hero"
   | "page.insights.hero"
+  | "page.destinations.hero"
   | `destination.${string}.card`
   | `destination.${string}.hero`
   | `immigration.${string}`
@@ -58,6 +59,7 @@ function pageHeroSlots(): ImageSlotDef[] {
     "about",
     "contact",
     "insights",
+    "destinations",
   ].map((route) => ({
     id: `page.${route}.hero` as ImageSlot,
     width: 2400,

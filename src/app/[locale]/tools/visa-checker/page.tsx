@@ -133,7 +133,7 @@ function ListFlagWatermark({ code }: { code: string }) {
   return (
     <span
       aria-hidden="true"
-      className="pointer-events-none absolute -bottom-3 -right-3 z-[1] h-24 w-32 rotate-[-12deg] opacity-[0.18] [&>svg]:h-full [&>svg]:w-full [&>svg]:object-cover"
+      className="pointer-events-none absolute -bottom-3 -right-3 z-[1] h-24 w-32 rotate-[-12deg] opacity-[0.10] dark:opacity-[0.14] [&>svg]:h-full [&>svg]:w-full [&>svg]:object-cover"
     >
       <Flag />
     </span>
@@ -502,9 +502,6 @@ export default async function VisaCheckerPage({
                   <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                     {group.records.map((item, index) => {
                       const info = aggregate[item.destination as keyof typeof aggregate];
-                      const cardImg =
-                        cloudinaryDestinationUrl(item.destination) ??
-                        "/images/placeholders/destination-country.svg";
                       const regionLabel = formatRegion(info?.region);
                       const electronicTotal = (info?.electronic ?? 0) + (info?.voa ?? 0);
 
@@ -516,40 +513,27 @@ export default async function VisaCheckerPage({
                         >
                           <Link
                             href={`/tools/visa-checker?passport=${passport}&to=${item.destination}&purpose=${item.purpose}`}
-                            className="group relative flex h-full min-h-40 flex-col justify-between overflow-hidden rounded-2xl border border-[#0F2444]/15 bg-[#0F2444] p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#B8925A]/70 hover:shadow-md"
+                            className="group relative flex h-full min-h-40 flex-col justify-between overflow-hidden rounded-2xl border border-[#0F2444]/10 bg-white p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#B8925A]/60 hover:shadow-md dark:border-white/10 dark:bg-[#1a1b20]"
                           >
-                            <Image
-                              src={cardImg}
-                              alt=""
-                              aria-hidden="true"
-                              fill
-                              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                              unoptimized={!cloudinaryDestinationUrl(item.destination)}
-                              className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                            />
-                            <div
-                              aria-hidden="true"
-                              className="absolute inset-0 bg-gradient-to-t from-[#0F2444]/95 via-[#0F2444]/82 to-[#0F2444]/55"
-                            />
                             <ListFlagWatermark code={item.destination} />
                             <div className="relative z-10">
                               <div className="flex items-start justify-between gap-2">
                                 <div>
                                   {regionLabel && (
-                                    <p className="font-mono text-[10px] uppercase tracking-wider text-[#E2C58F]">
+                                    <p className="font-mono text-[10px] uppercase tracking-wider text-[#8A6D3F]">
                                       {regionLabel}
                                     </p>
                                   )}
-                                  <span className="font-display text-base font-semibold text-white">
+                                  <span className="font-display text-base font-semibold text-[#161B22] dark:text-[#F5F6F4]">
                                     {fullCountryName(item.destination, locale)}
                                   </span>
                                 </div>
-                                <span className="shrink-0 rounded-full bg-white/15 px-2.5 py-1 text-xs font-medium text-white backdrop-blur-sm">
+                                <span className="shrink-0 rounded-full bg-[#0F2444]/6 px-2.5 py-1 text-xs font-medium text-[#0F2444] dark:bg-white/10 dark:text-[#F5F6F4]">
                                   {t(`statuses.${item.status}`)}
                                 </span>
                               </div>
                               {info && (
-                                <p className="mt-2 text-xs text-white/80">
+                                <p className="mt-2 text-xs text-[#161B22]/70 dark:text-[#F5F6F4]/70">
                                   {t("globalAccessSummary", {
                                     visaFree: info.visaFree,
                                     electronic: electronicTotal,
@@ -557,17 +541,17 @@ export default async function VisaCheckerPage({
                                 </p>
                               )}
                               {item.maxStayDays !== null && (
-                                <p className="mt-1 text-xs text-white/75">
+                                <p className="mt-1 text-xs text-[#161B22]/65 dark:text-[#F5F6F4]/65">
                                   {t("maximumStay", { days: item.maxStayDays })}
                                 </p>
                               )}
                               {item.visaTypeName && (
-                                <p className="mt-1 line-clamp-1 text-xs text-white/70">
+                                <p className="mt-1 line-clamp-1 text-xs text-[#161B22]/60 dark:text-[#F5F6F4]/60">
                                   {item.visaTypeName}
                                 </p>
                               )}
                             </div>
-                            <span className="relative z-10 mt-3 inline-block w-fit rounded-full bg-[#B8925A]/25 px-2.5 py-1 text-[11px] font-semibold text-[#F5E6C8]">
+                            <span className="relative z-10 mt-3 inline-block w-fit rounded-full bg-[#B8925A]/10 px-2.5 py-1 text-[11px] font-semibold text-[#72572F] dark:text-[#E2C58F]">
                               {confidenceBadge(item, t)}
                             </span>
                           </Link>

@@ -8,6 +8,7 @@ import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { buildMetadata } from "@/lib/seo";
 import { cloudinaryDestinationUrl } from "@/lib/cloudinary-images";
+import { PageHero } from "@/components/kit/page-hero";
 import aggregate from "@/data/visa/destinations.aggregate.json";
 
 export const dynamic = "force-dynamic";
@@ -54,18 +55,16 @@ export default async function DestinationsPage({
   );
 
   return (
-    <section className="py-16 sm:py-24">
-      <div className="mx-auto max-w-6xl px-6">
-        <div className="mb-10">
-          <h1 className="font-display text-3xl font-semibold text-[#161B22] sm:text-4xl">
-            {t("destinationsTitle", { fallback: "Destinations" })}
-          </h1>
-          <p className="mt-2 font-body text-sm text-[#161B22]/65 sm:text-base">
-            {t("destinationsSubtitle", {
-              fallback: "Visa and entry requirements for every country.",
-            })}
-          </p>
-        </div>
+    <>
+      <PageHero
+        slot="page.destinations.hero"
+        heading={t("destinationsTitle", { fallback: "Destinations" })}
+        subhead={t("destinationsSubtitle", {
+          fallback: "Visa and entry requirements for every country.",
+        })}
+      />
+      <section className="py-16 sm:py-24">
+        <div className="mx-auto max-w-6xl px-6">
 
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {entries.map(([code, destination]) => {
@@ -130,7 +129,8 @@ export default async function DestinationsPage({
             );
           })}
         </div>
-      </div>
-    </section>
+        </div>
+      </section>
+    </>
   );
 }

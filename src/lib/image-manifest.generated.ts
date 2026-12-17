@@ -54,6 +54,7 @@ export const IMAGE_MANIFEST: Record<string, string> = {
   "page.insights.hero": "/images/final/page.insights.hero.jpg",
   "page.passports.hero": "/images/final/page.passports.hero.jpg",
   "page.resources.hero": "/images/final/page.resources.hero.jpg",
+  "page.destinations.hero": "/images/final/page.destinations.hero.jpg",
   "page.tools.hero": "/images/final/page.tools.hero.jpg",
   "page.visas.hero": "/images/final/page.visas.hero.jpg",
   "team.avatar.1": "/images/final/team.avatar.1.jpg",
