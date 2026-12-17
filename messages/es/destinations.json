@@ -5,7 +5,7 @@
   "validLabel": "Vigencia",
   "processingLabel": "Trámite",
   "validDays": "{days} días",
-  "checkRequirements": "Ver requisitos",
+  "checkRequirements": "Consultar",
   "type": {
     "visaFree": "Sin Visa",
     "etaRequired": "ETA Requerida"

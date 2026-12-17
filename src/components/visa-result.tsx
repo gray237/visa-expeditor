@@ -20,7 +20,7 @@ const STATUS_COLORS = {
 function ResultFlag({ code }: { code: string }) {
   const Flag = Flags[code as keyof typeof Flags];
   return (
-    <span className="relative inline-block h-8 w-12 shrink-0 overflow-hidden rounded-lg ring-1 ring-[#0F2444]/10 [&>svg]:absolute! [&>svg]:inset-0! [&>svg]:h-full! [&>svg]:w-full! [&>svg]:object-cover dark:ring-white/15">
+    <span className="relative inline-block h-10 w-14 shrink-0 overflow-hidden rounded-lg ring-1 ring-[#0F2444]/10 [&>svg]:absolute! [&>svg]:inset-0! [&>svg]:h-full! [&>svg]:w-full! [&>svg]:object-cover sm:h-11 sm:w-16 dark:ring-white/15">
       {Flag ? <Flag title={code} /> : null}
     </span>
   );

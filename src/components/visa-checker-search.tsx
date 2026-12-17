@@ -53,21 +53,26 @@ export function VisaCheckerSearch({
         <DestinationSelector value={destinationCode} onChange={setDestinationCode} />
       </div>
 
-      <label className="flex min-w-36 flex-col gap-1 px-2 py-1.5">
+      <label className="flex min-w-44 flex-1 flex-col gap-1 rounded-2xl px-4 py-3 transition-colors hover:bg-[#0F2444]/[0.03]">
         <span className="font-mono text-[10px] uppercase tracking-wider text-[#161B22]/70">
           {checker("filters.purpose")}
         </span>
-        <select
-          value={purpose}
-          onChange={(event) => setPurpose(event.target.value)}
-          className="w-full bg-transparent text-sm text-[#161B22] outline-none dark:text-[#F5F6F4]"
-        >
-          {(["tourism", "business", "transit", "study", "work"] as const).map((value) => (
-            <option key={value} value={value}>
-              {checker(`purposes.${value}`)}
-            </option>
-          ))}
-        </select>
+        <div className="relative flex items-center">
+          <select
+            value={purpose}
+            onChange={(event) => setPurpose(event.target.value)}
+            className="w-full appearance-none bg-transparent pr-6 font-body text-sm font-medium text-[#161B22] outline-none dark:text-[#F5F6F4]"
+          >
+            {(["tourism", "business", "transit", "study", "work"] as const).map((value) => (
+              <option key={value} value={value} className="bg-white text-[#161B22]">
+                {checker(`purposes.${value}`)}
+              </option>
+            ))}
+          </select>
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden className="pointer-events-none absolute right-0 top-1/2 -translate-y-1/2 text-[#161B22]/70">
+            <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </div>
       </label>
 
       <button

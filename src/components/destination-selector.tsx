@@ -231,7 +231,7 @@ export function DestinationSelector({
           ) : (
             <span className="flex min-w-0 flex-col">
               <span className="font-mono text-[11px] uppercase tracking-wider text-[#161B22]/70">
-                {abbreviated ? t("destination") : t("myDestination")}
+                {t("destination")}
               </span>
               <span className="truncate font-body text-sm font-semibold text-[#161B22]">
                 {abbreviated

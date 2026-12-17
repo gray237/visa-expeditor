@@ -5,7 +5,7 @@
   "validLabel": "Valid",
   "processingLabel": "Processing",
   "validDays": "{days} days",
-  "checkRequirements": "Check requirements",
+  "checkRequirements": "Consultar",
   "type": {
     "visaFree": "Visa-Free",
     "etaRequired": "ETA Required"

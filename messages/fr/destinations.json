@@ -5,7 +5,7 @@
   "validLabel": "Validité",
   "processingLabel": "Délai",
   "validDays": "{days} jours",
-  "checkRequirements": "Voir les exigences",
+  "checkRequirements": "Vérifier",
   "type": {
     "visaFree": "Sans Visa",
     "etaRequired": "AVE Requise"
