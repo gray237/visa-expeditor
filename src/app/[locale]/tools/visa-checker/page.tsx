@@ -8,6 +8,7 @@ import { hasLocale } from "next-intl";
 import * as Flags from "country-flag-icons/react/3x2";
 import { Link } from "@/i18n/navigation";
 import { VisaCheckerSearch } from "@/components/visa-checker-search";
+import { VisaCoverageList } from "@/components/visa-coverage-list";
 import { VisaResult, confidenceBadge, type VisaGuide } from "@/components/visa-result";
 import { DataSourceAttribution } from "@/components/data-source-attribution";
 import { DESTINATIONS, PASSPORT_OVERVIEW_CODES } from "@/lib/destinations";
@@ -231,7 +232,7 @@ export default async function VisaCheckerPage({
 
   return (
     <div className="pb-14 sm:pb-20">
-      <section className="relative isolate overflow-hidden bg-[#0F2444] px-6 pb-16 pt-16 sm:pb-24 sm:pt-20">
+      <section className="relative isolate overflow-hidden bg-[#0F2444] px-2.5 sm:px-6 pb-16 pt-16 sm:pb-24 sm:pt-20">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 -z-10"
@@ -270,7 +271,7 @@ export default async function VisaCheckerPage({
         </div>
       </section>
 
-      <div className="mx-auto max-w-350 px-6">
+      <div className="mx-auto max-w-350 px-2.5 sm:px-6">
         <div className="relative z-10 -mt-8 sm:-mt-10">
           <div className="hero-reveal hero-reveal-3 mx-auto max-w-5xl rounded-[28px] bg-white p-2 shadow-[0_24px_70px_-20px_rgba(15,36,68,0.28)] ring-1 ring-[#0F2444]/5 sm:p-3">
             <VisaCheckerSearch
@@ -471,103 +472,37 @@ export default async function VisaCheckerPage({
           )}
         </section>
 
-        <section className="mt-12" aria-labelledby="visa-list-heading">
-          <div className="flex flex-wrap items-end justify-between gap-3">
-            <div>
-              <h2
-                id="visa-list-heading"
-                className="font-display text-2xl font-semibold text-[#161B22] dark:text-[#F5F6F4]"
-              >
-                {t("list.heading")}
-              </h2>
-              <p className="mt-1 text-sm text-[#161B22]/70 dark:text-[#F5F6F4]/60">
-                {t("list.description")}
-              </p>
-            </div>
-            <span className="rounded-full bg-[#B8925A]/10 px-3 py-1 text-xs font-semibold text-[#72572F] dark:text-[#E2C58F]">
-              {t("datasetBadge")}
-            </span>
-          </div>
-
-          {groups.length > 0 ? (
-            <div className="mt-6 space-y-7">
-              {groups.map((group) => (
-                <section key={group.key} aria-labelledby={`bucket-${group.key}`}>
-                  <h3
-                    id={`bucket-${group.key}`}
-                    className="font-display text-lg font-semibold text-[#161B22] dark:text-[#F5F6F4]"
-                  >
-                    {t(`buckets.${group.key}`)}
-                  </h3>
-                  <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                    {group.records.map((item, index) => {
-                      const info = aggregate[item.destination as keyof typeof aggregate];
-                      const regionLabel = formatRegion(info?.region);
-                      const electronicTotal = (info?.electronic ?? 0) + (info?.voa ?? 0);
-
-                      return (
-                        <li
-                          key={`${item.destination}-${item.purpose}`}
-                          className="reveal-card"
-                          style={{ animationDelay: `${Math.min(index, 12) * 45}ms` }}
-                        >
-                          <Link
-                            href={`/tools/visa-checker?passport=${passport}&to=${item.destination}&purpose=${item.purpose}`}
-                            className="group relative flex h-full min-h-40 flex-col justify-between overflow-hidden rounded-2xl border border-[#0F2444]/10 bg-white p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#B8925A]/60 hover:shadow-md dark:border-white/10 dark:bg-[#1a1b20]"
-                          >
-                            <ListFlagWatermark code={item.destination} />
-                            <div className="relative z-10">
-                              <div className="flex items-start justify-between gap-2">
-                                <div>
-                                  {regionLabel && (
-                                    <p className="font-mono text-[10px] uppercase tracking-wider text-[#8A6D3F]">
-                                      {regionLabel}
-                                    </p>
-                                  )}
-                                  <span className="font-display text-base font-semibold text-[#161B22] dark:text-[#F5F6F4]">
-                                    {fullCountryName(item.destination, locale)}
-                                  </span>
-                                </div>
-                                <span className="shrink-0 rounded-full bg-[#0F2444]/6 px-2.5 py-1 text-xs font-medium text-[#0F2444] dark:bg-white/10 dark:text-[#F5F6F4]">
-                                  {t(`statuses.${item.status}`)}
-                                </span>
-                              </div>
-                              {info && (
-                                <p className="mt-2 text-xs text-[#161B22]/70 dark:text-[#F5F6F4]/70">
-                                  {t("globalAccessSummary", {
-                                    visaFree: info.visaFree,
-                                    electronic: electronicTotal,
-                                  })}
-                                </p>
-                              )}
-                              {item.maxStayDays !== null && (
-                                <p className="mt-1 text-xs text-[#161B22]/65 dark:text-[#F5F6F4]/65">
-                                  {t("maximumStay", { days: item.maxStayDays })}
-                                </p>
-                              )}
-                              {item.visaTypeName && (
-                                <p className="mt-1 line-clamp-1 text-xs text-[#161B22]/60 dark:text-[#F5F6F4]/60">
-                                  {item.visaTypeName}
-                                </p>
-                              )}
-                            </div>
-                            <span className="relative z-10 mt-3 inline-block w-fit rounded-full bg-[#B8925A]/10 px-2.5 py-1 text-[11px] font-semibold text-[#72572F] dark:text-[#E2C58F]">
-                              {confidenceBadge(item, t)}
-                            </span>
-                          </Link>
-                        </li>
-                      );
-                    })}
-                  </ul>
-                </section>
-              ))}
-            </div>
-          ) : (
-            <p className="mt-4 rounded-2xl border border-[#0F2444]/10 p-5 text-sm text-[#161B22]/70 dark:border-white/10 dark:text-[#F5F6F4]/65">
-              {t("list.noEntries")}
-            </p>
-          )}
-        </section>
+        <VisaCoverageList
+          passport={passport}
+          heading={t("list.heading")}
+          description={t("list.description")}
+          datasetBadge={t("datasetBadge")}
+          noEntries={t("list.noEntries")}
+          groups={groups.map((group) => ({
+            key: group.key,
+            label: t(`buckets.${group.key}`),
+            items: group.records.map((item) => {
+              const info = aggregate[item.destination as keyof typeof aggregate];
+              return {
+                destination: item.destination,
+                purpose: item.purpose,
+                status: item.status,
+                statusLabel: t(`statuses.${item.status}`),
+                maxStayDays: item.maxStayDays,
+                maxStayLabel: item.maxStayDays !== null ? t("maximumStay", { days: item.maxStayDays }) : null,
+                visaTypeName: item.visaTypeName ?? null,
+                confidenceBadge: confidenceBadge(item, t),
+                name: fullCountryName(item.destination, locale),
+                regionLabel: formatRegion(info?.region),
+                visaFree: info?.visaFree ?? 0,
+                electronic: info?.electronic ?? 0,
+                voa: info?.voa ?? 0,
+                embassy: info?.embassy ?? 0,
+                totalPassports: info?.totalPassports ?? 0,
+              };
+            }),
+          }))}
+        />
 
         <div className="mt-8 rounded-2xl border border-[#B8925A]/25 bg-[#B8925A]/5 p-5 dark:bg-[#B8925A]/10">
           <Info className="h-5 w-5 text-[#8A6D3F]" strokeWidth={1.75} />

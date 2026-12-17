@@ -48,7 +48,7 @@ export default async function PassportPowerPage({ params }: RouteArgs) {
       <div className="pt-6">
         <Breadcrumbs items={breadcrumbs} />
       </div>
-      <div className="mx-auto max-w-350 px-6 pb-20 pt-8 sm:pt-10">
+      <div className="mx-auto max-w-350 px-2.5 sm:px-6 pb-20 pt-8 sm:pt-10">
         <PassportPowerTool
           initialPassport="US"
           initialRecords={visaRecordsForPassport("US")}

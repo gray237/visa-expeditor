@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import * as Flags from "country-flag-icons/react/3x2";
 import { ArrowRight } from "lucide-react";
@@ -21,6 +21,8 @@ function CardFlag({ code }: { code: string }) {
   );
 }
 
+type DestinationImage = string | { src: string; pool?: string[] };
+
 export function DestinationGrid({
   initialPassport,
   initialRecords,
@@ -28,7 +30,7 @@ export function DestinationGrid({
 }: {
   initialPassport: string;
   initialRecords: VisaSummaryRecord[];
-  destinationImages?: Record<string, string>;
+  destinationImages?: Record<string, DestinationImage>;
 }) {
   const { passport: passportCode } = usePassport();
   const t = useTranslations("destinations");
@@ -39,11 +41,21 @@ export function DestinationGrid({
     () => new Map(records.map((record) => [record.destination, record])),
     [records],
   );
+  const [picked, setPicked] = useState<Record<string, string>>({});
+  useEffect(() => {
+    const next: Record<string, string> = {};
+    for (const [key, value] of Object.entries(destinationImages)) {
+      if (typeof value === "string") { next[key] = value; continue; }
+      const pool = value.pool && value.pool.length > 0 ? value.pool : [value.src];
+      next[key] = pool[Math.floor(Math.random() * pool.length)];
+    }
+    setPicked(next);
+  }, [destinationImages]);
   const featuredKey = MOST_VISITED_BY_PASSPORT[passportCode] ?? DEFAULT_FEATURED;
 
   return (
     <section className="py-10 sm:py-18">
-      <div className="mx-auto max-w-350 px-6">
+      <div className="mx-auto max-w-350 px-2.5 sm:px-6">
         <div className="mb-10 flex flex-col justify-between gap-4 sm:mb-12 sm:flex-row sm:items-end">
           <div>
             <h2 className="font-display text-3xl font-semibold text-[#161B22] sm:text-4xl dark:text-[#F5F6F4]">
@@ -55,11 +67,12 @@ export function DestinationGrid({
           </div>
         </div>
 
-        <div className="grid grid-flow-row-dense grid-cols-2 auto-rows-32.5 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+        <div className="grid grid-flow-row-dense grid-cols-2 auto-rows-32.5 gap-2.5 sm:grid-cols-3 sm:gap-3 lg:grid-cols-4 lg:gap-4">
           {DESTINATIONS.map((destination) => {
             const requirement = recordByDestination.get(destination.countryCode);
             const isTall = destination.key === featuredKey;
-            const bgSrc = destinationImages[destination.key];
+            const raw = destinationImages[destination.key];
+            const bgSrc = picked[destination.key] ?? (typeof raw === "string" ? raw : raw?.src);
 
             return (
               <Link

@@ -98,7 +98,7 @@ export function DestinationSelector({
         aria-labelledby={titleId}
         className="relative flex max-h-[85vh] w-full max-w-md flex-col overflow-hidden rounded-3xl bg-[#F5F6F4] shadow-2xl"
       >
-        <div className="flex items-start justify-between px-6 pt-6">
+        <div className="flex items-start justify-between px-2.5 sm:px-6 pt-6">
           <div>
             <h2 id={titleId} className="font-display text-xl font-semibold text-[#0F2444]">
               {t("selectDestination")}
@@ -124,7 +124,7 @@ export function DestinationSelector({
           </button>
         </div>
 
-        <div className="px-6 pt-5">
+        <div className="px-2.5 sm:px-6 pt-5">
           <div className="relative">
             <Search
               className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#161B22]/70"
@@ -152,7 +152,7 @@ export function DestinationSelector({
           </div>
         </div>
 
-        <div className="mt-2 flex-1 overflow-y-auto px-6 pb-5">
+        <div className="mt-2 flex-1 overflow-y-auto px-2.5 sm:px-6 pb-5">
           {!filtered && (
             <p className="mb-1.5 mt-3 px-1 font-mono text-[11px] uppercase tracking-wider text-[#161B22]/70">
               {t("popular")}

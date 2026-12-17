@@ -98,7 +98,7 @@ export function PassportSelector({
         aria-labelledby="passport-selector-title"
         className="relative flex max-h-[85vh] w-full max-w-md flex-col overflow-hidden rounded-3xl bg-[#F5F6F4] shadow-2xl"
       >
-        <div className="flex items-start justify-between px-6 pt-6">
+        <div className="flex items-start justify-between px-2.5 sm:px-6 pt-6">
           <div>
             <h2 id="passport-selector-title" className="font-display text-xl font-semibold text-[#0F2444]">
               {t("selectPassport")}
@@ -133,7 +133,7 @@ export function PassportSelector({
           />
         </svg>
 
-        <div className="px-6 pt-4">
+        <div className="px-2.5 sm:px-6 pt-4">
           <div className="relative">
             <svg
               width="16"
@@ -169,7 +169,7 @@ export function PassportSelector({
           </div>
         </div>
 
-        <div className="mt-2 flex-1 overflow-y-auto px-6 pb-2">
+        <div className="mt-2 flex-1 overflow-y-auto px-2.5 sm:px-6 pb-2">
           {!filtered && (
             <p className="mb-1.5 mt-3 px-1 font-mono text-[11px] uppercase tracking-wider text-[#161B22]/70">
               {t("popular")}
@@ -220,7 +220,7 @@ export function PassportSelector({
           )}
         </div>
 
-        <div className="border-t border-[#0F2444]/10 px-6 py-4">
+        <div className="border-t border-[#0F2444]/10 px-2.5 sm:px-6 py-4">
           <label className="flex cursor-pointer items-center gap-2.5">
             <span className="relative flex h-4 w-4 shrink-0 items-center justify-center">
               <input

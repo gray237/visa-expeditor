@@ -29,8 +29,5 @@ export function cloudinaryAttractionUrl(slug: string): string | null {
 }
 
 export function attractionImageSrc(slug: string): string | null {
-  // Prefer local downloaded image path (always available when downloaded).
-  // The slug format is: {countryCode}-{index}-{name-slug}
-  // We return the local public path; callers can use it directly.
   return `/images/final/attractions/${slug}.jpg`;
 }

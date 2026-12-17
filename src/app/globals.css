@@ -19,6 +19,10 @@
   --background: #f5f6f4;
   --foreground: #161b22;
   color-scheme: light;
+  --status-ok: #00703c;
+  --status-info: #155d9c;
+  --status-warn: #82570a;
+  --status-warn-bg: #fcf3e3;
 }
 
 /* Force light mode (P0-6 option B): ship one consistent, audited light

@@ -6,6 +6,7 @@ import { buildMetadata } from "@/lib/seo";
 import { visaRecordsForPassport } from "@/data/visa";
 import { DESTINATIONS } from "@/lib/destinations";
 import { cloudinaryDestinationUrl } from "@/lib/cloudinary-images";
+import { attractionImagesForCountry } from "@/lib/destination-images";
 import { getImage, type ImageSlot } from "@/lib/image-slots";
 import { Hero } from "@/components/hero";
 import { DestinationGrid } from "@/components/destination-grid";
@@ -54,8 +55,13 @@ export default async function HomePage({
   const destinationImages = Object.fromEntries(
     DESTINATIONS.map((item) => {
       const slot = `destination.${item.key}.card` as ImageSlot;
-      const src = cloudinaryDestinationUrl(item.countryCode) ?? getImage(slot).src;
-      return [item.key, src];
+      const local = `/images/final/destinations/${item.countryCode.toLowerCase()}.jpg`;
+      const pool = [...attractionImagesForCountry(item.countryCode)];
+      const cd = cloudinaryDestinationUrl(item.countryCode);
+      if (cd) pool.push(cd);
+      pool.push(local);
+      const fallback = cd ?? local ?? getImage(slot).src;
+      return [item.key, { src: fallback, pool: Array.from(new Set(pool)) }];
     }),
   );
 

@@ -8,6 +8,7 @@ import { usePassport } from "@/components/providers/passport-provider";
 import { useVisaRecords } from "@/components/use-visa-records";
 import { countryName } from "@/lib/countries";
 import type { VisaSummaryRecord } from "@/data/visa";
+import { StatusPalette, ExpandableSearch } from "@/components/visa-status-ui";
 
 type GroupKey = "visaFree" | "electronic" | "visaRequired" | "unknown";
 
@@ -32,6 +33,7 @@ export function PassportPowerTool({
   const { passport, setPassport } = usePassport();
   const records = useVisaRecords(passport, initialPassport, initialRecords);
   const [filter, setFilter] = useState<GroupKey>("visaFree");
+  const [q, setQ] = useState("");
 
   const groups = useMemo(() => {
     const g: Record<GroupKey, VisaSummaryRecord[]> = { visaFree: [], electronic: [], visaRequired: [], unknown: [] };
@@ -43,12 +45,17 @@ export function PassportPowerTool({
   }, [records, locale]);
 
   const accessScore = groups.visaFree.length + groups.electronic.length;
-  const shown = groups[filter];
+  const shown = useMemo(() => {
+    const needle = q.trim().toLowerCase();
+    const list = groups[filter];
+    if (!needle) return list;
+    return list.filter((r) => countryName(r.destination, locale).toLowerCase().includes(needle) || r.destination.toLowerCase().includes(needle));
+  }, [groups, filter, q, locale]);
 
   const stats = [
-    { key: "visaFree" as const, value: groups.visaFree.length, color: "text-emerald-700" },
-    { key: "electronic" as const, value: groups.electronic.length, color: "text-[#72572F]" },
-    { key: "visaRequired" as const, value: groups.visaRequired.length, color: "text-[#0F2444]" },
+    { key: "visaFree" as const, value: groups.visaFree.length, color: "var(--status-ok)" },
+    { key: "electronic" as const, value: groups.electronic.length, color: "var(--status-info)" },
+    { key: "visaRequired" as const, value: groups.visaRequired.length, color: "var(--status-warn)" },
   ];
 
   return (
@@ -73,7 +80,7 @@ export function PassportPowerTool({
         <div className="mt-5 grid grid-cols-3 gap-3">
           {stats.map((s) => (
             <div key={s.key} className="rounded-xl border border-[#0F2444]/10 p-3 text-center">
-              <p className={`font-display text-2xl font-semibold ${s.color}`}>{s.value}</p>
+              <p className="font-display text-2xl font-semibold" style={{ color: s.color }}>{s.value}</p>
               <p className="mt-1 font-body text-[11px] leading-tight text-[#161B22]/60">{t(`groups.${s.key}`)}</p>
             </div>
           ))}
@@ -84,7 +91,15 @@ export function PassportPowerTool({
       <section className="rounded-3xl border border-[#0F2444]/10 bg-white p-6 sm:p-8">
         <h2 className="font-display text-xl font-semibold text-[#161B22] sm:text-2xl">{t("result.heading")}</h2>
         <p className="mt-1 font-body text-sm text-[#161B22]/65">{t("result.description")}</p>
-        <div className="mt-5 flex flex-wrap gap-2">
+        <div className="mt-4 flex items-center justify-between gap-3 border-b border-[#0F2444]/10 pb-4">
+          <div className="min-w-0 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            <StatusPalette compact />
+          </div>
+          <div className="shrink-0">
+            <ExpandableSearch value={q} onChange={setQ} placeholder="Search destinations" />
+          </div>
+        </div>
+        <div className="mt-4 flex flex-wrap gap-2">
           {(["visaFree", "electronic", "visaRequired", "unknown"] as const).map((k) => (
             <button
               key={k}
